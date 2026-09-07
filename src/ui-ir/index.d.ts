@@ -58,3 +58,40 @@ export function toLegacyScreen(screen: UiIrNode): any
 export function renderComposeKt(doc: UiIrDocument): string
 export function renderSwiftUi(doc: UiIrDocument): string
 export function renderFlutterDart(doc: UiIrDocument): string
+
+export interface UiIrDesignSection {
+  title: string
+  text?: string
+  do?: string[]
+  dont?: string[]
+}
+
+export interface UiIrDesignMd {
+  kind: 'design-md'
+  title: string
+  sections: UiIrDesignSection[]
+  raw: string
+}
+
+export interface UiIrImportInput {
+  source?: string
+  kind?: string
+  version?: string
+  name?: string
+  sourceUiMdPath?: string
+  primitives?: readonly string[]
+  tokens?: Record<string, any>
+  designTokens?: Record<string, any>
+  screen?: any
+  root?: any
+  nodes?: Record<string, any>
+  rootId?: string
+  canvas?: any
+  designMd?: string | { text?: string; content?: string }
+  extensions?: Record<string, any>
+  [key: string]: any
+}
+
+export function normalizeDesignTokens(tokens: Record<string, any>): Record<string, any>
+export function normalizeDesignMd(input: string | { text?: string; content?: string }): UiIrDesignMd
+export function importUiIrDocument(input: UiIrImportInput): UiIrDocument
