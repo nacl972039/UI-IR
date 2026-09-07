@@ -1,0 +1,28 @@
+{
+  "name": "ui-paradigm",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Platform-agnostic UI paradigm editor with AI feedback loop",
+  "scripts": {
+    "dev:web": "vite",
+    "dev:server": "node --watch server/index.mjs",
+    "dev": "concurrently -n web,api -c cyan,magenta \"npm run dev:web\" \"npm run dev:server\"",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "concurrently": "^9.0.1"
+  }
+}
