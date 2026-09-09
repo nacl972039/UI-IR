@@ -31,4 +31,6 @@ const composeSource = renderComposeKt(document)
 
 The current Web extractor confirms generated text and image sources. It cannot reliably recover original parent/slot relationships, token references, state machines, event graphs, transitions, or bindings from the generated HTML marker format. Unsupported targets report the same limitation explicitly. This is the current boundary for `Code -> UI-IR`; native parsers and runtime validation remain future experiments.
 
+For controlled Web experiments, `renderTraceableWebHtml(document)` emits an `application/ui-ir+json` trace manifest plus visible `data-ui-ir-id` and `data-ui-ir-kind` attributes. `extractUiIrFromCode` then restores the manifest channels and compares them with visible node ids, kinds, text, and image sources. A malformed manifest, changed visible evidence, or undeclared visible node becomes an explicit `web-trace` loss record. The manifest is an evidence map, not a cryptographic signature; it cannot prove artifact integrity without an external signing mechanism.
+
 For controlled mutation experiments, pass `{ projectedCode }` to `roundTripUiIr` to analyze an edited artifact without regenerating it. The override is intentionally research-facing and does not change the default projection path.
