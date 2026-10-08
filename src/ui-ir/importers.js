@@ -471,7 +471,7 @@ function collectAssets(node, out = []) {
   return out
 }
 
-function buildUiIrDocument({ name, screen, tokens, sourceUiMdPath, extensions }) {
+function buildUiIrDocument({ name, screen, tokens, sourceUiMdPath, extensions, provenance, lossBudget, capabilities, states, events, transitions, bindings }) {
   const canonicalScreen = isRecord(screen) && screen.kind ? screen : normalizeNode(screen, { nodes: {}, rootId: "root" }, true)
   return {
     version: UI_IR_VERSION,
@@ -482,10 +482,13 @@ function buildUiIrDocument({ name, screen, tokens, sourceUiMdPath, extensions })
     tokens: normalizeDesignTokens(tokens || {}),
     screen: canonicalScreen || { id: "root", kind: "Screen", children: [] },
     assets: collectAssets(canonicalScreen),
-    states: collectStates(canonicalScreen),
-    events: collectEvents(canonicalScreen),
-    transitions: collectTransitions(canonicalScreen),
-    bindings: collectBindings(canonicalScreen),
+    states: Array.isArray(states) ? clone(states) : collectStates(canonicalScreen),
+    events: Array.isArray(events) ? clone(events) : collectEvents(canonicalScreen),
+    transitions: Array.isArray(transitions) ? clone(transitions) : collectTransitions(canonicalScreen),
+    bindings: Array.isArray(bindings) ? clone(bindings) : collectBindings(canonicalScreen),
+    provenance: clone(provenance || { sourceTool: "importer", sourceFormat: sourceUiMdPath || "ui-json", normalizedBy: "importUiIrDocument" }),
+    lossBudget: clone(lossBudget || { allowed: [], records: [] }),
+    capabilities: clone(capabilities || {}),
     extensions: clone(extensions || {}),
   }
 }
@@ -568,6 +571,13 @@ function importUiIrDocument(input) {
     tokens,
     sourceUiMdPath: input?.sourceUiMdPath || "UI.md",
     extensions,
+    provenance: input?.provenance,
+    lossBudget: input?.lossBudget,
+    capabilities: input?.capabilities,
+    states: input?.states,
+    events: input?.events,
+    transitions: input?.transitions,
+    bindings: input?.bindings,
   })
 }
 

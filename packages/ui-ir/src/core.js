@@ -1,3 +1,5 @@
+import { normalizeIntent } from "./semantic.js"
+
 export const UI_IR_VERSION = "0.1"
 
 export const CORE_PRIMITIVES = Object.freeze([
@@ -13,7 +15,7 @@ export const CORE_PRIMITIVES = Object.freeze([
   "Binding",
 ])
 
-const META_KEYS = ["role", "subRole", "themeMark", "tokens", "deleted"]
+const META_KEYS = ["role", "subRole", "themeMark", "tokens", "deleted", "accessibility"]
 const CONTAINER_TYPES = new Set(["List", "Card", "Sheet"])
 
 function clone(value) {
@@ -66,6 +68,10 @@ function legacyToCanonical(node, isRoot = false) {
   const meta = copyMeta(node)
   const props = clone(node.props || {})
   const children = Array.isArray(node.children) ? node.children.map((child) => legacyToCanonical(child, false)) : []
+  const slots = isRecord(node?.slots)
+    ? Object.fromEntries(Object.entries(node.slots).map(([name, values]) => [name, Array.isArray(values) ? values.map((child) => legacyToCanonical(child, false)) : []]))
+    : undefined
+  if (slots) meta.slots = slots
 
   if (isRoot || node.id === "root" || node.type === "List") {
     return {
@@ -153,26 +159,30 @@ function canonicalToLegacy(node) {
 
   if (node.kind === "Screen") {
     const children = Array.isArray(node.children) ? node.children.map((child) => canonicalToLegacy(child)) : []
-    return {
+    const result = {
       id: node.id || "root",
       type: "List",
       props: { gap: node.layout?.gap || node.props?.gap || "md" },
       children,
       ...meta,
     }
+    if (node.slots) result.slots = Object.fromEntries(Object.entries(node.slots).map(([name, values]) => [name, (values || []).map((child) => canonicalToLegacy(child))]))
+    return result
   }
 
   if (node.kind === "Container") {
     const children = Array.isArray(node.children) ? node.children.map((child) => canonicalToLegacy(child)) : []
     const props = clone(node.props || {})
     if (node.layout?.gap && props.gap == null) props.gap = node.layout.gap
-    return {
+    const result = {
       id: node.id,
       type: node.legacyType || node.containerKind || "Card",
       props,
       children,
       ...meta,
     }
+    if (node.slots) result.slots = Object.fromEntries(Object.entries(node.slots).map(([name, values]) => [name, (values || []).map((child) => canonicalToLegacy(child))]))
+    return result
   }
 
   if (node.kind === "Content") {
@@ -204,13 +214,17 @@ function canonicalToLegacy(node) {
   }
 
   const children = Array.isArray(node.children) ? node.children.map((child) => canonicalToLegacy(child)) : []
-  return {
+  const result = {
     id: node.id,
     type: node.legacyType || node.component || "Component",
     props: clone(node.props || {}),
     children,
     ...meta,
   }
+  if (node.text !== undefined) result.text = clone(node.text)
+  if (node.content !== undefined) result.content = clone(node.content)
+  if (node.label !== undefined) result.label = clone(node.label)
+  return result
 }
 
 function collectBindings(node, out = []) {
@@ -428,8 +442,11 @@ export function createUiIrDocument({
   events,
   transitions,
   bindings,
+  intent,
 }) {
   const canonicalScreen = legacyToCanonical(screen, true)
+  const canonicalExtensions = clone(extensions || {})
+  delete canonicalExtensions.intent
   return {
     version: UI_IR_VERSION,
     kind: "ui-ir",
@@ -438,6 +455,7 @@ export function createUiIrDocument({
     primitives: [...CORE_PRIMITIVES],
     tokens: clone(tokens || {}),
     screen: canonicalScreen,
+    intent: normalizeIntent(intent, extensions),
     assets: collectAssets(canonicalScreen),
     states: Array.isArray(states) ? clone(states) : collectStates(canonicalScreen),
     events: Array.isArray(events) ? clone(events) : collectEvents(canonicalScreen),
@@ -446,7 +464,7 @@ export function createUiIrDocument({
     provenance: clone(provenance || { sourceTool: "legacy-editor", sourceFormat: "legacy-editor", normalizedBy: "createUiIrDocument" }),
     lossBudget: clone(lossBudget || { allowed: [], records: [] }),
     capabilities: clone(capabilities || {}),
-    extensions: clone(extensions || {}),
+    extensions: canonicalExtensions,
   }
 }
 

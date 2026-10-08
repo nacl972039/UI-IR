@@ -1,0 +1,163 @@
+name: UI-IR Native Evidence
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "packages/ui-ir/**"
+      - "scripts/research/native-evidence-runner.mjs"
+      - "docs/research/datasets/**"
+      - "docs/research/native/**"
+      - ".github/workflows/ui-ir-native.yml"
+
+jobs:
+  native-evidence:
+    name: ${{ matrix.target }} native evidence
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: compose
+            os: ubuntu-latest
+            java: "17"
+            android-api: "35"
+            toolchain: "gradle-8.7+android-api-35"
+            requireRetention: true
+          - target: flutter
+            os: ubuntu-latest
+            flutter: "3.24.5"
+            android-api: "35"
+            toolchain: "flutter-3.24.5+android-api-35"
+            requireRetention: true
+          - target: swiftui
+            os: macos-14
+            xcode: "16.2"
+            toolchain: "xcode-16.2"
+            requireRetention: false
+    env:
+      UI_IR_NATIVE_TARGET: ${{ matrix.target }}
+      UI_IR_NATIVE_TOOLCHAIN: ${{ matrix.toolchain }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+
+      - if: matrix.java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - if: matrix.java
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+      - if: matrix.flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ matrix.flutter }}
+          channel: stable
+          cache: true
+      - name: Generate Flutter Android host project
+        if: matrix.flutter
+        working-directory: docs/research/native/fixtures/flutter
+        run: |
+          flutter create --platforms=android --project-name uiir_flutter_fixture --org com.example .
+          flutter pub get
+      - if: matrix.android-api
+        uses: android-actions/setup-android@v3
+      - name: Install Android evidence SDK packages
+        if: matrix.android-api
+        run: sdkmanager "platform-tools" "platforms;android-${{ matrix.android-api }}" "build-tools;35.0.0"
+      - if: matrix.xcode
+        run: xcodebuild -version
+
+      - name: Run Android four-channel native evidence
+        if: matrix.android-api
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.android-api }}
+          target: google_apis
+          arch: x86_64
+          profile: Pixel_6
+          emulator-options: -no-window -no-audio -no-boot-anim
+          script: |
+            set +e
+            prep_status=0
+            if [ "${{ matrix.target }}" = "compose" ]; then
+              (cd docs/research/native/fixtures/compose && gradle assembleDebug assembleAndroidTest)
+              prep_status=$?
+              if [ "$prep_status" -eq 0 ]; then
+                adb install -r docs/research/native/fixtures/compose/app/build/outputs/apk/debug/app-debug.apk
+                adb install -r docs/research/native/fixtures/compose/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+                prep_status=$?
+              fi
+            elif [ "${{ matrix.target }}" = "flutter" ]; then
+              (cd docs/research/native/fixtures/flutter && flutter build apk)
+              prep_status=$?
+              if [ "$prep_status" -eq 0 ]; then
+                adb install -r docs/research/native/fixtures/flutter/build/app/outputs/flutter-apk/app-debug.apk
+                prep_status=$?
+              fi
+            fi
+            run_runner() {
+              attempt_dir="outputs/native/${{ matrix.target }}/attempt-$1"
+              mkdir -p "$attempt_dir"
+              node scripts/research/native-evidence-runner.mjs \
+                --target ${{ matrix.target }} \
+                --input docs/research/native/${{ matrix.target }}.json \
+                --output "$attempt_dir/evidence-run.json" \
+                --execute \
+                --retry-attempt "$1" \
+                --strict-evidence
+            }
+            selected_attempt=0
+            run_runner 0
+            runner_status=$?
+            if [ "$runner_status" -ne 0 ]; then
+              selected_attempt=1
+              run_runner 1
+              runner_status=$?
+            fi
+            selected_path="outputs/native/${{ matrix.target }}/attempt-${selected_attempt}/evidence-run.json"
+            if [ -f "$selected_path" ]; then
+              cp "$selected_path" "outputs/native/${{ matrix.target }}/evidence-run.json"
+            else
+              echo "selected native evidence output is missing: $selected_path" >&2
+              runner_status=1
+            fi
+            node -e "const fs=require('fs'); const root='outputs/native/${{ matrix.target }}'; const read=(attempt)=>{const p=root+'/attempt-'+attempt+'/evidence-run.json'; if(!fs.existsSync(p)) return {attempt,status:'missing'}; const r=JSON.parse(fs.readFileSync(p,'utf8')); return {attempt,status:r.status||'unknown',targetSpecificRuntimeRetained:r.targetSpecificRuntimeRetained===true,channels:r.channels||{},retry:r.retry||null};}; fs.writeFileSync(root+'/retry-summary.json', JSON.stringify({target:'${{ matrix.target }}',selectedAttempt:${selected_attempt},attempts:[read(0),read(1)]},null,2)+'\\n');"
+            if [ "$prep_status" -ne 0 ]; then exit "$prep_status"; fi
+            exit "$runner_status"
+      - name: Archive native case manifest
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "outputs/native/${{ matrix.target }}"
+          cp "docs/research/native/${{ matrix.target }}.json" "outputs/native/${{ matrix.target }}/case-manifest.json"
+      - name: Run SwiftUI four-channel native evidence
+        if: matrix.target == 'swiftui'
+        run: >-
+          node scripts/research/native-evidence-runner.mjs
+          --target swiftui
+          --input docs/research/native/swiftui.json
+          --output outputs/native/swiftui/evidence-run.json
+          --execute
+          --retry-attempt 0
+          --strict-evidence
+      - name: Require compile runtime semanticTree screenshot retention
+        if: always() && matrix.requireRetention
+        run: >-
+          node -e "const fs=require('fs'); const p='outputs/native/${{ matrix.target }}/evidence-run.json';
+          const r=JSON.parse(fs.readFileSync(p,'utf8')); if(r.targetSpecificRuntimeRetained!==true) {
+          console.error(JSON.stringify({target:r.target,status:r.status,channels:r.channels},null,2)); process.exit(1); }"
+      - name: Upload native evidence archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-ir-native-${{ matrix.target }}
+          path: outputs/native/${{ matrix.target }}/
+          if-no-files-found: warn

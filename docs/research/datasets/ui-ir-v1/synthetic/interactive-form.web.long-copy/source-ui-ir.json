@@ -1,0 +1,207 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir",
+  "name": "interactive-form-web-long-copy",
+  "sourceUiMdPath": "benchmarks/interactive-form/UI.md",
+  "primitives": [
+    "Screen",
+    "Container",
+    "Component",
+    "Token",
+    "Asset",
+    "Content",
+    "State",
+    "Event",
+    "Transition",
+    "Binding"
+  ],
+  "tokens": {},
+  "screen": {
+    "id": "root",
+    "kind": "Screen",
+    "legacyType": "List",
+    "layout": {
+      "flow": "column",
+      "gap": "md"
+    },
+    "props": {
+      "gap": "md"
+    },
+    "children": [
+      {
+        "id": "form-title",
+        "kind": "Content",
+        "legacyType": "Text",
+        "contentKind": "text",
+        "text": "Account form",
+        "typography": {
+          "size": "title",
+          "weight": "bold"
+        },
+        "props": {
+          "content": "Account form This controlled research variant extends the copy for deterministic content stress.",
+          "size": "title",
+          "weight": "bold"
+        }
+      },
+      {
+        "id": "form-email",
+        "kind": "Component",
+        "legacyType": "Input",
+        "component": "Input",
+        "props": {
+          "placeholder": "Email",
+          "disabled": false
+        },
+        "children": []
+      },
+      {
+        "id": "form-error",
+        "kind": "Content",
+        "legacyType": "Text",
+        "contentKind": "text",
+        "text": "Email is invalid",
+        "typography": {
+          "size": "sm",
+          "weight": "regular"
+        },
+        "props": {
+          "content": "Email is invalid",
+          "size": "sm",
+          "weight": "regular"
+        }
+      },
+      {
+        "id": "form-submit",
+        "kind": "Component",
+        "legacyType": "Button",
+        "component": "Button",
+        "props": {
+          "label": "Submit",
+          "variant": "convex",
+          "radius": "btn",
+          "disabled": true
+        },
+        "children": []
+      }
+    ]
+  },
+  "intent": {
+    "goal": null,
+    "constraints": []
+  },
+  "assets": [],
+  "states": [
+    {
+      "id": "state:form:loading",
+      "kind": "State",
+      "nodeId": "form",
+      "name": "loading",
+      "type": "boolean",
+      "value": true,
+      "default": false
+    },
+    {
+      "id": "state:form:error",
+      "kind": "State",
+      "nodeId": "form",
+      "name": "error",
+      "type": "string",
+      "value": "email-invalid",
+      "default": ""
+    },
+    {
+      "id": "state:form:disabled",
+      "kind": "State",
+      "nodeId": "form",
+      "name": "disabled",
+      "type": "boolean",
+      "value": true,
+      "default": false
+    }
+  ],
+  "events": [
+    {
+      "id": "event:form:email-change",
+      "kind": "Event",
+      "nodeId": "form-email",
+      "name": "email-change",
+      "trigger": "change"
+    },
+    {
+      "id": "event:form:submit",
+      "kind": "Event",
+      "nodeId": "form-submit",
+      "name": "submit",
+      "trigger": "tap"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "transition:form:submit",
+      "kind": "Transition",
+      "nodeId": "form",
+      "event": "event:form:submit",
+      "from": "state:form:loading",
+      "to": "state:form:error"
+    }
+  ],
+  "bindings": [
+    {
+      "id": "binding:form:email",
+      "kind": "Binding",
+      "nodeId": "form-email",
+      "target": "props.value",
+      "source": "state:form:loading",
+      "mode": "state"
+    },
+    {
+      "id": "binding:form:submit",
+      "kind": "Binding",
+      "nodeId": "form-submit",
+      "target": "props.disabled",
+      "source": "state:form:loading",
+      "mode": "state"
+    }
+  ],
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "interactive-form",
+    "sourceId": "synthetic:web:interactive-form:long-copy",
+    "importedAt": "2026-09-19",
+    "researchVariant": "long-copy"
+  },
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "capabilities": {
+    "compose": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "swiftui": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "flutter": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "web": [
+      "structure",
+      "tokens",
+      "assets",
+      "content",
+      "provenance"
+    ]
+  },
+  "extensions": {}
+}

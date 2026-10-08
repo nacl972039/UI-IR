@@ -1,6 +1,7 @@
 import { importUiIrDocument } from "./importers.js"
 import { validateUiIrCase } from "./validation.js"
 import { projectUiIr } from "./projectors.js"
+export { verifyUiIrProjectionV1, UI_IR_VALIDATION_V1_VERSION } from "./validation-v1.js"
 
 export function normalizeUiInput(input) {
   return importUiIrDocument(input)

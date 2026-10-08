@@ -1,0 +1,32 @@
+{
+  "provider": "ollama",
+  "baseURL": "http://127.0.0.1:11434/v1",
+  "model": "qwen2.5-coder:7b",
+  "fallbackModel": null,
+  "backend": "ollama-cuda",
+  "quantization": "Q4_K_M",
+  "contextLength": 8192,
+  "temperature": 0,
+  "seed": 7,
+  "target": "web",
+  "hostRole": "controller-and-inference",
+  "hostId": "rtx-4070-local-smoke",
+  "hardwareProfile": {
+    "cpu": "AMD Ryzen 5 5600XT",
+    "ramGb": 32,
+    "gpu": "RTX 4070",
+    "vramGb": 12,
+    "inferenceMode": "cuda"
+  },
+  "manifestPath": "docs/research/datasets/ui-ir-v1/manifest.json",
+  "cases": [
+    "interactive-form.web.baseline"
+  ],
+  "groups": [
+    "A",
+    "C",
+    "D"
+  ],
+  "captureScreenshots": false,
+  "outputDirectory": "outputs/research-llm-harness-v0.2/rtx4070-slots-content-a11y-smoke"
+}

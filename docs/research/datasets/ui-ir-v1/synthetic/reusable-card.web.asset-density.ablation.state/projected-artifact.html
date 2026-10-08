@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UI-IR 导出</title>
+<style>
+  body { margin:0; background:#e0e4ea; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; padding:40px; }
+  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }
+</style>
+  <script type="application/ui-ir+json" data-ui-ir-manifest="0.1">{"version":"0.1","kind":"ui-ir-trace-manifest","target":"web","document":{"version":"0.1","kind":"ui-ir","name":"reusable-card-web-asset-density","sourceUiMdPath":"benchmarks/reusable-card/UI.md","primitives":["Screen","Container","Component","Token","Asset","Content","State","Event","Transition","Binding"],"tokens":{},"screen":{"id":"root","kind":"Screen","legacyType":"List","layout":{"flow":"column","gap":"md"},"props":{"gap":"md"},"children":[{"id":"reusable-card","kind":"Container","legacyType":"Card","containerKind":"Card","layout":{"flow":"stack","gap":"md"},"props":{"variant":"concave","radius":"card"},"children":[],"slots":{"leading":[{"id":"reusable-card-title","kind":"Content","legacyType":"Text","contentKind":"text","text":"Reusable card title","props":{"content":"Reusable card title","size":"lg","weight":"bold"}}],"trailing":[{"id":"reusable-card-action","kind":"Component","legacyType":"Button","component":"Button","props":{"label":"Open","variant":"convex","radius":"btn","fullWidth":false},"children":[]}]}},{"id":"reusable-card-research-asset","kind":"Asset","assetKind":"image","source":"asset://research-density","props":{"src":"asset://research-density"},"children":[]}]},"intent":{"goal":null,"constraints":[]},"assets":[{"id":"reusable-card-research-asset","assetKind":"image","source":"asset://research-density"}],"states":[],"events":[],"transitions":[],"bindings":[{"id":"binding:root:gap","kind":"Binding","nodeId":"root","target":"props.gap","source":"tokens.space.md","mode":"token"},{"id":"binding:reusable-card:radius","kind":"Binding","nodeId":"reusable-card","target":"props.radius","source":"tokens.radius.card","mode":"token"}],"provenance":{"sourceTool":"ui-ir-standard-benchmark","sourceFormat":"ui-json","benchmark":"reusable-card","sourceId":"synthetic:web:reusable-card:asset-density:ablation:state","importedAt":"2026-09-19","researchVariant":"asset-density","baseCaseId":"reusable-card.web.asset-density","ablationChannel":"not-applicable","requestedAblationChannel":"state"},"lossBudget":{"allowed":[],"records":[]},"capabilities":{"compose":["structure","tokens","assets","content"],"swiftui":["structure","tokens","assets","content"],"flutter":["structure","tokens","assets","content"],"web":["structure","tokens","assets","content","provenance"]},"extensions":{}}}</script>
+  <script type="application/ui-ir+json" data-ui-ir-runtime="workflow">{"version":"1","target":"web","supportedActions":["click","fill","select","focus","blur"],"behaviorChannels":["bindings"],"behaviorDigest":"{\"states\":[],\"events\":[],\"transitions\":[],\"bindings\":[{\"id\":\"binding:root:gap\",\"kind\":\"Binding\",\"nodeId\":\"root\",\"target\":\"props.gap\",\"source\":\"tokens.space.md\",\"mode\":\"token\"},{\"id\":\"binding:reusable-card:radius\",\"kind\":\"Binding\",\"nodeId\":\"reusable-card\",\"target\":\"props.radius\",\"source\":\"tokens.radius.card\",\"mode\":\"token\"}]}"}</script>
+  <script>(function() {
+    const __uiIrState = {}
+    const __uiIrEvents = []
+    const __uiIrTransitions = []
+    const __uiIrBindings = [{"id":"binding:root:gap","source":"tokens.space.md","target":"props.gap","mode":"token","supported":false},{"id":"binding:reusable-card:radius","source":"tokens.radius.card","target":"props.radius","mode":"token","supported":false}]
+    const __uiIrLog = []
+    const __uiIrEventNodes = new Set([])
+
+    function __uiIrApplyBinding(sourceKey) {
+      const after = __uiIrState[sourceKey]
+      for (const binding of __uiIrBindings) {
+        if (!binding.supported) continue
+        const source = binding.source || ""
+        const target = binding.target || ""
+        const normalizedSource = source.startsWith("state:") ? source.slice("state:".length) : source
+        if (normalizedSource !== sourceKey) continue
+        const targetKey = target.startsWith("state:") ? target.slice("state:".length) : target
+        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) continue
+        __uiIrState[targetKey] = after
+      }
+    }
+
+    function __uiIrApplyTransition(eventId) {
+      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)
+      if (!transition) return
+      if (transition.from) {
+        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === "active")
+        if (!currentState || currentState !== transition.from) {
+          transition.status = "unresolved"
+          return
+        }
+      }
+      if (!transition.to) return
+      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {
+        __uiIrState[transition.to] = true
+        transition.status = "applied"
+      }
+    }
+
+    function __uiIrHandleEvent(nodeId, trigger) {
+      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))
+      if (!event) return
+      const last = __uiIrLog[__uiIrLog.length - 1]
+      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return
+      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })
+      __uiIrApplyTransition(event.id)
+      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))
+    }
+
+    if (typeof document !== "undefined" && document.addEventListener) {
+      document.addEventListener("click", (event) => {
+        const node = event.target && event.target.closest && event.target.closest("[data-ui-ir-id]")
+        const nodeId = node ? node.getAttribute("data-ui-ir-id") : null
+        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return
+        event.preventDefault()
+        event.stopPropagation()
+        __uiIrHandleEvent(nodeId, "tap")
+      }, true)
+    }
+
+    window.__UI_IR_RUNTIME__ = {
+      version: "1",
+      target: "web",
+      reset(initialState) {
+        const payload = initialState && typeof initialState === "object" ? initialState : {}
+        for (const key of Object.keys(__uiIrState)) {
+          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]
+        }
+        __uiIrLog.length = 0
+      },
+      snapshot() {
+        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))
+      },
+      events() {
+        return __uiIrLog.slice()
+      },
+      transitions() {
+        return __uiIrTransitions.slice()
+      },
+      bindings() {
+        return __uiIrBindings.slice()
+      }
+    }
+  })();</script>
+</head>
+<body>
+  <div class="phone">
+    <div class="list" data-ui-ir-id="root" data-ui-ir-kind="Screen" style="display:flex;flex-direction:column;gap:0px">
+      <div class="card" data-ui-ir-id="reusable-card" data-ui-ir-kind="Container" style="border-radius:0px;background:;box-shadow:inset 3px 3px 6px , inset -3px -3px 6px ">
+      </div>
+      <div class="image" data-ui-ir-id="reusable-card-research-asset" data-ui-ir-kind="Asset" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px "><img src="asset://research-density"/></div>
+    </div>  </div>
+</body>
+</html>

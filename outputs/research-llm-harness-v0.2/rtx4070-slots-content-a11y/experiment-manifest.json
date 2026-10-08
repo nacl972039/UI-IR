@@ -1,0 +1,64 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-llm-harness-host-manifest",
+  "experimentId": "llm-uiir-harness-v0.2-rtx-4070-local",
+  "target": "web",
+  "groups": [
+    "A",
+    "C",
+    "D"
+  ],
+  "caseIds": [
+    "static-page.web.baseline",
+    "static-page.web.long-copy",
+    "static-page.web.asset-density",
+    "static-page.web.accessibility",
+    "reusable-card.web.baseline",
+    "reusable-card.web.long-copy",
+    "reusable-card.web.asset-density",
+    "reusable-card.web.accessibility",
+    "interactive-form.web.baseline",
+    "interactive-form.web.long-copy",
+    "interactive-form.web.asset-density",
+    "interactive-form.web.accessibility"
+  ],
+  "model": {
+    "name": "qwen2.5-coder:7b",
+    "fallbackName": null,
+    "backend": "ollama-cuda",
+    "quantization": "Q4_K_M",
+    "contextLength": 8192,
+    "temperature": 0,
+    "seed": 7
+  },
+  "provider": {
+    "name": "ollama",
+    "baseURL": "http://127.0.0.1:11434/v1"
+  },
+  "inferenceBackend": "ollama-cuda",
+  "environment": {
+    "hostRole": "controller-and-inference",
+    "hostId": "rtx-4070-local",
+    "os": "win32",
+    "arch": "x64",
+    "nodeVersion": "v24.21.0",
+    "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+    "inferenceBackend": "ollama-cuda",
+    "hardwareProfile": {
+      "cpu": "AMD Ryzen 5 5600XT",
+      "ramGb": 32,
+      "gpu": "RTX 4070",
+      "vramGb": 12,
+      "inferenceMode": "cuda"
+    }
+  },
+  "fixedVariables": {
+    "sameInput": true,
+    "sameModel": true,
+    "sameTarget": true,
+    "sameBenchmark": true,
+    "sameProjector": true,
+    "sameRuntimeWorkflow": true,
+    "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+  }
+}

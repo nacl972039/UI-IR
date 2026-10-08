@@ -1,0 +1,53 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-r2-runtime-id-diagnostic-projector-compat-manifest",
+  "experimentId": "llm-uiir-r2-runtime-id-diagnostic-projector-compat-v0.1",
+  "projectorVersion": "web-projector-compat-v0.1",
+  "projectorCompatibilityVersion": "web-projector-compat-v0.1",
+  "createdAt": "2026-10-08T05:09:16.559Z",
+  "sourceExperimentPaths": [
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-c.json",
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-d.json"
+  ],
+  "sourceR1Archives": [
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-c.json",
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-d.json"
+  ],
+  "sourceR2Archive": "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\r2-runtime-id-diagnostic",
+  "caseIds": [
+    "interactive-form.web.baseline",
+    "interactive-form.web.accessibility"
+  ],
+  "caseCount": 2,
+  "modelCalls": 0,
+  "target": "web",
+  "browser": {
+    "headless": true
+  },
+  "locatorModes": [
+    "fixed-id",
+    "semantic-locator",
+    "renamed-id-semantic-locator"
+  ],
+  "fixedVariables": {
+    "uiIr": "accepted R1 UI-IR",
+    "projector": "web-projector-compat-v0.1",
+    "browser": "existing Web workflow runner",
+    "actions": "benchmark workflow actions",
+    "assertions": "benchmark state/event/transition/binding assertions",
+    "screenRootRule": "screen.id === root"
+  },
+  "changedVariables": [
+    "web projector compatibility"
+  ],
+  "diagnosticControls": {
+    "locatorModes": [
+      "fixed-id",
+      "semantic-locator",
+      "renamed-id-semantic-locator"
+    ],
+    "projectorOnlyChange": true
+  },
+  "oldR2ArchiveReadOnly": true,
+  "oldExperimentsReadOnly": true
+}

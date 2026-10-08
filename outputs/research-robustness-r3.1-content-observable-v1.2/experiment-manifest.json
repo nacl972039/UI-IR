@@ -1,0 +1,16 @@
+{
+  "version": "1.2",
+  "experiment": "r3.1-content-observable",
+  "parentExperiment": "research-robustness-v1.1",
+  "target": "web",
+  "scope": "12 eligible Web cases, content-only text mutations",
+  "oracle": "external-observable visible DOM text assertion",
+  "projection": "slot-aware Web research projection",
+  "mutation": {
+    "kind": "text",
+    "expectedChannel": "content",
+    "target": "source Content node uiIrId"
+  },
+  "historicalOutputsReadOnly": true,
+  "summaryPath": "run-summary.json"
+}

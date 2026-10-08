@@ -1,0 +1,39 @@
+{
+  "caseId": "native.flutter.interactive-form",
+  "benchmarkManifest": {
+    "version": "1.0",
+    "kind": "ui-ir-benchmark-manifest",
+    "caseId": "native.flutter.interactive-form",
+    "family": "interactive-form",
+    "target": "flutter",
+    "activeChannels": ["structure", "content", "state", "events", "transitions", "bindings", "accessibility"],
+    "source": { "kind": "ui-ir", "digest": { "algorithm": "fnv1a32", "value": "fnv1a32-a46a418a" } },
+    "artifact": { "kind": "projected-artifact", "digest": { "algorithm": "fnv1a32", "value": "fnv1a32-a46a418a" } },
+    "workflow": { "steps": [{ "id": "submit", "action": "click", "target": { "uiIrId": "form-submit" } }], "assertions": [] },
+    "viewport": { "width": 1080, "height": 1920, "deviceScaleFactor": 1 },
+    "environment": { "browser": "android-emulator", "network": "offline", "resources": "offline", "animations": "disabled", "fontFamily": null },
+    "requiredRuntimeChannels": ["compile", "runtime", "semanticTree", "screenshot"],
+    "lossBudget": { "allowed": [], "records": [] },
+    "provenance": { "sourceTool": "native-fixture", "sourceId": "fixture:flutter:interactive-form:v1", "importedAt": "2026-09-19", "digestMeaning": "fixture source digest; not a canonical UI-IR conversion proof" }
+  },
+  "strictEvidence": true,
+  "expectedSemanticTreePath": "flutter-semantic-tree.json",
+  "referenceScreenshotPath": "flutter-reference.png",
+  "referenceScreenshotDigest": "fnv1a32-c9aa7758",
+  "referenceProvenance": {
+    "sourceTool": "manual-native-layout-oracle",
+    "sourceId": "manual:flutter:interactive-form:v1",
+    "oracleMethod": "standalone-layout-render-not-projector",
+    "generatorVersion": "manual-layout-v1",
+    "status": "provisional-until-device-calibrated"
+  },
+  "behaviorFixture": { "status": "declared", "required": true, "marker": "UI_IR_BEHAVIOR_FIXTURE=pass" },
+  "toolchainVersion": { "flutter": "3.24.5", "androidApi": "35" },
+  "environment": { "os": "linux", "device": "android-emulator" },
+  "commands": {
+    "compile": { "command": "flutter", "args": ["build", "apk"], "cwd": "docs/research/native/fixtures/flutter", "artifactPath": "app-debug.apk", "artifactSourcePath": "build/app/outputs/flutter-apk/app-debug.apk" },
+    "runtime": { "command": "bash", "args": ["-lc", "flutter test integration_test -d emulator-5554 && adb shell am start -n com.example.uiir_flutter_fixture/.MainActivity && echo UI_IR_BEHAVIOR_FIXTURE=pass"], "cwd": "docs/research/native/fixtures/flutter", "artifactPath": "runtime.log" },
+    "semanticTree": { "command": "adb", "args": ["shell", "sh", "-c", "uiautomator dump /sdcard/window.xml && cat /sdcard/window.xml"], "cwd": "docs/research/native/fixtures/flutter", "artifactPath": "semantic-tree.xml" },
+    "screenshot": { "command": "adb", "args": ["exec-out", "screencap", "-p"], "cwd": "docs/research/native/fixtures/flutter", "artifactPath": "screenshot.png" }
+  }
+}

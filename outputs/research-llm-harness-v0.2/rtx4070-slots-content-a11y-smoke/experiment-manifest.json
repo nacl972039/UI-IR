@@ -1,0 +1,53 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-llm-harness-host-manifest",
+  "experimentId": "llm-uiir-harness-v0.2-rtx-4070-local-smoke",
+  "target": "web",
+  "groups": [
+    "A",
+    "C",
+    "D"
+  ],
+  "caseIds": [
+    "interactive-form.web.baseline"
+  ],
+  "model": {
+    "name": "qwen2.5-coder:7b",
+    "fallbackName": null,
+    "backend": "ollama-cuda",
+    "quantization": "Q4_K_M",
+    "contextLength": 8192,
+    "temperature": 0,
+    "seed": 7
+  },
+  "provider": {
+    "name": "ollama",
+    "baseURL": "http://127.0.0.1:11434/v1"
+  },
+  "inferenceBackend": "ollama-cuda",
+  "environment": {
+    "hostRole": "controller-and-inference",
+    "hostId": "rtx-4070-local-smoke",
+    "os": "win32",
+    "arch": "x64",
+    "nodeVersion": "v24.21.0",
+    "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+    "inferenceBackend": "ollama-cuda",
+    "hardwareProfile": {
+      "cpu": "AMD Ryzen 5 5600XT",
+      "ramGb": 32,
+      "gpu": "RTX 4070",
+      "vramGb": 12,
+      "inferenceMode": "cuda"
+    }
+  },
+  "fixedVariables": {
+    "sameInput": true,
+    "sameModel": true,
+    "sameTarget": true,
+    "sameBenchmark": true,
+    "sameProjector": true,
+    "sameRuntimeWorkflow": true,
+    "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": "1",
+  "target": "web",
+  "mode": "browser-workflow",
+  "scope": "traceable-runtime",
+  "status": "fail",
+  "channels": {
+    "structure": "unavailable",
+    "content": "fail",
+    "assets": "unavailable",
+    "state": "unavailable",
+    "events": "unavailable",
+    "transitions": "unavailable",
+    "bindings": "unavailable"
+  },
+  "scenarios": [
+    {
+      "status": "fail",
+      "steps": [],
+      "assertions": [
+        {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        }
+      ],
+      "losses": [
+        {
+          "assertion": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "__UI_IR_R3_1_MUTATED__"
+        }
+      ]
+    }
+  ],
+  "screenshots": [],
+  "losses": [
+    {
+      "field": "runtimeErrors",
+      "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+      "severity": "warn",
+      "allowed": false
+    },
+    {
+      "field": "runtimeResourceErrors",
+      "url": "asset://static-summary",
+      "message": "net::ERR_UNKNOWN_URL_SCHEME",
+      "severity": "warn",
+      "allowed": false
+    }
+  ],
+  "evidence": {
+    "browserAvailable": true,
+    "runtimeHookAvailable": false,
+    "oracle": "external-observable",
+    "browserVersion": "153.0.8010.12",
+    "console": [
+      {
+        "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+        "type": "error"
+      }
+    ],
+    "network": [
+      {
+        "url": "asset://static-summary",
+        "failure": "net::ERR_UNKNOWN_URL_SCHEME"
+      }
+    ]
+  }
+}

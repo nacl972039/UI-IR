@@ -1,0 +1,76 @@
+{
+  "steps": [
+    {
+      "id": "submit-form",
+      "action": "click",
+      "target": {
+        "uiIrId": "form-submit"
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "id": "structure",
+      "afterStep": "submit-form",
+      "channel": "structure",
+      "path": "window.__UI_IR_RUNTIME__.snapshot",
+      "expected": {}
+    },
+    {
+      "id": "content",
+      "afterStep": "submit-form",
+      "channel": "content",
+      "path": "window.__UI_IR_RUNTIME__.snapshot",
+      "expected": {}
+    },
+    {
+      "id": "assets",
+      "afterStep": "submit-form",
+      "channel": "assets",
+      "path": "window.__UI_IR_RUNTIME__.snapshot",
+      "expected": {}
+    },
+    {
+      "id": "state",
+      "afterStep": "submit-form",
+      "channel": "state",
+      "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+      "expected": true
+    },
+    {
+      "id": "events",
+      "afterStep": "submit-form",
+      "channel": "events",
+      "path": "window.__UI_IR_RUNTIME__.events",
+      "expected": [
+        {
+          "id": "event:form:submit",
+          "nodeId": "form-submit",
+          "trigger": "tap"
+        }
+      ]
+    },
+    {
+      "id": "transitions",
+      "afterStep": "submit-form",
+      "channel": "transitions",
+      "path": "window.__UI_IR_RUNTIME__.transitions",
+      "expected": [
+        {
+          "id": "transition:form:submit",
+          "eventId": "event:form:submit",
+          "from": "state:form:loading",
+          "to": "state:form:error",
+          "status": "applied"
+        }
+      ]
+    },
+    {
+      "id": "bindings",
+      "afterStep": "submit-form",
+      "channel": "bindings",
+      "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+      "expected": true
+    }
+  ]
+}

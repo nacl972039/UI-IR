@@ -1,3 +1,5 @@
+import { normalizeIntent } from "./semantic.js"
+
 export const UI_IR_VERSION = "0.1"
 
 const CORE_PRIMITIVES = Object.freeze([
@@ -34,11 +36,13 @@ const NODE_KEYS = new Set([
   "layout",
   "typography",
   "children",
+  "slots",
   "role",
   "subRole",
   "themeMark",
   "tokens",
   "deleted",
+  "accessibility",
 ])
 
 function isRecord(value) {
@@ -177,7 +181,7 @@ function normalizeDesignMd(input) {
 
 function copyKnownMeta(node) {
   const out = {}
-  for (const key of ["role", "subRole", "themeMark", "tokens", "deleted"]) {
+  for (const key of ["role", "subRole", "themeMark", "tokens", "deleted", "accessibility"]) {
     if (Object.prototype.hasOwnProperty.call(node, key) && node[key] !== undefined) {
       out[key] = clone(node[key])
     }
@@ -200,22 +204,33 @@ function resolveNodeReference(ref, nodes) {
   return null
 }
 
+function normalizeNodeCollection(values, context) {
+  return (Array.isArray(values) ? values : [])
+    .map((childRef) => normalizeNode(resolveNodeReference(childRef, context.nodes), context, false))
+    .filter(Boolean)
+}
+
+function normalizeSlots(node, context) {
+  if (!isRecord(node?.slots)) return undefined
+  return Object.fromEntries(
+    Object.entries(node.slots).map(([name, values]) => [name, normalizeNodeCollection(values, context)]),
+  )
+}
+
 function normalizeNode(node, context, isRoot = false) {
   if (!isRecord(node)) return null
   const resolvedType = String(node.kind || node.type || (isRoot ? "Screen" : "Component"))
   const props = clone(node.props || {})
-  const children = []
-  for (const childRef of Array.isArray(node.children) ? node.children : []) {
-    const childNode = normalizeNode(resolveNodeReference(childRef, context.nodes), context, false)
-    if (childNode) children.push(childNode)
-  }
+  const children = normalizeNodeCollection(node.children, context)
 
   const meta = copyKnownMeta(node)
+  const slots = normalizeSlots(node, context)
+  if (slots) meta.slots = slots
   const extras = copyExtraNodeFields(node)
 
   if (isRoot || resolvedType === "Screen" || node.type === "Screen") {
     return {
-      id: String(node.id || context.rootId || "root"),
+      id: node.id == null || node.id === "" ? context.rootId || "root" : String(node.id),
       kind: "Screen",
       legacyType: node.legacyType || node.type || "List",
       layout: clone(node.layout || { gap: props.gap || "md" }),
@@ -228,7 +243,7 @@ function normalizeNode(node, context, isRoot = false) {
 
   if (resolvedType === "Content" || node.type === "Text") {
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: "Content",
       legacyType: node.legacyType || node.type || "Text",
       contentKind: node.contentKind || "text",
@@ -242,7 +257,7 @@ function normalizeNode(node, context, isRoot = false) {
 
   if (resolvedType === "Image") {
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: "Asset",
       legacyType: node.legacyType || "Image",
       assetKind: "image",
@@ -255,7 +270,7 @@ function normalizeNode(node, context, isRoot = false) {
 
   if (node.kind === "Asset") {
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: "Asset",
       legacyType: node.legacyType || node.assetKind || "Asset",
       assetKind: node.assetKind || "asset",
@@ -269,7 +284,7 @@ function normalizeNode(node, context, isRoot = false) {
 
   if (resolvedType === "Icon") {
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: "Asset",
       legacyType: node.legacyType || "Icon",
       assetKind: "glyph",
@@ -283,7 +298,7 @@ function normalizeNode(node, context, isRoot = false) {
   if (resolvedType === "List" || resolvedType === "Card" || resolvedType === "Sheet" || node.kind === "Container") {
     const legacyType = node.legacyType || node.containerKind || node.type || resolvedType
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: "Container",
       legacyType,
       containerKind: node.containerKind || legacyType,
@@ -297,7 +312,7 @@ function normalizeNode(node, context, isRoot = false) {
 
   if (CORE_PRIMITIVES.includes(resolvedType)) {
     return {
-      id: String(node.id),
+      id: node.id == null || node.id === "" ? undefined : String(node.id),
       kind: resolvedType,
       legacyType: node.legacyType,
       component: node.component,
@@ -309,7 +324,7 @@ function normalizeNode(node, context, isRoot = false) {
   }
 
   return {
-    id: String(node.id),
+    id: node.id == null || node.id === "" ? undefined : String(node.id),
     kind: "Component",
     legacyType: node.legacyType || node.type || resolvedType,
     component: node.component || node.type || resolvedType,
@@ -373,6 +388,9 @@ function collectBindings(node, out = []) {
     })
   }
   for (const child of node.children || []) collectBindings(child, out)
+  for (const values of Object.values(node.slots || {})) {
+    for (const child of Array.isArray(values) ? values : []) collectBindings(child, out)
+  }
   return out
 }
 
@@ -428,6 +446,9 @@ function collectStates(node, out = []) {
     })
   }
   for (const child of node.children || []) collectStates(child, out)
+  for (const values of Object.values(node.slots || {})) {
+    for (const child of Array.isArray(values) ? values : []) collectStates(child, out)
+  }
   return out
 }
 
@@ -444,6 +465,9 @@ function collectEvents(node, out = []) {
     })
   }
   for (const child of node.children || []) collectEvents(child, out)
+  for (const values of Object.values(node.slots || {})) {
+    for (const child of Array.isArray(values) ? values : []) collectEvents(child, out)
+  }
   return out
 }
 
@@ -470,6 +494,9 @@ function collectTransitions(node, out = []) {
     })
   }
   for (const child of node.children || []) collectTransitions(child, out)
+  for (const values of Object.values(node.slots || {})) {
+    for (const child of Array.isArray(values) ? values : []) collectTransitions(child, out)
+  }
   return out
 }
 
@@ -484,10 +511,26 @@ function collectAssets(node, out = []) {
     })
   }
   for (const child of node.children || []) collectAssets(child, out)
+  for (const values of Object.values(node.slots || {})) {
+    for (const child of Array.isArray(values) ? values : []) collectAssets(child, out)
+  }
   return out
 }
 
-function buildUiIrDocument({ name, screen, tokens, sourceUiMdPath, extensions, provenance, lossBudget, capabilities, states, events, transitions, bindings }) {
+function mergeAssets(declaredAssets, derivedAssets) {
+  const result = []
+  const seen = new Set()
+  for (const asset of [...(Array.isArray(declaredAssets) ? declaredAssets : []), ...(Array.isArray(derivedAssets) ? derivedAssets : [])]) {
+    if (!isRecord(asset)) continue
+    const key = String(asset.id || asset.nodeId || asset.source || JSON.stringify(asset))
+    if (seen.has(key)) continue
+    seen.add(key)
+    result.push(clone(asset))
+  }
+  return result
+}
+
+function buildUiIrDocument({ name, screen, tokens, assets, sourceUiMdPath, extensions, provenance, lossBudget, capabilities, states, events, transitions, bindings, intent }) {
   const canonicalScreen = isRecord(screen) && screen.kind ? screen : normalizeNode(screen, { nodes: {}, rootId: "root" }, true)
   return {
     version: UI_IR_VERSION,
@@ -497,7 +540,8 @@ function buildUiIrDocument({ name, screen, tokens, sourceUiMdPath, extensions, p
     primitives: [...CORE_PRIMITIVES],
     tokens: normalizeDesignTokens(tokens || {}),
     screen: canonicalScreen || { id: "root", kind: "Screen", children: [] },
-    assets: collectAssets(canonicalScreen),
+    intent: normalizeIntent(intent, extensions),
+    assets: mergeAssets(assets, collectAssets(canonicalScreen)),
     states: Array.isArray(states) ? clone(states) : collectStates(canonicalScreen),
     events: Array.isArray(events) ? clone(events) : collectEvents(canonicalScreen),
     transitions: Array.isArray(transitions) ? clone(transitions) : collectTransitions(canonicalScreen),
@@ -539,6 +583,10 @@ function extractUnknownRootFields(input) {
     "events",
     "transitions",
     "bindings",
+    "intent",
+    "provenance",
+    "lossBudget",
+    "capabilities",
     "extensions",
   ])
   const out = {}
@@ -568,6 +616,17 @@ function collectStitchLosses(input) {
   }
   return records
 }
+
+function hasOpaqueIntentData(intent) {
+  if (!isRecord(intent)) return false
+  if (Object.keys(intent).some((key) => !["goal", "constraints"].includes(key))) return true
+  if (!Array.isArray(intent.constraints)) return Object.prototype.hasOwnProperty.call(intent, "constraints")
+  return intent.constraints.some((constraint) => {
+    if (!isRecord(constraint)) return true
+    return Object.keys(constraint).some((key) => !["id", "kind", "value", "severity"].includes(key))
+  })
+}
+
 function importUiIrDocument(input) {
   const source = String(input?.source || (input?.kind === "ui-ir" ? "ui-json" : "ui-json"))
   const tokens = normalizeDesignTokens(input?.tokens || input?.designTokens || {})
@@ -575,12 +634,18 @@ function importUiIrDocument(input) {
   const designMdDoc = designMd ? normalizeDesignMd(designMd) : undefined
   const extensions = mergeExtensions(input?.extensions, {
     ...extractUnknownRootFields(input),
-    importedFrom: {
-      source,
-      format: input?.kind === "ui-ir" ? "ui-json" : source,
-    },
+    ...(Object.prototype.hasOwnProperty.call(input?.extensions || {}, "importedFrom") ? {} : {
+      importedFrom: {
+        source,
+        format: input?.kind === "ui-ir" ? "ui-json" : source,
+      },
+    }),
     ...(designMdDoc ? { designMd: designMdDoc } : {}),
   })
+  const legacyIntent = isRecord(extensions.intent) ? clone(extensions.intent) : null
+  const intent = normalizeIntent(input?.intent, extensions)
+  delete extensions.intent
+  if (legacyIntent && (isRecord(input?.intent) || hasOpaqueIntentData(legacyIntent))) extensions.intent = legacyIntent
 
   let screen = input?.screen || input?.root || null
   if (source === "stitch") {
@@ -612,6 +677,7 @@ function importUiIrDocument(input) {
     name: input?.name || screen.id || "ui-ir",
     screen,
     tokens,
+    assets: input?.assets,
     sourceUiMdPath: input?.sourceUiMdPath || "UI.md",
     extensions,
     provenance: input?.provenance,
@@ -621,6 +687,7 @@ function importUiIrDocument(input) {
     events: input?.events,
     transitions: input?.transitions,
     bindings: input?.bindings,
+    intent,
   })
 }
 

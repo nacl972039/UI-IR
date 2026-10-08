@@ -10,7 +10,23 @@
     "dev": "concurrently -n web,api -c cyan,magenta \"npm run dev:web\" \"npm run dev:server\"",
     "build": "vite build",
     "preview": "vite preview --port 4173",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:ui-ir": "node --test packages/ui-ir/tests/*.test.mjs",
+    "test:ui-ir:web-workflow": "node --test packages/ui-ir/tests/workflow-web.test.mjs packages/ui-ir/tests/workflow-web.integration.test.mjs",
+    "research:dataset-manifest": "node scripts/research/generate-web-dataset-manifest.mjs",
+    "research:dataset": "node scripts/research/dataset-experiment-runner.mjs",
+    "research:native": "node scripts/research/native-evidence-runner.mjs",
+    "research:references": "node scripts/research/generate-independent-references.mjs",
+    "research:mutations": "node scripts/research/web-mutation-runner.mjs",
+    "research:mutations:r3.1:content": "node scripts/research/web-content-r3.1-runner.mjs",
+    "research:llm-harness": "node scripts/research/llm-uiir-harness-runner.mjs",
+    "research:llm-harness:r2:runtime-id": "node scripts/research/llm-uiir-harness-runner.mjs --mode r2",
+    "research:llm-harness:r2:projector-compat": "node scripts/research/llm-uiir-harness-runner.mjs --mode r2-projector-compat",
+    "research:llm-harness:rtx4070:smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/research/run-llm-uiir-harness-rtx4070.ps1 -ConfigPath config/llm-uiir-rtx4070-smoke.json",
+    "research:llm-harness:hosted:smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/research/run-llm-uiir-harness-hosted.ps1 -ConfigPath config/llm-uiir-hosted-smoke.example.json",
+    "research:llm-harness:hosted": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/research/run-llm-uiir-harness-hosted.ps1 -ConfigPath config/llm-uiir-hosted.example.json",
+    "research:llm-harness:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/research/run-llm-uiir-harness-host.ps1 -ConfigPath config/llm-uiir-local.json",
+    "research:llm-harness:local:smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/research/run-llm-uiir-harness-host.ps1 -ConfigPath config/llm-uiir-local-smoke.json"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -21,8 +37,10 @@
     "@types/react": "^18.3.5",
     "@types/react-dom": "^18.3.0",
     "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.1",
+    "jsdom": "^30.0.1",
+    "playwright": "1.63.0",
     "typescript": "^5.5.4",
-    "vite": "^5.4.2",
-    "concurrently": "^9.0.1"
+    "vite": "^5.4.2"
   }
 }

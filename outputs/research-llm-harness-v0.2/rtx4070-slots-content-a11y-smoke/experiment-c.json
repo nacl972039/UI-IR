@@ -1,0 +1,4233 @@
+{
+  "version": "0.2",
+  "kind": "ui-ir-llm-harness-experiment",
+  "experimentManifest": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-batch-manifest",
+    "experimentId": "llm-uiir-harness-v0.2",
+    "caseId": null,
+    "group": "C",
+    "model": {
+      "name": "qwen2.5-coder:7b",
+      "quantization": "Q4_K_M",
+      "backend": "ollama-cuda",
+      "contextLength": 8192,
+      "temperature": 0,
+      "seed": 7
+    },
+    "provider": {
+      "name": "ollama",
+      "baseURL": "http://127.0.0.1:11434/v1"
+    },
+    "promptDigest": null,
+    "inputDigest": null,
+    "proposalDigest": null,
+    "finalProposalDigest": null,
+    "target": "web",
+    "projectorVersion": "existing-ui-ir-projector",
+    "validatorVersion": "existing-ui-ir-validator",
+    "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+    "environment": {
+      "hostRole": "controller-and-inference",
+      "hostId": "rtx-4070-local-smoke",
+      "os": "win32",
+      "arch": "x64",
+      "nodeVersion": "v24.21.0",
+      "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+      "inferenceBackend": "ollama-cuda",
+      "hardwareProfile": {
+        "cpu": "AMD Ryzen 5 5600XT",
+        "ramGb": 32,
+        "gpu": "RTX 4070",
+        "vramGb": 12
+      }
+    },
+    "seed": 7,
+    "temperature": 0,
+    "contextLength": 8192,
+    "caseIds": [
+      "interactive-form.web.baseline"
+    ],
+    "caseCount": 1,
+    "fixedVariables": {
+      "target": "web",
+      "projector": "existing-ui-ir-projector",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+    }
+  },
+  "protocol": {
+    "version": "0.2",
+    "group": "C",
+    "fixedVariables": {
+      "target": "web",
+      "projector": "existing-ui-ir-projector",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+    },
+    "repairLoop": false,
+    "benchmark": "ui-ir-web-research-v1",
+    "caseCount": 1
+  },
+  "runs": [
+    {
+      "version": "0.2",
+      "kind": "ui-ir-llm-harness-run",
+      "status": "accepted",
+      "input": {
+        "prompt": "Reconstruct the interactive-form interface (baseline). Preserve the requested UI structure, content, assets, reusable slots, state, events, transitions, bindings, and accessibility semantics. Return a UI-IR JSON proposal rather than platform-specific code.",
+        "expectedChannels": [
+          "structure",
+          "content",
+          "state",
+          "events",
+          "transitions",
+          "bindings"
+        ],
+        "benchmarkCaseId": "interactive-form.web.baseline",
+        "provenance": {
+          "sourceTool": "ui-ir-harness-runner",
+          "sourceFormat": "ui-ir-dataset-manifest",
+          "sourceId": "synthetic:web:interactive-form:baseline"
+        }
+      },
+      "model": {
+        "name": "qwen2.5-coder:7b",
+        "quantization": "Q4_K_M",
+        "backend": "ollama-cuda",
+        "contextLength": 8192,
+        "temperature": 0,
+        "seed": 7
+      },
+      "proposal": {
+        "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"form-fields\",\n            \"type\": \"container\",\n            \"props\": {\n              \"layout\": \"vertical\"\n            },\n            \"children\": [\n              {\n                \"id\": \"name-field\",\n                \"type\": \"input\",\n                \"props\": {\n                  \"label\": \"Name\",\n                  \"placeholder\": \"Enter your name\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Name input field\"\n                }\n              },\n              {\n                \"id\": \"email-field\",\n                \"type\": \"input\",\n                \"props\": {\n                  \"label\": \"Email\",\n                  \"placeholder\": \"Enter your email\",\n                  \"type\": \"email\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Email input field\"\n                }\n              },\n              {\n                \"id\": \"submit-button\",\n                \"type\": \"button\",\n                \"props\": {\n                  \"label\": \"Submit\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Submit button\"\n                }\n              }\n            ]\n          }\n        ]\n      }\n    ]\n  },\n  \"tokens\": {\n    \"colors\": {\n      \"primary\": \"#007bff\",\n      \"secondary\": \"#6c757d\",\n      \"success\": \"#28a745\",\n      \"danger\": \"#dc3545\"\n    },\n    \"fonts\": {\n      \"primary\": \"Arial, sans-serif\",\n      \"secondary\": \"Helvetica, sans-serif\"\n    }\n  },\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.jpg\"\n    }\n  ],\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"props\": {\n        \"form-background\": {\n          \"opacity\": 1\n        }\n      }\n    },\n    {\n      \"id\": \"hover\",\n      \"props\": {\n        \"form-background\": {\n          \"opacity\": 0.8\n        }\n      }\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"submit\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"form-background-hover\",\n      \"from\": \"default\",\n      \"to\": \"hover\",\n      \"duration\": 0.3,\n      \"easing\": \"ease-in-out\"\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"form-background-bind\",\n      \"target\": \"form-background\",\n      \"state\": \"default\"\n    }\n  ]\n}",
+        "parsed": {
+          "screen": {
+            "id": "root",
+            "children": [
+              {
+                "id": "form-container",
+                "type": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "type": "text",
+                    "text": "Interactive Form"
+                  },
+                  {
+                    "id": "form-fields",
+                    "type": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "name-field",
+                        "type": "input",
+                        "props": {
+                          "label": "Name",
+                          "placeholder": "Enter your name"
+                        },
+                        "accessibility": {
+                          "label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "email-field",
+                        "type": "input",
+                        "props": {
+                          "label": "Email",
+                          "placeholder": "Enter your email",
+                          "type": "email"
+                        },
+                        "accessibility": {
+                          "label": "Email input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "type": "button",
+                        "props": {
+                          "label": "Submit"
+                        },
+                        "accessibility": {
+                          "label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "tokens": {
+            "colors": {
+              "primary": "#007bff",
+              "secondary": "#6c757d",
+              "success": "#28a745",
+              "danger": "#dc3545"
+            },
+            "fonts": {
+              "primary": "Arial, sans-serif",
+              "secondary": "Helvetica, sans-serif"
+            }
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.jpg"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "props": {
+                "form-background": {
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "id": "hover",
+              "props": {
+                "form-background": {
+                  "opacity": 0.8
+                }
+              }
+            }
+          ],
+          "events": [
+            {
+              "id": "submit",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "form-background-hover",
+              "from": "default",
+              "to": "hover",
+              "duration": 0.3,
+              "easing": "ease-in-out"
+            }
+          ],
+          "bindings": [
+            {
+              "id": "form-background-bind",
+              "target": "form-background",
+              "state": "default"
+            }
+          ]
+        },
+        "normalized": {
+          "version": "0.1",
+          "kind": "ui-ir",
+          "name": "root",
+          "sourceUiMdPath": "UI.md",
+          "primitives": [
+            "Screen",
+            "Container",
+            "Component",
+            "Token",
+            "Asset",
+            "Content",
+            "State",
+            "Event",
+            "Transition",
+            "Binding"
+          ],
+          "tokens": {
+            "colors": {
+              "primary": "#007bff",
+              "secondary": "#6c757d",
+              "success": "#28a745",
+              "danger": "#dc3545"
+            },
+            "fonts": {
+              "primary": "Arial, sans-serif",
+              "secondary": "Helvetica, sans-serif"
+            }
+          },
+          "screen": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "layout": {
+              "gap": "md"
+            },
+            "props": {},
+            "children": [
+              {
+                "id": "form-container",
+                "kind": "Component",
+                "legacyType": "container",
+                "component": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "kind": "Component",
+                    "legacyType": "text",
+                    "component": "text",
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "id": "form-fields",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "component": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "name-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "label": "Name",
+                          "placeholder": "Enter your name"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "email-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "label": "Email",
+                          "placeholder": "Enter your email",
+                          "type": "email"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Email input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "kind": "Component",
+                        "legacyType": "button",
+                        "component": "button",
+                        "props": {
+                          "label": "Submit"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.jpg"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "props": {
+                "form-background": {
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "id": "hover",
+              "props": {
+                "form-background": {
+                  "opacity": 0.8
+                }
+              }
+            }
+          ],
+          "events": [
+            {
+              "id": "submit",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "form-background-hover",
+              "from": "default",
+              "to": "hover",
+              "duration": 0.3,
+              "easing": "ease-in-out"
+            }
+          ],
+          "bindings": [
+            {
+              "id": "form-background-bind",
+              "target": "form-background",
+              "state": "default"
+            }
+          ],
+          "provenance": {
+            "sourceTool": "importer",
+            "sourceFormat": "UI.md",
+            "normalizedBy": "importUiIrDocument"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": []
+          },
+          "capabilities": {},
+          "extensions": {
+            "importedFrom": {
+              "source": "ui-json",
+              "format": "ui-json"
+            }
+          }
+        },
+        "structural": {
+          "valid": true,
+          "issues": [],
+          "ignoredPaths": [],
+          "inputKind": "source-document",
+          "promotedChannels": [],
+          "promotedRecords": []
+        },
+        "semantic": {
+          "valid": true,
+          "expectedChannels": [
+            "structure",
+            "content",
+            "state",
+            "events",
+            "transitions",
+            "bindings"
+          ],
+          "presentChannels": [
+            "structure",
+            "tokens",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "declaredChannels": [
+            "structure",
+            "tokens",
+            "content",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "derivedChannels": [],
+          "missingChannels": [],
+          "semanticChannelCompleteness": 1,
+          "semanticValidity": 1,
+          "semanticConflictCount": 0,
+          "conflicts": [],
+          "clarificationRecords": [],
+          "issues": []
+        }
+      },
+      "finalProposal": {
+        "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"form-fields\",\n            \"type\": \"container\",\n            \"props\": {\n              \"layout\": \"vertical\"\n            },\n            \"children\": [\n              {\n                \"id\": \"name-field\",\n                \"type\": \"input\",\n                \"props\": {\n                  \"label\": \"Name\",\n                  \"placeholder\": \"Enter your name\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Name input field\"\n                }\n              },\n              {\n                \"id\": \"email-field\",\n                \"type\": \"input\",\n                \"props\": {\n                  \"label\": \"Email\",\n                  \"placeholder\": \"Enter your email\",\n                  \"type\": \"email\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Email input field\"\n                }\n              },\n              {\n                \"id\": \"submit-button\",\n                \"type\": \"button\",\n                \"props\": {\n                  \"label\": \"Submit\"\n                },\n                \"accessibility\": {\n                  \"label\": \"Submit button\"\n                }\n              }\n            ]\n          }\n        ]\n      }\n    ]\n  },\n  \"tokens\": {\n    \"colors\": {\n      \"primary\": \"#007bff\",\n      \"secondary\": \"#6c757d\",\n      \"success\": \"#28a745\",\n      \"danger\": \"#dc3545\"\n    },\n    \"fonts\": {\n      \"primary\": \"Arial, sans-serif\",\n      \"secondary\": \"Helvetica, sans-serif\"\n    }\n  },\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.jpg\"\n    }\n  ],\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"props\": {\n        \"form-background\": {\n          \"opacity\": 1\n        }\n      }\n    },\n    {\n      \"id\": \"hover\",\n      \"props\": {\n        \"form-background\": {\n          \"opacity\": 0.8\n        }\n      }\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"submit\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"form-background-hover\",\n      \"from\": \"default\",\n      \"to\": \"hover\",\n      \"duration\": 0.3,\n      \"easing\": \"ease-in-out\"\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"form-background-bind\",\n      \"target\": \"form-background\",\n      \"state\": \"default\"\n    }\n  ]\n}",
+        "parsed": {
+          "screen": {
+            "id": "root",
+            "children": [
+              {
+                "id": "form-container",
+                "type": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "type": "text",
+                    "text": "Interactive Form"
+                  },
+                  {
+                    "id": "form-fields",
+                    "type": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "name-field",
+                        "type": "input",
+                        "props": {
+                          "label": "Name",
+                          "placeholder": "Enter your name"
+                        },
+                        "accessibility": {
+                          "label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "email-field",
+                        "type": "input",
+                        "props": {
+                          "label": "Email",
+                          "placeholder": "Enter your email",
+                          "type": "email"
+                        },
+                        "accessibility": {
+                          "label": "Email input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "type": "button",
+                        "props": {
+                          "label": "Submit"
+                        },
+                        "accessibility": {
+                          "label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "tokens": {
+            "colors": {
+              "primary": "#007bff",
+              "secondary": "#6c757d",
+              "success": "#28a745",
+              "danger": "#dc3545"
+            },
+            "fonts": {
+              "primary": "Arial, sans-serif",
+              "secondary": "Helvetica, sans-serif"
+            }
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.jpg"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "props": {
+                "form-background": {
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "id": "hover",
+              "props": {
+                "form-background": {
+                  "opacity": 0.8
+                }
+              }
+            }
+          ],
+          "events": [
+            {
+              "id": "submit",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "form-background-hover",
+              "from": "default",
+              "to": "hover",
+              "duration": 0.3,
+              "easing": "ease-in-out"
+            }
+          ],
+          "bindings": [
+            {
+              "id": "form-background-bind",
+              "target": "form-background",
+              "state": "default"
+            }
+          ]
+        },
+        "normalized": {
+          "version": "0.1",
+          "kind": "ui-ir",
+          "name": "root",
+          "sourceUiMdPath": "UI.md",
+          "primitives": [
+            "Screen",
+            "Container",
+            "Component",
+            "Token",
+            "Asset",
+            "Content",
+            "State",
+            "Event",
+            "Transition",
+            "Binding"
+          ],
+          "tokens": {
+            "colors": {
+              "primary": "#007bff",
+              "secondary": "#6c757d",
+              "success": "#28a745",
+              "danger": "#dc3545"
+            },
+            "fonts": {
+              "primary": "Arial, sans-serif",
+              "secondary": "Helvetica, sans-serif"
+            }
+          },
+          "screen": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "layout": {
+              "gap": "md"
+            },
+            "props": {},
+            "children": [
+              {
+                "id": "form-container",
+                "kind": "Component",
+                "legacyType": "container",
+                "component": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "kind": "Component",
+                    "legacyType": "text",
+                    "component": "text",
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "id": "form-fields",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "component": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "name-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "label": "Name",
+                          "placeholder": "Enter your name"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "email-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "label": "Email",
+                          "placeholder": "Enter your email",
+                          "type": "email"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Email input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "kind": "Component",
+                        "legacyType": "button",
+                        "component": "button",
+                        "props": {
+                          "label": "Submit"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.jpg"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "props": {
+                "form-background": {
+                  "opacity": 1
+                }
+              }
+            },
+            {
+              "id": "hover",
+              "props": {
+                "form-background": {
+                  "opacity": 0.8
+                }
+              }
+            }
+          ],
+          "events": [
+            {
+              "id": "submit",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "form-background-hover",
+              "from": "default",
+              "to": "hover",
+              "duration": 0.3,
+              "easing": "ease-in-out"
+            }
+          ],
+          "bindings": [
+            {
+              "id": "form-background-bind",
+              "target": "form-background",
+              "state": "default"
+            }
+          ],
+          "provenance": {
+            "sourceTool": "importer",
+            "sourceFormat": "UI.md",
+            "normalizedBy": "importUiIrDocument"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": []
+          },
+          "capabilities": {},
+          "extensions": {
+            "importedFrom": {
+              "source": "ui-json",
+              "format": "ui-json"
+            }
+          }
+        },
+        "structural": {
+          "valid": true,
+          "issues": [],
+          "ignoredPaths": [],
+          "inputKind": "source-document",
+          "promotedChannels": [],
+          "promotedRecords": []
+        },
+        "semantic": {
+          "valid": true,
+          "expectedChannels": [
+            "structure",
+            "content",
+            "state",
+            "events",
+            "transitions",
+            "bindings"
+          ],
+          "presentChannels": [
+            "structure",
+            "tokens",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "declaredChannels": [
+            "structure",
+            "tokens",
+            "content",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "derivedChannels": [],
+          "missingChannels": [],
+          "semanticChannelCompleteness": 1,
+          "semanticValidity": 1,
+          "semanticConflictCount": 0,
+          "conflicts": [],
+          "clarificationRecords": [],
+          "issues": []
+        }
+      },
+      "clarificationRecords": [],
+      "repairAttempts": [],
+      "acceptedUiIr": {
+        "version": "0.1",
+        "kind": "ui-ir",
+        "name": "root",
+        "sourceUiMdPath": "UI.md",
+        "primitives": [
+          "Screen",
+          "Container",
+          "Component",
+          "Token",
+          "Asset",
+          "Content",
+          "State",
+          "Event",
+          "Transition",
+          "Binding"
+        ],
+        "tokens": {
+          "colors": {
+            "primary": "#007bff",
+            "secondary": "#6c757d",
+            "success": "#28a745",
+            "danger": "#dc3545"
+          },
+          "fonts": {
+            "primary": "Arial, sans-serif",
+            "secondary": "Helvetica, sans-serif"
+          }
+        },
+        "screen": {
+          "id": "root",
+          "kind": "Screen",
+          "legacyType": "List",
+          "layout": {
+            "gap": "md"
+          },
+          "props": {},
+          "children": [
+            {
+              "id": "form-container",
+              "kind": "Component",
+              "legacyType": "container",
+              "component": "container",
+              "props": {
+                "layout": "vertical"
+              },
+              "children": [
+                {
+                  "id": "form-title",
+                  "kind": "Component",
+                  "legacyType": "text",
+                  "component": "text",
+                  "props": {},
+                  "children": []
+                },
+                {
+                  "id": "form-fields",
+                  "kind": "Component",
+                  "legacyType": "container",
+                  "component": "container",
+                  "props": {
+                    "layout": "vertical"
+                  },
+                  "children": [
+                    {
+                      "id": "name-field",
+                      "kind": "Component",
+                      "legacyType": "input",
+                      "component": "input",
+                      "props": {
+                        "label": "Name",
+                        "placeholder": "Enter your name"
+                      },
+                      "children": [],
+                      "accessibility": {
+                        "label": "Name input field"
+                      }
+                    },
+                    {
+                      "id": "email-field",
+                      "kind": "Component",
+                      "legacyType": "input",
+                      "component": "input",
+                      "props": {
+                        "label": "Email",
+                        "placeholder": "Enter your email",
+                        "type": "email"
+                      },
+                      "children": [],
+                      "accessibility": {
+                        "label": "Email input field"
+                      }
+                    },
+                    {
+                      "id": "submit-button",
+                      "kind": "Component",
+                      "legacyType": "button",
+                      "component": "button",
+                      "props": {
+                        "label": "Submit"
+                      },
+                      "children": [],
+                      "accessibility": {
+                        "label": "Submit button"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "intent": {
+          "goal": null,
+          "constraints": []
+        },
+        "assets": [
+          {
+            "id": "form-background",
+            "type": "image",
+            "src": "form-background.jpg"
+          }
+        ],
+        "states": [
+          {
+            "id": "default",
+            "props": {
+              "form-background": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "id": "hover",
+            "props": {
+              "form-background": {
+                "opacity": 0.8
+              }
+            }
+          }
+        ],
+        "events": [
+          {
+            "id": "submit",
+            "type": "click",
+            "target": "submit-button"
+          }
+        ],
+        "transitions": [
+          {
+            "id": "form-background-hover",
+            "from": "default",
+            "to": "hover",
+            "duration": 0.3,
+            "easing": "ease-in-out"
+          }
+        ],
+        "bindings": [
+          {
+            "id": "form-background-bind",
+            "target": "form-background",
+            "state": "default"
+          }
+        ],
+        "provenance": {
+          "sourceTool": "importer",
+          "sourceFormat": "UI.md",
+          "normalizedBy": "importUiIrDocument"
+        },
+        "lossBudget": {
+          "allowed": [],
+          "records": []
+        },
+        "capabilities": {},
+        "extensions": {
+          "importedFrom": {
+            "source": "ui-json",
+            "format": "ui-json"
+          }
+        }
+      },
+      "pipeline": {
+        "target": "web",
+        "projection": {
+          "target": "web",
+          "artifact": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>UI-IR 导出</title>\n<style>\n  body { margin:0; background:#e0e4ea; font-family:-apple-system,\"PingFang SC\",\"Microsoft YaHei\",sans-serif; display:flex; justify-content:center; padding:40px; }\n  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n</style>\n  <script type=\"application/ui-ir+json\" data-ui-ir-manifest=\"0.1\">{\"version\":\"0.1\",\"kind\":\"ui-ir-trace-manifest\",\"target\":\"web\",\"document\":{\"version\":\"0.1\",\"kind\":\"ui-ir\",\"name\":\"root\",\"sourceUiMdPath\":\"UI.md\",\"primitives\":[\"Screen\",\"Container\",\"Component\",\"Token\",\"Asset\",\"Content\",\"State\",\"Event\",\"Transition\",\"Binding\"],\"tokens\":{\"colors\":{\"primary\":\"#007bff\",\"secondary\":\"#6c757d\",\"success\":\"#28a745\",\"danger\":\"#dc3545\"},\"fonts\":{\"primary\":\"Arial, sans-serif\",\"secondary\":\"Helvetica, sans-serif\"}},\"screen\":{\"id\":\"root\",\"kind\":\"Screen\",\"legacyType\":\"List\",\"layout\":{\"gap\":\"md\"},\"props\":{},\"children\":[{\"id\":\"form-container\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"layout\":\"vertical\"},\"children\":[{\"id\":\"form-title\",\"kind\":\"Component\",\"legacyType\":\"text\",\"component\":\"text\",\"props\":{},\"children\":[]},{\"id\":\"form-fields\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"layout\":\"vertical\"},\"children\":[{\"id\":\"name-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"label\":\"Name\",\"placeholder\":\"Enter your name\"},\"children\":[],\"accessibility\":{\"label\":\"Name input field\"}},{\"id\":\"email-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"label\":\"Email\",\"placeholder\":\"Enter your email\",\"type\":\"email\"},\"children\":[],\"accessibility\":{\"label\":\"Email input field\"}},{\"id\":\"submit-button\",\"kind\":\"Component\",\"legacyType\":\"button\",\"component\":\"button\",\"props\":{\"label\":\"Submit\"},\"children\":[],\"accessibility\":{\"label\":\"Submit button\"}}]}]}]},\"intent\":{\"goal\":null,\"constraints\":[]},\"assets\":[{\"id\":\"form-background\",\"type\":\"image\",\"src\":\"form-background.jpg\"}],\"states\":[{\"id\":\"default\",\"props\":{\"form-background\":{\"opacity\":1}}},{\"id\":\"hover\",\"props\":{\"form-background\":{\"opacity\":0.8}}}],\"events\":[{\"id\":\"submit\",\"type\":\"click\",\"target\":\"submit-button\"}],\"transitions\":[{\"id\":\"form-background-hover\",\"from\":\"default\",\"to\":\"hover\",\"duration\":0.3,\"easing\":\"ease-in-out\"}],\"bindings\":[{\"id\":\"form-background-bind\",\"target\":\"form-background\",\"state\":\"default\"}],\"provenance\":{\"sourceTool\":\"importer\",\"sourceFormat\":\"UI.md\",\"normalizedBy\":\"importUiIrDocument\"},\"lossBudget\":{\"allowed\":[],\"records\":[]},\"capabilities\":{},\"extensions\":{\"importedFrom\":{\"source\":\"ui-json\",\"format\":\"ui-json\"}}}}</script>\n  <script type=\"application/ui-ir+json\" data-ui-ir-runtime=\"workflow\">{\"version\":\"1\",\"target\":\"web\",\"supportedActions\":[\"click\",\"fill\",\"select\",\"focus\",\"blur\"],\"behaviorChannels\":[\"state\",\"events\",\"transitions\",\"bindings\"],\"behaviorDigest\":\"{\\\"states\\\":[{\\\"id\\\":\\\"default\\\",\\\"props\\\":{\\\"form-background\\\":{\\\"opacity\\\":1}}},{\\\"id\\\":\\\"hover\\\",\\\"props\\\":{\\\"form-background\\\":{\\\"opacity\\\":0.8}}}],\\\"events\\\":[{\\\"id\\\":\\\"submit\\\",\\\"type\\\":\\\"click\\\",\\\"target\\\":\\\"submit-button\\\"}],\\\"transitions\\\":[{\\\"id\\\":\\\"form-background-hover\\\",\\\"from\\\":\\\"default\\\",\\\"to\\\":\\\"hover\\\",\\\"duration\\\":0.3,\\\"easing\\\":\\\"ease-in-out\\\"}],\\\"bindings\\\":[{\\\"id\\\":\\\"form-background-bind\\\",\\\"target\\\":\\\"form-background\\\",\\\"state\\\":\\\"default\\\"}]}\"}</script>\n  <script>(function() {\n    const __uiIrState = {}\n    const __uiIrStateRecords = [{\"id\":\"default\",\"nodeId\":null,\"name\":\"\"},{\"id\":\"hover\",\"nodeId\":null,\"name\":\"\"}]\n    const __uiIrEvents = []\n    const __uiIrTransitions = [{\"id\":\"form-background-hover\",\"eventId\":\"\",\"from\":\"default\",\"to\":\"hover\",\"nodeId\":null,\"status\":\"applied\"}]\n    const __uiIrBindings = [{\"id\":\"form-background-bind\",\"nodeId\":null,\"source\":\"\",\"target\":\"form-background\",\"mode\":\"state\",\"supported\":true}]\n    const __uiIrLog = []\n    const __uiIrEventNodes = new Set([])\n\n    function __uiIrEvidenceAttribute(prefix, id) {\n      return prefix + String(id || \"\").replace(/\\s+/g, \"-\")\n    }\n\n    function __uiIrSetEvidence(prefix, id, value) {\n      if (typeof document === \"undefined\" || !document.documentElement) return\n      document.documentElement.setAttribute(__uiIrEvidenceAttribute(prefix, id), String(value))\n    }\n\n    function __uiIrResolveNode(nodeId) {\n      if (typeof document === \"undefined\") return null\n      if (nodeId) {\n        const direct = document.querySelector('[data-ui-ir-id=\"' + String(nodeId).replace(/\"/g, '\\\"') + '\"]')\n        if (direct) return direct\n      }\n      return document.querySelector('[data-ui-ir-id=\"root\"]') || null\n    }\n\n    function __uiIrBoolean(value) {\n      return value === true || value === \"true\" || value === \"active\"\n    }\n\n    function __uiIrApplyVisibleState(record, value) {\n      const node = __uiIrResolveNode(record.nodeId)\n      if (!node) return\n      const name = String(record.name || record.id || \"\").toLowerCase()\n      const active = __uiIrBoolean(value)\n      if (name.includes(\"loading\")) node.setAttribute(\"aria-busy\", String(active))\n      if (name.includes(\"error\")) node.setAttribute(\"aria-invalid\", String(active || (value != null && value !== \"\" && value !== false)))\n      if (name.includes(\"disabled\")) {\n        const label = node.textContent ? node.textContent.trim() : \"UI\"\n        node.setAttribute(\"aria-label\", label + (active ? \" disabled\" : \" enabled\"))\n      }\n    }\n\n    function __uiIrSyncStateEvidence() {\n      for (const [key, value] of Object.entries(__uiIrState)) {\n        __uiIrSetEvidence(\"data-ui-ir-state-\", key, value === undefined ? \"null\" : value)\n        const record = __uiIrStateRecords.find((item) => item.id === key)\n        if (record) __uiIrApplyVisibleState(record, value)\n      }\n    }\n\n    function __uiIrApplyBinding(sourceKey) {\n      const after = __uiIrState[sourceKey]\n      for (const binding of __uiIrBindings) {\n        if (!binding.supported) continue\n        const source = binding.source || \"\"\n        const target = binding.target || \"\"\n        const normalizedSource = source.startsWith(\"state:\") ? source.slice(\"state:\".length) : source\n        const normalizedSourceKey = sourceKey.startsWith(\"state:\") ? sourceKey.slice(\"state:\".length) : sourceKey\n        if (normalizedSource !== normalizedSourceKey) continue\n        const node = __uiIrResolveNode(binding.nodeId)\n        if (target === \"props.disabled\" && node) {\n          const label = node.textContent ? node.textContent.trim() : binding.nodeId\n          node.setAttribute(\"aria-label\", label + (__uiIrBoolean(after) ? \" disabled\" : \" enabled\"))\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        if (target === \"props.value\" && node && \"value\" in node) {\n          node.value = after == null ? \"\" : String(after)\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        const targetKey = target.startsWith(\"state:\") ? target.slice(\"state:\".length) : target\n        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) {\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"unresolved\")\n          continue\n        }\n        __uiIrState[targetKey] = after\n        __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n      }\n    }\n\n    function __uiIrApplyTransition(eventId) {\n      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)\n      if (!transition) return\n      if (transition.from) {\n        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === \"active\")\n      if (!currentState || currentState !== transition.from) {\n        transition.status = \"unresolved\"\n          const node = __uiIrResolveNode(transition.nodeId)\n          if (node) node.setAttribute(\"aria-pressed\", \"false\")\n          __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n          return\n        }\n      }\n      if (!transition.to) {\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n        return\n      }\n      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {\n        __uiIrState[transition.to] = true\n        transition.status = \"applied\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) {\n          node.setAttribute(\"aria-pressed\", \"true\")\n          node.setAttribute(\"aria-busy\", \"false\")\n        }\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"applied\")\n      } else {\n        transition.status = \"unresolved\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n      }\n    }\n\n    function __uiIrHandleEvent(nodeId, trigger) {\n      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))\n      if (!event) return\n      const last = __uiIrLog[__uiIrLog.length - 1]\n      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return\n      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })\n      __uiIrSyncStateEvidence()\n      __uiIrApplyTransition(event.id)\n      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))\n    }\n\n    if (typeof document !== \"undefined\" && document.addEventListener) {\n      document.addEventListener(\"click\", (event) => {\n        const node = event.target && event.target.closest && event.target.closest(\"[data-ui-ir-id]\")\n        const nodeId = node ? node.getAttribute(\"data-ui-ir-id\") : null\n        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return\n        event.preventDefault()\n        event.stopPropagation()\n        __uiIrHandleEvent(nodeId, \"tap\")\n      }, true)\n    }\n\n    window.__UI_IR_RUNTIME__ = {\n      version: \"1\",\n      target: \"web\",\n      reset(initialState) {\n        const payload = initialState && typeof initialState === \"object\" ? initialState : {}\n        for (const key of Object.keys(__uiIrState)) {\n          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]\n        }\n        __uiIrLog.length = 0\n        __uiIrSyncStateEvidence()\n      },\n      snapshot() {\n        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))\n      },\n      events() {\n        return __uiIrLog.slice()\n      },\n      transitions() {\n        return __uiIrTransitions.slice()\n      },\n      bindings() {\n        return __uiIrBindings.slice()\n      }\n    }\n    __uiIrSyncStateEvidence()\n  })();</script>\n</head>\n<body>\n  <div class=\"phone\">\n    <div class=\"list\" data-ui-ir-id=\"root\" data-ui-ir-kind=\"Screen\" style=\"display:flex;flex-direction:column;gap:0px\">\n      <!-- 未知组件 container -->\n    </div>  </div>\n</body>\n</html>",
+          "capabilityContract": {
+            "version": "1",
+            "target": "web",
+            "channels": {}
+          },
+          "evidenceMap": {
+            "version": "1",
+            "target": "web",
+            "entries": [
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen",
+                  "id": "root"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"root\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": "data-ui-ir-id=\"root\"",
+                  "runtime": null
+                },
+                "status": "retained"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0]",
+                  "id": "form-container"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-container\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[0]",
+                  "id": "form-title"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-title\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1]",
+                  "id": "form-fields"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-fields\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[0]",
+                  "id": "name-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"name-field\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[0]",
+                  "id": "name-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"name-field\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[1]",
+                  "id": "email-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"email-field\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[1]",
+                  "id": "email-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"email-field\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[2]",
+                  "id": "submit-button"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"submit-button\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[2]",
+                  "id": "submit-button"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"submit-button\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "assets",
+                "source": {
+                  "path": "assets[0]",
+                  "id": "form-background"
+                },
+                "artifact": {
+                  "locator": "asset[src=\"form-background.jpg\"]",
+                  "kind": "asset-source"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "tokens",
+                "source": {
+                  "path": "document.tokens"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "state",
+                "source": {
+                  "path": "document.state"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "events",
+                "source": {
+                  "path": "document.events"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "transitions",
+                "source": {
+                  "path": "document.transitions"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "bindings",
+                "source": {
+                  "path": "document.bindings"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "provenance",
+                "source": {
+                  "path": "document.provenance"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "accessibility",
+                "source": {
+                  "path": "document.accessibility"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              }
+            ]
+          }
+        },
+        "verification": {
+          "version": "1",
+          "target": "web",
+          "declarationVerdict": "pass",
+          "artifactVerdict": "fail",
+          "runtimeVerdict": {
+            "status": "fail",
+            "reason": "workflow observation failed",
+            "channels": {
+              "structure": "pass",
+              "content": "pass",
+              "assets": "pass",
+              "state": "fail",
+              "events": "fail",
+              "transitions": "fail",
+              "bindings": "fail"
+            },
+            "losses": []
+          },
+          "evidenceStatus": "invalid",
+          "channels": {
+            "structure": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen",
+                    "id": "root"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"root\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": "data-ui-ir-id=\"root\"",
+                    "runtime": null
+                  },
+                  "status": "retained"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0]",
+                    "id": "form-container"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-container\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0].children[0]",
+                    "id": "form-title"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-title\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0].children[1]",
+                    "id": "form-fields"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-fields\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0].children[1].children[0]",
+                    "id": "name-field"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"name-field\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0].children[1].children[1]",
+                    "id": "email-field"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"email-field\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0].children[1].children[2]",
+                    "id": "submit-button"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"submit-button\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                }
+              ]
+            },
+            "tokens": {
+              "status": "unknown",
+              "evidence": [
+                {
+                  "channel": "tokens",
+                  "source": {
+                    "path": "document.tokens"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "assets": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "assets",
+                  "source": {
+                    "path": "assets[0]",
+                    "id": "form-background"
+                  },
+                  "artifact": {
+                    "locator": "asset[src=\"form-background.jpg\"]",
+                    "kind": "asset-source"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                }
+              ]
+            },
+            "state": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "state",
+                  "source": {
+                    "path": "document.state"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "events": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "events",
+                  "source": {
+                    "path": "document.events"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "transitions": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "transitions",
+                  "source": {
+                    "path": "document.transitions"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "bindings": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "bindings",
+                  "source": {
+                    "path": "document.bindings"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "provenance": {
+              "status": "unknown",
+              "evidence": [
+                {
+                  "channel": "provenance",
+                  "source": {
+                    "path": "document.provenance"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "accessibility": {
+              "status": "unknown",
+              "evidence": [
+                {
+                  "channel": "accessibility",
+                  "source": {
+                    "path": "document.accessibility"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            }
+          },
+          "losses": [
+            {
+              "path": "screen.children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0].children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0].children[1]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0].children[1].children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0].children[1].children[1]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0].children[1].children[2]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "assets[0]",
+              "field": "assets",
+              "reason": "assets evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ],
+          "criticalLossCount": 8,
+          "verdict": "fail"
+        },
+        "roundTrip": {
+          "target": "web",
+          "artifact": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>UI-IR 导出</title>\n<style>\n  body { margin:0; background:#e0e4ea; font-family:-apple-system,\"PingFang SC\",\"Microsoft YaHei\",sans-serif; display:flex; justify-content:center; padding:40px; }\n  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n</style>\n  <script type=\"application/ui-ir+json\" data-ui-ir-manifest=\"0.1\">{\"version\":\"0.1\",\"kind\":\"ui-ir-trace-manifest\",\"target\":\"web\",\"document\":{\"version\":\"0.1\",\"kind\":\"ui-ir\",\"name\":\"root\",\"sourceUiMdPath\":\"UI.md\",\"primitives\":[\"Screen\",\"Container\",\"Component\",\"Token\",\"Asset\",\"Content\",\"State\",\"Event\",\"Transition\",\"Binding\"],\"tokens\":{\"colors\":{\"primary\":\"#007bff\",\"secondary\":\"#6c757d\",\"success\":\"#28a745\",\"danger\":\"#dc3545\"},\"fonts\":{\"primary\":\"Arial, sans-serif\",\"secondary\":\"Helvetica, sans-serif\"}},\"screen\":{\"id\":\"root\",\"kind\":\"Screen\",\"legacyType\":\"List\",\"layout\":{\"gap\":\"md\"},\"props\":{},\"children\":[{\"id\":\"form-container\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"layout\":\"vertical\"},\"children\":[{\"id\":\"form-title\",\"kind\":\"Component\",\"legacyType\":\"text\",\"component\":\"text\",\"props\":{},\"children\":[]},{\"id\":\"form-fields\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"layout\":\"vertical\"},\"children\":[{\"id\":\"name-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"label\":\"Name\",\"placeholder\":\"Enter your name\"},\"children\":[],\"accessibility\":{\"label\":\"Name input field\"}},{\"id\":\"email-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"label\":\"Email\",\"placeholder\":\"Enter your email\",\"type\":\"email\"},\"children\":[],\"accessibility\":{\"label\":\"Email input field\"}},{\"id\":\"submit-button\",\"kind\":\"Component\",\"legacyType\":\"button\",\"component\":\"button\",\"props\":{\"label\":\"Submit\"},\"children\":[],\"accessibility\":{\"label\":\"Submit button\"}}]}]}]},\"intent\":{\"goal\":null,\"constraints\":[]},\"assets\":[{\"id\":\"form-background\",\"type\":\"image\",\"src\":\"form-background.jpg\"}],\"states\":[{\"id\":\"default\",\"props\":{\"form-background\":{\"opacity\":1}}},{\"id\":\"hover\",\"props\":{\"form-background\":{\"opacity\":0.8}}}],\"events\":[{\"id\":\"submit\",\"type\":\"click\",\"target\":\"submit-button\"}],\"transitions\":[{\"id\":\"form-background-hover\",\"from\":\"default\",\"to\":\"hover\",\"duration\":0.3,\"easing\":\"ease-in-out\"}],\"bindings\":[{\"id\":\"form-background-bind\",\"target\":\"form-background\",\"state\":\"default\"}],\"provenance\":{\"sourceTool\":\"importer\",\"sourceFormat\":\"UI.md\",\"normalizedBy\":\"importUiIrDocument\"},\"lossBudget\":{\"allowed\":[],\"records\":[]},\"capabilities\":{},\"extensions\":{\"importedFrom\":{\"source\":\"ui-json\",\"format\":\"ui-json\"}}}}</script>\n  <script type=\"application/ui-ir+json\" data-ui-ir-runtime=\"workflow\">{\"version\":\"1\",\"target\":\"web\",\"supportedActions\":[\"click\",\"fill\",\"select\",\"focus\",\"blur\"],\"behaviorChannels\":[\"state\",\"events\",\"transitions\",\"bindings\"],\"behaviorDigest\":\"{\\\"states\\\":[{\\\"id\\\":\\\"default\\\",\\\"props\\\":{\\\"form-background\\\":{\\\"opacity\\\":1}}},{\\\"id\\\":\\\"hover\\\",\\\"props\\\":{\\\"form-background\\\":{\\\"opacity\\\":0.8}}}],\\\"events\\\":[{\\\"id\\\":\\\"submit\\\",\\\"type\\\":\\\"click\\\",\\\"target\\\":\\\"submit-button\\\"}],\\\"transitions\\\":[{\\\"id\\\":\\\"form-background-hover\\\",\\\"from\\\":\\\"default\\\",\\\"to\\\":\\\"hover\\\",\\\"duration\\\":0.3,\\\"easing\\\":\\\"ease-in-out\\\"}],\\\"bindings\\\":[{\\\"id\\\":\\\"form-background-bind\\\",\\\"target\\\":\\\"form-background\\\",\\\"state\\\":\\\"default\\\"}]}\"}</script>\n  <script>(function() {\n    const __uiIrState = {}\n    const __uiIrStateRecords = [{\"id\":\"default\",\"nodeId\":null,\"name\":\"\"},{\"id\":\"hover\",\"nodeId\":null,\"name\":\"\"}]\n    const __uiIrEvents = []\n    const __uiIrTransitions = [{\"id\":\"form-background-hover\",\"eventId\":\"\",\"from\":\"default\",\"to\":\"hover\",\"nodeId\":null,\"status\":\"applied\"}]\n    const __uiIrBindings = [{\"id\":\"form-background-bind\",\"nodeId\":null,\"source\":\"\",\"target\":\"form-background\",\"mode\":\"state\",\"supported\":true}]\n    const __uiIrLog = []\n    const __uiIrEventNodes = new Set([])\n\n    function __uiIrEvidenceAttribute(prefix, id) {\n      return prefix + String(id || \"\").replace(/\\s+/g, \"-\")\n    }\n\n    function __uiIrSetEvidence(prefix, id, value) {\n      if (typeof document === \"undefined\" || !document.documentElement) return\n      document.documentElement.setAttribute(__uiIrEvidenceAttribute(prefix, id), String(value))\n    }\n\n    function __uiIrResolveNode(nodeId) {\n      if (typeof document === \"undefined\") return null\n      if (nodeId) {\n        const direct = document.querySelector('[data-ui-ir-id=\"' + String(nodeId).replace(/\"/g, '\\\"') + '\"]')\n        if (direct) return direct\n      }\n      return document.querySelector('[data-ui-ir-id=\"root\"]') || null\n    }\n\n    function __uiIrBoolean(value) {\n      return value === true || value === \"true\" || value === \"active\"\n    }\n\n    function __uiIrApplyVisibleState(record, value) {\n      const node = __uiIrResolveNode(record.nodeId)\n      if (!node) return\n      const name = String(record.name || record.id || \"\").toLowerCase()\n      const active = __uiIrBoolean(value)\n      if (name.includes(\"loading\")) node.setAttribute(\"aria-busy\", String(active))\n      if (name.includes(\"error\")) node.setAttribute(\"aria-invalid\", String(active || (value != null && value !== \"\" && value !== false)))\n      if (name.includes(\"disabled\")) {\n        const label = node.textContent ? node.textContent.trim() : \"UI\"\n        node.setAttribute(\"aria-label\", label + (active ? \" disabled\" : \" enabled\"))\n      }\n    }\n\n    function __uiIrSyncStateEvidence() {\n      for (const [key, value] of Object.entries(__uiIrState)) {\n        __uiIrSetEvidence(\"data-ui-ir-state-\", key, value === undefined ? \"null\" : value)\n        const record = __uiIrStateRecords.find((item) => item.id === key)\n        if (record) __uiIrApplyVisibleState(record, value)\n      }\n    }\n\n    function __uiIrApplyBinding(sourceKey) {\n      const after = __uiIrState[sourceKey]\n      for (const binding of __uiIrBindings) {\n        if (!binding.supported) continue\n        const source = binding.source || \"\"\n        const target = binding.target || \"\"\n        const normalizedSource = source.startsWith(\"state:\") ? source.slice(\"state:\".length) : source\n        const normalizedSourceKey = sourceKey.startsWith(\"state:\") ? sourceKey.slice(\"state:\".length) : sourceKey\n        if (normalizedSource !== normalizedSourceKey) continue\n        const node = __uiIrResolveNode(binding.nodeId)\n        if (target === \"props.disabled\" && node) {\n          const label = node.textContent ? node.textContent.trim() : binding.nodeId\n          node.setAttribute(\"aria-label\", label + (__uiIrBoolean(after) ? \" disabled\" : \" enabled\"))\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        if (target === \"props.value\" && node && \"value\" in node) {\n          node.value = after == null ? \"\" : String(after)\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        const targetKey = target.startsWith(\"state:\") ? target.slice(\"state:\".length) : target\n        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) {\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"unresolved\")\n          continue\n        }\n        __uiIrState[targetKey] = after\n        __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n      }\n    }\n\n    function __uiIrApplyTransition(eventId) {\n      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)\n      if (!transition) return\n      if (transition.from) {\n        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === \"active\")\n      if (!currentState || currentState !== transition.from) {\n        transition.status = \"unresolved\"\n          const node = __uiIrResolveNode(transition.nodeId)\n          if (node) node.setAttribute(\"aria-pressed\", \"false\")\n          __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n          return\n        }\n      }\n      if (!transition.to) {\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n        return\n      }\n      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {\n        __uiIrState[transition.to] = true\n        transition.status = \"applied\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) {\n          node.setAttribute(\"aria-pressed\", \"true\")\n          node.setAttribute(\"aria-busy\", \"false\")\n        }\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"applied\")\n      } else {\n        transition.status = \"unresolved\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n      }\n    }\n\n    function __uiIrHandleEvent(nodeId, trigger) {\n      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))\n      if (!event) return\n      const last = __uiIrLog[__uiIrLog.length - 1]\n      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return\n      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })\n      __uiIrSyncStateEvidence()\n      __uiIrApplyTransition(event.id)\n      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))\n    }\n\n    if (typeof document !== \"undefined\" && document.addEventListener) {\n      document.addEventListener(\"click\", (event) => {\n        const node = event.target && event.target.closest && event.target.closest(\"[data-ui-ir-id]\")\n        const nodeId = node ? node.getAttribute(\"data-ui-ir-id\") : null\n        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return\n        event.preventDefault()\n        event.stopPropagation()\n        __uiIrHandleEvent(nodeId, \"tap\")\n      }, true)\n    }\n\n    window.__UI_IR_RUNTIME__ = {\n      version: \"1\",\n      target: \"web\",\n      reset(initialState) {\n        const payload = initialState && typeof initialState === \"object\" ? initialState : {}\n        for (const key of Object.keys(__uiIrState)) {\n          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]\n        }\n        __uiIrLog.length = 0\n        __uiIrSyncStateEvidence()\n      },\n      snapshot() {\n        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))\n      },\n      events() {\n        return __uiIrLog.slice()\n      },\n      transitions() {\n        return __uiIrTransitions.slice()\n      },\n      bindings() {\n        return __uiIrBindings.slice()\n      }\n    }\n    __uiIrSyncStateEvidence()\n  })();</script>\n</head>\n<body>\n  <div class=\"phone\">\n    <div class=\"list\" data-ui-ir-id=\"root\" data-ui-ir-kind=\"Screen\" style=\"display:flex;flex-direction:column;gap:0px\">\n      <!-- 未知组件 container -->\n    </div>  </div>\n</body>\n</html>",
+          "evidenceMap": {
+            "version": "1",
+            "target": "web",
+            "entries": [
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen",
+                  "id": "root"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"root\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": "data-ui-ir-id=\"root\"",
+                  "runtime": null
+                },
+                "status": "retained"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0]",
+                  "id": "form-container"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-container\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[0]",
+                  "id": "form-title"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-title\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1]",
+                  "id": "form-fields"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"form-fields\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[0]",
+                  "id": "name-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"name-field\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[0]",
+                  "id": "name-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"name-field\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[1]",
+                  "id": "email-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"email-field\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[1]",
+                  "id": "email-field"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"email-field\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "structure",
+                "source": {
+                  "path": "screen.children[0].children[1].children[2]",
+                  "id": "submit-button"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"submit-button\"]",
+                  "kind": "css"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "content",
+                "source": {
+                  "path": "screen.children[0].children[1].children[2]",
+                  "id": "submit-button"
+                },
+                "artifact": {
+                  "locator": "[data-ui-ir-id=\"submit-button\"]",
+                  "kind": "css-text"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "assets",
+                "source": {
+                  "path": "assets[0]",
+                  "id": "form-background"
+                },
+                "artifact": {
+                  "locator": "asset[src=\"form-background.jpg\"]",
+                  "kind": "asset-source"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "lost"
+              },
+              {
+                "channel": "tokens",
+                "source": {
+                  "path": "document.tokens"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "state",
+                "source": {
+                  "path": "document.state"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "events",
+                "source": {
+                  "path": "document.events"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "transitions",
+                "source": {
+                  "path": "document.transitions"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "bindings",
+                "source": {
+                  "path": "document.bindings"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "provenance",
+                "source": {
+                  "path": "document.provenance"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              },
+              {
+                "channel": "accessibility",
+                "source": {
+                  "path": "document.accessibility"
+                },
+                "artifact": {
+                  "locator": "",
+                  "kind": "document"
+                },
+                "evidence": {
+                  "declaration": null,
+                  "artifact": null,
+                  "runtime": null
+                },
+                "status": "unknown"
+              }
+            ]
+          },
+          "extractedDocument": {
+            "version": "0.1",
+            "kind": "ui-ir",
+            "name": "root",
+            "sourceUiMdPath": "UI.md",
+            "primitives": [
+              "Screen",
+              "Container",
+              "Component",
+              "Token",
+              "Asset",
+              "Content",
+              "State",
+              "Event",
+              "Transition",
+              "Binding"
+            ],
+            "tokens": {
+              "colors": {
+                "primary": "#007bff",
+                "secondary": "#6c757d",
+                "success": "#28a745",
+                "danger": "#dc3545"
+              },
+              "fonts": {
+                "primary": "Arial, sans-serif",
+                "secondary": "Helvetica, sans-serif"
+              }
+            },
+            "screen": {
+              "id": "root",
+              "kind": "Screen",
+              "legacyType": "List",
+              "layout": {
+                "gap": "md"
+              },
+              "props": {},
+              "children": [
+                {
+                  "id": "form-container",
+                  "kind": "Component",
+                  "legacyType": "container",
+                  "component": "container",
+                  "props": {
+                    "layout": "vertical"
+                  },
+                  "children": [
+                    {
+                      "id": "form-title",
+                      "kind": "Component",
+                      "legacyType": "text",
+                      "component": "text",
+                      "props": {},
+                      "children": []
+                    },
+                    {
+                      "id": "form-fields",
+                      "kind": "Component",
+                      "legacyType": "container",
+                      "component": "container",
+                      "props": {
+                        "layout": "vertical"
+                      },
+                      "children": [
+                        {
+                          "id": "name-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "component": "input",
+                          "props": {
+                            "label": "Name",
+                            "placeholder": "Enter your name"
+                          },
+                          "children": [],
+                          "accessibility": {
+                            "label": "Name input field"
+                          }
+                        },
+                        {
+                          "id": "email-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "component": "input",
+                          "props": {
+                            "label": "Email",
+                            "placeholder": "Enter your email",
+                            "type": "email"
+                          },
+                          "children": [],
+                          "accessibility": {
+                            "label": "Email input field"
+                          }
+                        },
+                        {
+                          "id": "submit-button",
+                          "kind": "Component",
+                          "legacyType": "button",
+                          "component": "button",
+                          "props": {
+                            "label": "Submit"
+                          },
+                          "children": [],
+                          "accessibility": {
+                            "label": "Submit button"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "intent": {
+              "goal": null,
+              "constraints": []
+            },
+            "assets": [
+              {
+                "id": "form-background",
+                "type": "image",
+                "src": "form-background.jpg"
+              }
+            ],
+            "states": [
+              {
+                "id": "default",
+                "props": {
+                  "form-background": {
+                    "opacity": 1
+                  }
+                }
+              },
+              {
+                "id": "hover",
+                "props": {
+                  "form-background": {
+                    "opacity": 0.8
+                  }
+                }
+              }
+            ],
+            "events": [
+              {
+                "id": "submit",
+                "type": "click",
+                "target": "submit-button"
+              }
+            ],
+            "transitions": [
+              {
+                "id": "form-background-hover",
+                "from": "default",
+                "to": "hover",
+                "duration": 0.3,
+                "easing": "ease-in-out"
+              }
+            ],
+            "bindings": [
+              {
+                "id": "form-background-bind",
+                "target": "form-background",
+                "state": "default"
+              }
+            ],
+            "provenance": {
+              "sourceTool": "importer",
+              "sourceFormat": "UI.md",
+              "normalizedBy": "importUiIrDocument"
+            },
+            "lossBudget": {
+              "allowed": [],
+              "records": [
+                {
+                  "path": "screen.form-container",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.form-title",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.form-fields",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.name-field",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.email-field",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.submit-button",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                }
+              ]
+            },
+            "capabilities": {},
+            "extensions": {
+              "importedFrom": {
+                "source": "ui-json",
+                "format": "ui-json"
+              },
+              "codeExtraction": {
+                "target": "web",
+                "parser": "ui-ir-trace-manifest-v0.1",
+                "evidence": "visible-html-attributes"
+              }
+            }
+          },
+          "sourceChannels": {
+            "intent": {
+              "goal": null,
+              "constraints": []
+            },
+            "structure": {
+              "id": "root",
+              "kind": "Screen",
+              "legacyType": "List",
+              "containerKind": null,
+              "component": null,
+              "contentKind": null,
+              "assetKind": null,
+              "source": null,
+              "text": null,
+              "props": {},
+              "layout": {
+                "gap": "md"
+              },
+              "typography": {},
+              "children": [
+                {
+                  "id": "form-container",
+                  "kind": "Component",
+                  "legacyType": "container",
+                  "containerKind": null,
+                  "component": "container",
+                  "contentKind": null,
+                  "assetKind": null,
+                  "source": null,
+                  "text": null,
+                  "props": {
+                    "layout": "vertical"
+                  },
+                  "layout": {},
+                  "typography": {},
+                  "children": [
+                    {
+                      "id": "form-title",
+                      "kind": "Component",
+                      "legacyType": "text",
+                      "containerKind": null,
+                      "component": "text",
+                      "contentKind": null,
+                      "assetKind": null,
+                      "source": null,
+                      "text": null,
+                      "props": {},
+                      "layout": {},
+                      "typography": {},
+                      "children": [],
+                      "slots": {}
+                    },
+                    {
+                      "id": "form-fields",
+                      "kind": "Component",
+                      "legacyType": "container",
+                      "containerKind": null,
+                      "component": "container",
+                      "contentKind": null,
+                      "assetKind": null,
+                      "source": null,
+                      "text": null,
+                      "props": {
+                        "layout": "vertical"
+                      },
+                      "layout": {},
+                      "typography": {},
+                      "children": [
+                        {
+                          "id": "name-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "containerKind": null,
+                          "component": "input",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Name",
+                            "placeholder": "Enter your name"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        },
+                        {
+                          "id": "email-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "containerKind": null,
+                          "component": "input",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Email",
+                            "placeholder": "Enter your email",
+                            "type": "email"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        },
+                        {
+                          "id": "submit-button",
+                          "kind": "Component",
+                          "legacyType": "button",
+                          "containerKind": null,
+                          "component": "button",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Submit"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        }
+                      ],
+                      "slots": {}
+                    }
+                  ],
+                  "slots": {}
+                }
+              ],
+              "slots": {}
+            },
+            "tokens": {
+              "colors": {
+                "primary": "#007bff",
+                "secondary": "#6c757d",
+                "success": "#28a745",
+                "danger": "#dc3545"
+              },
+              "fonts": {
+                "primary": "Arial, sans-serif",
+                "secondary": "Helvetica, sans-serif"
+              }
+            },
+            "content": [],
+            "assets": [
+              {
+                "id": "form-background",
+                "assetKind": "asset",
+                "source": "form-background.jpg"
+              }
+            ],
+            "behavior": {
+              "states": [
+                {
+                  "id": "default",
+                  "props": {
+                    "form-background": {
+                      "opacity": 1
+                    }
+                  }
+                },
+                {
+                  "id": "hover",
+                  "props": {
+                    "form-background": {
+                      "opacity": 0.8
+                    }
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "id": "submit",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "form-background-hover",
+                  "from": "default",
+                  "to": "hover",
+                  "duration": 0.3,
+                  "easing": "ease-in-out"
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "form-background-bind",
+                  "target": "form-background",
+                  "state": "default"
+                }
+              ]
+            },
+            "provenance": {
+              "sourceTool": "importer",
+              "sourceFormat": "UI.md",
+              "normalizedBy": "importUiIrDocument"
+            },
+            "lossBudget": {
+              "allowed": [],
+              "records": []
+            }
+          },
+          "extractedChannels": {
+            "intent": {
+              "goal": null,
+              "constraints": []
+            },
+            "structure": {
+              "id": "root",
+              "kind": "Screen",
+              "legacyType": "List",
+              "containerKind": null,
+              "component": null,
+              "contentKind": null,
+              "assetKind": null,
+              "source": null,
+              "text": null,
+              "props": {},
+              "layout": {
+                "gap": "md"
+              },
+              "typography": {},
+              "children": [
+                {
+                  "id": "form-container",
+                  "kind": "Component",
+                  "legacyType": "container",
+                  "containerKind": null,
+                  "component": "container",
+                  "contentKind": null,
+                  "assetKind": null,
+                  "source": null,
+                  "text": null,
+                  "props": {
+                    "layout": "vertical"
+                  },
+                  "layout": {},
+                  "typography": {},
+                  "children": [
+                    {
+                      "id": "form-title",
+                      "kind": "Component",
+                      "legacyType": "text",
+                      "containerKind": null,
+                      "component": "text",
+                      "contentKind": null,
+                      "assetKind": null,
+                      "source": null,
+                      "text": null,
+                      "props": {},
+                      "layout": {},
+                      "typography": {},
+                      "children": [],
+                      "slots": {}
+                    },
+                    {
+                      "id": "form-fields",
+                      "kind": "Component",
+                      "legacyType": "container",
+                      "containerKind": null,
+                      "component": "container",
+                      "contentKind": null,
+                      "assetKind": null,
+                      "source": null,
+                      "text": null,
+                      "props": {
+                        "layout": "vertical"
+                      },
+                      "layout": {},
+                      "typography": {},
+                      "children": [
+                        {
+                          "id": "name-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "containerKind": null,
+                          "component": "input",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Name",
+                            "placeholder": "Enter your name"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        },
+                        {
+                          "id": "email-field",
+                          "kind": "Component",
+                          "legacyType": "input",
+                          "containerKind": null,
+                          "component": "input",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Email",
+                            "placeholder": "Enter your email",
+                            "type": "email"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        },
+                        {
+                          "id": "submit-button",
+                          "kind": "Component",
+                          "legacyType": "button",
+                          "containerKind": null,
+                          "component": "button",
+                          "contentKind": null,
+                          "assetKind": null,
+                          "source": null,
+                          "text": null,
+                          "props": {
+                            "label": "Submit"
+                          },
+                          "layout": {},
+                          "typography": {},
+                          "children": [],
+                          "slots": {}
+                        }
+                      ],
+                      "slots": {}
+                    }
+                  ],
+                  "slots": {}
+                }
+              ],
+              "slots": {}
+            },
+            "tokens": {
+              "colors": {
+                "primary": "#007bff",
+                "secondary": "#6c757d",
+                "success": "#28a745",
+                "danger": "#dc3545"
+              },
+              "fonts": {
+                "primary": "Arial, sans-serif",
+                "secondary": "Helvetica, sans-serif"
+              }
+            },
+            "content": [],
+            "assets": [
+              {
+                "id": "form-background",
+                "assetKind": "asset",
+                "source": "form-background.jpg"
+              }
+            ],
+            "behavior": {
+              "states": [
+                {
+                  "id": "default",
+                  "props": {
+                    "form-background": {
+                      "opacity": 1
+                    }
+                  }
+                },
+                {
+                  "id": "hover",
+                  "props": {
+                    "form-background": {
+                      "opacity": 0.8
+                    }
+                  }
+                }
+              ],
+              "events": [
+                {
+                  "id": "submit",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "form-background-hover",
+                  "from": "default",
+                  "to": "hover",
+                  "duration": 0.3,
+                  "easing": "ease-in-out"
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "form-background-bind",
+                  "target": "form-background",
+                  "state": "default"
+                }
+              ]
+            },
+            "provenance": {
+              "sourceTool": "importer",
+              "sourceFormat": "UI.md",
+              "normalizedBy": "importUiIrDocument"
+            },
+            "lossBudget": {
+              "allowed": [],
+              "records": [
+                {
+                  "path": "screen.form-container",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.form-title",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.form-fields",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.name-field",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.email-field",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                },
+                {
+                  "path": "screen.submit-button",
+                  "field": "structure",
+                  "reason": "trace manifest node is missing from visible HTML",
+                  "severity": "error",
+                  "allowed": false,
+                  "source": "web-trace"
+                }
+              ]
+            }
+          },
+          "channelDelta": {
+            "intent": {
+              "status": "retained",
+              "active": false,
+              "source": {
+                "goal": null,
+                "constraints": []
+              },
+              "extracted": {
+                "goal": null,
+                "constraints": []
+              },
+              "allowed": false,
+              "reason": null
+            },
+            "structure": {
+              "status": "lost",
+              "active": true,
+              "source": {
+                "id": "root",
+                "kind": "Screen",
+                "legacyType": "List",
+                "containerKind": null,
+                "component": null,
+                "contentKind": null,
+                "assetKind": null,
+                "source": null,
+                "text": null,
+                "props": {},
+                "layout": {
+                  "gap": "md"
+                },
+                "typography": {},
+                "children": [
+                  {
+                    "id": "form-container",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "containerKind": null,
+                    "component": "container",
+                    "contentKind": null,
+                    "assetKind": null,
+                    "source": null,
+                    "text": null,
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "layout": {},
+                    "typography": {},
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "kind": "Component",
+                        "legacyType": "text",
+                        "containerKind": null,
+                        "component": "text",
+                        "contentKind": null,
+                        "assetKind": null,
+                        "source": null,
+                        "text": null,
+                        "props": {},
+                        "layout": {},
+                        "typography": {},
+                        "children": [],
+                        "slots": {}
+                      },
+                      {
+                        "id": "form-fields",
+                        "kind": "Component",
+                        "legacyType": "container",
+                        "containerKind": null,
+                        "component": "container",
+                        "contentKind": null,
+                        "assetKind": null,
+                        "source": null,
+                        "text": null,
+                        "props": {
+                          "layout": "vertical"
+                        },
+                        "layout": {},
+                        "typography": {},
+                        "children": [
+                          {
+                            "id": "name-field",
+                            "kind": "Component",
+                            "legacyType": "input",
+                            "containerKind": null,
+                            "component": "input",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Name",
+                              "placeholder": "Enter your name"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          },
+                          {
+                            "id": "email-field",
+                            "kind": "Component",
+                            "legacyType": "input",
+                            "containerKind": null,
+                            "component": "input",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Email",
+                              "placeholder": "Enter your email",
+                              "type": "email"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          },
+                          {
+                            "id": "submit-button",
+                            "kind": "Component",
+                            "legacyType": "button",
+                            "containerKind": null,
+                            "component": "button",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Submit"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          }
+                        ],
+                        "slots": {}
+                      }
+                    ],
+                    "slots": {}
+                  }
+                ],
+                "slots": {}
+              },
+              "extracted": {
+                "id": "root",
+                "kind": "Screen",
+                "legacyType": "List",
+                "containerKind": null,
+                "component": null,
+                "contentKind": null,
+                "assetKind": null,
+                "source": null,
+                "text": null,
+                "props": {},
+                "layout": {
+                  "gap": "md"
+                },
+                "typography": {},
+                "children": [
+                  {
+                    "id": "form-container",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "containerKind": null,
+                    "component": "container",
+                    "contentKind": null,
+                    "assetKind": null,
+                    "source": null,
+                    "text": null,
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "layout": {},
+                    "typography": {},
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "kind": "Component",
+                        "legacyType": "text",
+                        "containerKind": null,
+                        "component": "text",
+                        "contentKind": null,
+                        "assetKind": null,
+                        "source": null,
+                        "text": null,
+                        "props": {},
+                        "layout": {},
+                        "typography": {},
+                        "children": [],
+                        "slots": {}
+                      },
+                      {
+                        "id": "form-fields",
+                        "kind": "Component",
+                        "legacyType": "container",
+                        "containerKind": null,
+                        "component": "container",
+                        "contentKind": null,
+                        "assetKind": null,
+                        "source": null,
+                        "text": null,
+                        "props": {
+                          "layout": "vertical"
+                        },
+                        "layout": {},
+                        "typography": {},
+                        "children": [
+                          {
+                            "id": "name-field",
+                            "kind": "Component",
+                            "legacyType": "input",
+                            "containerKind": null,
+                            "component": "input",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Name",
+                              "placeholder": "Enter your name"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          },
+                          {
+                            "id": "email-field",
+                            "kind": "Component",
+                            "legacyType": "input",
+                            "containerKind": null,
+                            "component": "input",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Email",
+                              "placeholder": "Enter your email",
+                              "type": "email"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          },
+                          {
+                            "id": "submit-button",
+                            "kind": "Component",
+                            "legacyType": "button",
+                            "containerKind": null,
+                            "component": "button",
+                            "contentKind": null,
+                            "assetKind": null,
+                            "source": null,
+                            "text": null,
+                            "props": {
+                              "label": "Submit"
+                            },
+                            "layout": {},
+                            "typography": {},
+                            "children": [],
+                            "slots": {}
+                          }
+                        ],
+                        "slots": {}
+                      }
+                    ],
+                    "slots": {}
+                  }
+                ],
+                "slots": {}
+              },
+              "allowed": false,
+              "reason": "projection evidence reports channel loss"
+            },
+            "tokens": {
+              "status": "unknown",
+              "active": true,
+              "source": {
+                "colors": {
+                  "primary": "#007bff",
+                  "secondary": "#6c757d",
+                  "success": "#28a745",
+                  "danger": "#dc3545"
+                },
+                "fonts": {
+                  "primary": "Arial, sans-serif",
+                  "secondary": "Helvetica, sans-serif"
+                }
+              },
+              "extracted": {
+                "colors": {
+                  "primary": "#007bff",
+                  "secondary": "#6c757d",
+                  "success": "#28a745",
+                  "danger": "#dc3545"
+                },
+                "fonts": {
+                  "primary": "Arial, sans-serif",
+                  "secondary": "Helvetica, sans-serif"
+                }
+              },
+              "allowed": false,
+              "reason": "projection evidence is unknown"
+            },
+            "content": {
+              "status": "retained",
+              "active": false,
+              "source": [],
+              "extracted": [],
+              "allowed": false,
+              "reason": null
+            },
+            "assets": {
+              "status": "lost",
+              "active": true,
+              "source": [
+                {
+                  "id": "form-background",
+                  "assetKind": "asset",
+                  "source": "form-background.jpg"
+                }
+              ],
+              "extracted": [
+                {
+                  "id": "form-background",
+                  "assetKind": "asset",
+                  "source": "form-background.jpg"
+                }
+              ],
+              "allowed": false,
+              "reason": "projection evidence reports channel loss"
+            },
+            "behavior": {
+              "status": "lost",
+              "active": true,
+              "source": {
+                "states": [
+                  {
+                    "id": "default",
+                    "props": {
+                      "form-background": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "id": "hover",
+                    "props": {
+                      "form-background": {
+                        "opacity": 0.8
+                      }
+                    }
+                  }
+                ],
+                "events": [
+                  {
+                    "id": "submit",
+                    "type": "click",
+                    "target": "submit-button"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "id": "form-background-hover",
+                    "from": "default",
+                    "to": "hover",
+                    "duration": 0.3,
+                    "easing": "ease-in-out"
+                  }
+                ],
+                "bindings": [
+                  {
+                    "id": "form-background-bind",
+                    "target": "form-background",
+                    "state": "default"
+                  }
+                ]
+              },
+              "extracted": {
+                "states": [
+                  {
+                    "id": "default",
+                    "props": {
+                      "form-background": {
+                        "opacity": 1
+                      }
+                    }
+                  },
+                  {
+                    "id": "hover",
+                    "props": {
+                      "form-background": {
+                        "opacity": 0.8
+                      }
+                    }
+                  }
+                ],
+                "events": [
+                  {
+                    "id": "submit",
+                    "type": "click",
+                    "target": "submit-button"
+                  }
+                ],
+                "transitions": [
+                  {
+                    "id": "form-background-hover",
+                    "from": "default",
+                    "to": "hover",
+                    "duration": 0.3,
+                    "easing": "ease-in-out"
+                  }
+                ],
+                "bindings": [
+                  {
+                    "id": "form-background-bind",
+                    "target": "form-background",
+                    "state": "default"
+                  }
+                ]
+              },
+              "allowed": false,
+              "reason": "projection evidence reports channel loss"
+            },
+            "provenance": {
+              "status": "unknown",
+              "active": true,
+              "source": {
+                "sourceTool": "importer",
+                "sourceFormat": "UI.md",
+                "normalizedBy": "importUiIrDocument"
+              },
+              "extracted": {
+                "sourceTool": "importer",
+                "sourceFormat": "UI.md",
+                "normalizedBy": "importUiIrDocument"
+              },
+              "allowed": false,
+              "reason": "projection evidence is unknown"
+            },
+            "lossBudget": {
+              "status": "retained",
+              "active": false,
+              "source": {
+                "allowed": [],
+                "records": []
+              },
+              "extracted": {
+                "allowed": [],
+                "records": [
+                  {
+                    "path": "screen.form-container",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  },
+                  {
+                    "path": "screen.form-title",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  },
+                  {
+                    "path": "screen.form-fields",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  },
+                  {
+                    "path": "screen.name-field",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  },
+                  {
+                    "path": "screen.email-field",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  },
+                  {
+                    "path": "screen.submit-button",
+                    "field": "structure",
+                    "reason": "trace manifest node is missing from visible HTML",
+                    "severity": "error",
+                    "allowed": false,
+                    "source": "web-trace"
+                  }
+                ]
+              },
+              "allowed": false,
+              "reason": null
+            },
+            "slots": {
+              "status": "retained",
+              "active": false,
+              "allowed": false,
+              "reason": null
+            },
+            "accessibility": {
+              "status": "unknown",
+              "active": true,
+              "allowed": false,
+              "reason": "projection evidence is unknown"
+            },
+            "responsive": {
+              "status": "retained",
+              "active": false,
+              "allowed": false,
+              "reason": null
+            },
+            "missingChannels": [
+              "structure",
+              "assets",
+              "behavior"
+            ],
+            "changedChannels": [
+              "structure",
+              "tokens",
+              "assets",
+              "behavior",
+              "provenance",
+              "accessibility"
+            ]
+          },
+          "verification": {
+            "version": "1",
+            "target": "web",
+            "declarationVerdict": "pass",
+            "artifactVerdict": "fail",
+            "runtimeVerdict": {
+              "status": "fail",
+              "reason": "workflow observation failed",
+              "channels": {
+                "structure": "pass",
+                "content": "pass",
+                "assets": "pass",
+                "state": "fail",
+                "events": "fail",
+                "transitions": "fail",
+                "bindings": "fail"
+              },
+              "losses": []
+            },
+            "evidenceStatus": "invalid",
+            "channels": {
+              "structure": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen",
+                      "id": "root"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"root\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": "data-ui-ir-id=\"root\"",
+                      "runtime": null
+                    },
+                    "status": "retained"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0]",
+                      "id": "form-container"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"form-container\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0].children[0]",
+                      "id": "form-title"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"form-title\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0].children[1]",
+                      "id": "form-fields"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"form-fields\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0].children[1].children[0]",
+                      "id": "name-field"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"name-field\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0].children[1].children[1]",
+                      "id": "email-field"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"email-field\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  },
+                  {
+                    "channel": "structure",
+                    "source": {
+                      "path": "screen.children[0].children[1].children[2]",
+                      "id": "submit-button"
+                    },
+                    "artifact": {
+                      "locator": "[data-ui-ir-id=\"submit-button\"]",
+                      "kind": "css"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  }
+                ]
+              },
+              "tokens": {
+                "status": "unknown",
+                "evidence": [
+                  {
+                    "channel": "tokens",
+                    "source": {
+                      "path": "document.tokens"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "assets": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "assets",
+                    "source": {
+                      "path": "assets[0]",
+                      "id": "form-background"
+                    },
+                    "artifact": {
+                      "locator": "asset[src=\"form-background.jpg\"]",
+                      "kind": "asset-source"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "lost"
+                  }
+                ]
+              },
+              "state": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "state",
+                    "source": {
+                      "path": "document.state"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "events": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "events",
+                    "source": {
+                      "path": "document.events"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "transitions": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "transitions",
+                    "source": {
+                      "path": "document.transitions"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "bindings": {
+                "status": "lost",
+                "evidence": [
+                  {
+                    "channel": "bindings",
+                    "source": {
+                      "path": "document.bindings"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "provenance": {
+                "status": "unknown",
+                "evidence": [
+                  {
+                    "channel": "provenance",
+                    "source": {
+                      "path": "document.provenance"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              },
+              "accessibility": {
+                "status": "unknown",
+                "evidence": [
+                  {
+                    "channel": "accessibility",
+                    "source": {
+                      "path": "document.accessibility"
+                    },
+                    "artifact": {
+                      "locator": "",
+                      "kind": "document"
+                    },
+                    "evidence": {
+                      "declaration": null,
+                      "artifact": null,
+                      "runtime": null
+                    },
+                    "status": "unknown"
+                  }
+                ]
+              }
+            },
+            "losses": [
+              {
+                "path": "screen.children[0]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "screen.children[0].children[0]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "screen.children[0].children[1]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "screen.children[0].children[1].children[0]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "screen.children[0].children[1].children[1]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "screen.children[0].children[1].children[2]",
+                "field": "structure",
+                "reason": "structure evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "assets[0]",
+                "field": "assets",
+                "reason": "assets evidence is marked lost",
+                "fallback": "preserve the channel or declare an explicit loss budget",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "path": "runtime",
+                "field": "runtime",
+                "reason": "workflow observation failed",
+                "severity": "critical",
+                "allowed": false
+              }
+            ],
+            "criticalLossCount": 8,
+            "verdict": "fail"
+          },
+          "equivalence": "failed"
+        },
+        "roundTripError": null,
+        "workflow": {
+          "version": "1",
+          "target": "web",
+          "mode": "browser-workflow",
+          "scope": "traceable-runtime",
+          "status": "fail",
+          "channels": {
+            "structure": "pass",
+            "content": "pass",
+            "assets": "pass",
+            "state": "fail",
+            "events": "fail",
+            "transitions": "fail",
+            "bindings": "fail"
+          },
+          "scenarios": [
+            {
+              "status": "fail",
+              "steps": [
+                {
+                  "id": "submit-form",
+                  "action": "click",
+                  "target": {
+                    "uiIrId": "form-submit"
+                  },
+                  "status": "failed",
+                  "error": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-ui-ir-id=\"form-submit\"]') to be visible\u001b[22m\n"
+                }
+              ],
+              "assertions": [
+                {
+                  "id": "structure",
+                  "channel": "structure",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot",
+                  "expected": {},
+                  "actual": {},
+                  "passed": true
+                },
+                {
+                  "id": "content",
+                  "channel": "content",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot",
+                  "expected": {},
+                  "actual": {},
+                  "passed": true
+                },
+                {
+                  "id": "assets",
+                  "channel": "assets",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot",
+                  "expected": {},
+                  "actual": {},
+                  "passed": true
+                },
+                {
+                  "id": "state",
+                  "channel": "state",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                  "expected": true,
+                  "passed": false
+                },
+                {
+                  "id": "events",
+                  "channel": "events",
+                  "path": "window.__UI_IR_RUNTIME__.events",
+                  "expected": [
+                    {
+                      "id": "event:form:submit",
+                      "nodeId": "form-submit",
+                      "trigger": "tap"
+                    }
+                  ],
+                  "actual": [],
+                  "passed": false
+                },
+                {
+                  "id": "transitions",
+                  "channel": "transitions",
+                  "path": "window.__UI_IR_RUNTIME__.transitions",
+                  "expected": [
+                    {
+                      "id": "transition:form:submit",
+                      "eventId": "event:form:submit",
+                      "from": "state:form:loading",
+                      "to": "state:form:error",
+                      "status": "applied"
+                    }
+                  ],
+                  "actual": [
+                    {
+                      "id": "form-background-hover",
+                      "eventId": "",
+                      "from": "default",
+                      "to": "hover",
+                      "nodeId": null,
+                      "status": "applied"
+                    }
+                  ],
+                  "passed": false
+                },
+                {
+                  "id": "bindings",
+                  "channel": "bindings",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                  "expected": true,
+                  "passed": false
+                }
+              ],
+              "losses": [
+                {
+                  "step": "submit-form",
+                  "reason": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-ui-ir-id=\"form-submit\"]') to be visible\u001b[22m\n",
+                  "severity": "critical",
+                  "allowed": false
+                },
+                {
+                  "assertion": "state",
+                  "channel": "state",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                  "expected": true
+                },
+                {
+                  "assertion": "events",
+                  "channel": "events",
+                  "path": "window.__UI_IR_RUNTIME__.events",
+                  "expected": [
+                    {
+                      "id": "event:form:submit",
+                      "nodeId": "form-submit",
+                      "trigger": "tap"
+                    }
+                  ],
+                  "actual": []
+                },
+                {
+                  "assertion": "transitions",
+                  "channel": "transitions",
+                  "path": "window.__UI_IR_RUNTIME__.transitions",
+                  "expected": [
+                    {
+                      "id": "transition:form:submit",
+                      "eventId": "event:form:submit",
+                      "from": "state:form:loading",
+                      "to": "state:form:error",
+                      "status": "applied"
+                    }
+                  ],
+                  "actual": [
+                    {
+                      "id": "form-background-hover",
+                      "eventId": "",
+                      "from": "default",
+                      "to": "hover",
+                      "nodeId": null,
+                      "status": "applied"
+                    }
+                  ]
+                },
+                {
+                  "assertion": "bindings",
+                  "channel": "bindings",
+                  "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                  "expected": true
+                }
+              ]
+            }
+          ],
+          "screenshots": [],
+          "losses": [],
+          "evidence": {
+            "browserAvailable": true,
+            "runtimeHookAvailable": true,
+            "oracle": "runtime-hook",
+            "browserVersion": "153.0.8010.12",
+            "console": [],
+            "network": []
+          }
+        },
+        "runtime": {
+          "status": "fail",
+          "reason": "workflow observation failed",
+          "channels": {
+            "structure": "pass",
+            "content": "pass",
+            "assets": "pass",
+            "state": "fail",
+            "events": "fail",
+            "transitions": "fail",
+            "bindings": "fail"
+          },
+          "losses": []
+        }
+      },
+      "lossReport": {
+        "generation": [],
+        "irCompleteness": [],
+        "projection": [
+          {
+            "stage": "projection",
+            "path": "screen.children[0]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "screen.children[0].children[0]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "screen.children[0].children[1]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "screen.children[0].children[1].children[0]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "screen.children[0].children[1].children[1]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "screen.children[0].children[1].children[2]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "assets[0]",
+            "field": "assets",
+            "reason": "assets evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "roundTrip.lost",
+            "field": "unknown",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "roundTrip.lost",
+            "field": "unknown",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          },
+          {
+            "stage": "projection",
+            "path": "roundTrip.lost",
+            "field": "unknown",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          }
+        ],
+        "runtime": [
+          {
+            "stage": "runtime",
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical"
+          }
+        ],
+        "verifier": [
+          {
+            "stage": "verifier",
+            "path": "roundTrip.unknown",
+            "field": "unknown",
+            "reason": "projection evidence is unknown",
+            "severity": "warn"
+          },
+          {
+            "stage": "verifier",
+            "path": "roundTrip.unknown",
+            "field": "unknown",
+            "reason": "projection evidence is unknown",
+            "severity": "warn"
+          },
+          {
+            "stage": "verifier",
+            "path": "roundTrip.unknown",
+            "field": "unknown",
+            "reason": "projection evidence is unknown",
+            "severity": "warn"
+          }
+        ],
+        "initial": {
+          "generation": [],
+          "irCompleteness": [],
+          "projection": [],
+          "runtime": [],
+          "verifier": []
+        },
+        "repairs": [],
+        "final": {
+          "generation": [],
+          "irCompleteness": [],
+          "projection": [
+            {
+              "stage": "projection",
+              "path": "screen.children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "screen.children[0].children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "screen.children[0].children[1]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "screen.children[0].children[1].children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "screen.children[0].children[1].children[1]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "screen.children[0].children[1].children[2]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "assets[0]",
+              "field": "assets",
+              "reason": "assets evidence is marked lost",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "roundTrip.lost",
+              "field": "unknown",
+              "reason": "projection evidence reports channel loss",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "roundTrip.lost",
+              "field": "unknown",
+              "reason": "projection evidence reports channel loss",
+              "severity": "critical"
+            },
+            {
+              "stage": "projection",
+              "path": "roundTrip.lost",
+              "field": "unknown",
+              "reason": "projection evidence reports channel loss",
+              "severity": "critical"
+            }
+          ],
+          "runtime": [
+            {
+              "stage": "runtime",
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical"
+            }
+          ],
+          "verifier": [
+            {
+              "stage": "verifier",
+              "path": "roundTrip.unknown",
+              "field": "unknown",
+              "reason": "projection evidence is unknown",
+              "severity": "warn"
+            },
+            {
+              "stage": "verifier",
+              "path": "roundTrip.unknown",
+              "field": "unknown",
+              "reason": "projection evidence is unknown",
+              "severity": "warn"
+            },
+            {
+              "stage": "verifier",
+              "path": "roundTrip.unknown",
+              "field": "unknown",
+              "reason": "projection evidence is unknown",
+              "severity": "warn"
+            }
+          ]
+        }
+      },
+      "metrics": {
+        "schemaValidity": 1,
+        "semanticCompleteness": 1,
+        "semanticChannelCompleteness": 1,
+        "semanticValidity": 1,
+        "semanticConflictCount": 0,
+        "clarificationRate": 0,
+        "repairSuccess": 0,
+        "acceptedProposal": 1,
+        "acceptedUiIrProposal": 1,
+        "projectorChannelRetention": 0,
+        "runtimeWorkflowPassRate": 0,
+        "criticalLossCount": 8,
+        "falsePassRate": null,
+        "falseFailRate": null,
+        "tokenCost": 1113,
+        "latencyMs": 25352,
+        "retryCount": 0
+      },
+      "caseId": "interactive-form.web.baseline",
+      "baseCaseId": "interactive-form.web.baseline",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "group": "C",
+      "projector": "existing-ui-ir-projector",
+      "verifier": "existing-ui-ir-verifier",
+      "experimentManifest": {
+        "version": "0.2",
+        "kind": "ui-ir-llm-harness-experiment-manifest",
+        "experimentId": "llm-uiir-harness-v0.2",
+        "caseId": "interactive-form.web.baseline",
+        "group": "C",
+        "model": {
+          "name": "qwen2.5-coder:7b",
+          "quantization": "Q4_K_M",
+          "backend": "ollama-cuda",
+          "contextLength": 8192,
+          "temperature": 0,
+          "seed": 7
+        },
+        "provider": {
+          "name": "ollama",
+          "baseURL": "http://127.0.0.1:11434/v1"
+        },
+        "promptDigest": "fnv1a32-a739e60b",
+        "inputDigest": "fnv1a32-2cf3d557",
+        "proposalDigest": "fnv1a32-80ec0d1d",
+        "finalProposalDigest": "fnv1a32-80ec0d1d",
+        "target": "web",
+        "projectorVersion": "existing-ui-ir-projector",
+        "validatorVersion": "existing-ui-ir-validator",
+        "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+        "environment": {
+          "hostRole": "controller-and-inference",
+          "hostId": "rtx-4070-local-smoke",
+          "os": "win32",
+          "arch": "x64",
+          "nodeVersion": "v24.21.0",
+          "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+          "inferenceBackend": "ollama-cuda",
+          "hardwareProfile": {
+            "cpu": "AMD Ryzen 5 5600XT",
+            "ramGb": 32,
+            "gpu": "RTX 4070",
+            "vramGb": 12
+          }
+        },
+        "seed": 7,
+        "temperature": 0,
+        "contextLength": 8192
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "status": "accepted",
+      "missingChannels": [],
+      "clarificationRequired": false,
+      "repairAttemptCount": 0,
+      "projectionLosses": [
+        {
+          "stage": "projection",
+          "path": "screen.children[0]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "screen.children[0].children[0]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "screen.children[0].children[1]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "screen.children[0].children[1].children[0]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "screen.children[0].children[1].children[1]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "screen.children[0].children[1].children[2]",
+          "field": "structure",
+          "reason": "structure evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "assets[0]",
+          "field": "assets",
+          "reason": "assets evidence is marked lost",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "roundTrip.lost",
+          "field": "unknown",
+          "reason": "projection evidence reports channel loss",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "roundTrip.lost",
+          "field": "unknown",
+          "reason": "projection evidence reports channel loss",
+          "severity": "critical"
+        },
+        {
+          "stage": "projection",
+          "path": "roundTrip.lost",
+          "field": "unknown",
+          "reason": "projection evidence reports channel loss",
+          "severity": "critical"
+        }
+      ],
+      "runtimeEvidenceStatus": "fail"
+    }
+  ],
+  "summary": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-summary",
+    "runCount": 1,
+    "statuses": {
+      "accepted": 1,
+      "needs-clarification": 0,
+      "rejected": 0,
+      "inconclusive": 0
+    },
+    "schemaValidityRate": 1,
+    "semanticCompletenessRate": 1,
+    "clarificationRate": 0,
+    "repairSuccessRate": 0,
+    "acceptedProposalRate": 1,
+    "projectorChannelRetentionRate": 0,
+    "runtimeWorkflowPassRate": 0,
+    "criticalLossRate": 1,
+    "falsePassRate": null,
+    "falseFailRate": null,
+    "tokenCost": 1113,
+    "latencyMs": 25352,
+    "retryCount": 0,
+    "lossRates": {
+      "generation": 0,
+      "irCompleteness": 0,
+      "projection": 1,
+      "runtime": 1,
+      "verifier": 1
+    }
+  }
+}

@@ -131,6 +131,43 @@ test("imports a canonical ui.json payload and preserves extensions", () => {
   assert.equal(validateUiIrDocument(doc).valid, true)
 })
 
+test("preserves explicit canonical behavior graphs during import", () => {
+  const doc = importUiIrDocument({
+    kind: "ui-ir",
+    name: "behavior-preservation",
+    screen: {
+      id: "root",
+      kind: "Screen",
+      children: [
+        {
+          id: "submit",
+          kind: "Component",
+          component: "Button",
+          legacyType: "Button",
+          props: { label: "Submit" },
+        },
+      ],
+    },
+    states: [
+      { id: "state:form:loading", kind: "State", name: "loading", value: true },
+    ],
+    events: [
+      { id: "event:form:submit", kind: "Event", name: "submit" },
+    ],
+    transitions: [
+      { id: "transition:form:submit", kind: "Transition", from: "idle", to: "loading" },
+    ],
+    bindings: [
+      { id: "binding:form:submit", kind: "Binding", source: "form.submit", target: "event" },
+    ],
+  })
+
+  assert.deepEqual(doc.states, [{ id: "state:form:loading", kind: "State", name: "loading", value: true }])
+  assert.deepEqual(doc.events, [{ id: "event:form:submit", kind: "Event", name: "submit" }])
+  assert.deepEqual(doc.transitions, [{ id: "transition:form:submit", kind: "Transition", from: "idle", to: "loading" }])
+  assert.deepEqual(doc.bindings, [{ id: "binding:form:submit", kind: "Binding", source: "form.submit", target: "event" }])
+})
+
 test("imports a Stitch payload with node-map children", () => {
   const doc = importUiIrDocument({
     source: "stitch",

@@ -1,0 +1,133 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir",
+  "name": "reusable-card-web-asset-density",
+  "sourceUiMdPath": "benchmarks/reusable-card/UI.md",
+  "primitives": [
+    "Screen",
+    "Container",
+    "Component",
+    "Token",
+    "Asset",
+    "Content",
+    "State",
+    "Event",
+    "Transition",
+    "Binding"
+  ],
+  "tokens": {},
+  "screen": {
+    "id": "root",
+    "kind": "Screen",
+    "legacyType": "List",
+    "layout": {
+      "flow": "column",
+      "gap": "md"
+    },
+    "props": {
+      "gap": "md"
+    },
+    "children": [
+      {
+        "id": "reusable-card",
+        "kind": "Container",
+        "legacyType": "Card",
+        "containerKind": "Card",
+        "layout": {
+          "flow": "stack",
+          "gap": "md"
+        },
+        "props": {
+          "variant": "concave",
+          "radius": "card"
+        },
+        "children": []
+      },
+      {
+        "id": "reusable-card-research-asset",
+        "kind": "Asset",
+        "assetKind": "image",
+        "source": "asset://research-density",
+        "props": {
+          "src": "asset://research-density"
+        },
+        "children": []
+      }
+    ]
+  },
+  "intent": {
+    "goal": null,
+    "constraints": []
+  },
+  "assets": [
+    {
+      "id": "reusable-card-research-asset",
+      "assetKind": "image",
+      "source": "asset://research-density"
+    }
+  ],
+  "states": [],
+  "events": [],
+  "transitions": [],
+  "bindings": [
+    {
+      "id": "binding:root:gap",
+      "kind": "Binding",
+      "nodeId": "root",
+      "target": "props.gap",
+      "source": "tokens.space.md",
+      "mode": "token"
+    },
+    {
+      "id": "binding:reusable-card:radius",
+      "kind": "Binding",
+      "nodeId": "reusable-card",
+      "target": "props.radius",
+      "source": "tokens.radius.card",
+      "mode": "token"
+    }
+  ],
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "reusable-card",
+    "sourceId": "synthetic:web:reusable-card:asset-density:ablation:slots",
+    "importedAt": "2026-09-19",
+    "researchVariant": "asset-density",
+    "ablationChannel": "slots",
+    "baseCaseId": "reusable-card.web.asset-density",
+    "requestedAblationChannel": "slots"
+  },
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "capabilities": {
+    "compose": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "swiftui": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "flutter": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "web": [
+      "structure",
+      "tokens",
+      "assets",
+      "content",
+      "provenance"
+    ]
+  },
+  "extensions": {}
+}

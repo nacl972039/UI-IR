@@ -1,0 +1,2919 @@
+{
+  "experimentVersion": "1.2",
+  "experiment": "r3.1-content-observable",
+  "status": "completed",
+  "experimentVerdict": "measurement-repair-confirmed",
+  "caseCount": 12,
+  "mutationCount": 12,
+  "applicableMutationCount": 12,
+  "notApplicableCount": 0,
+  "detectedCount": 12,
+  "falsePassCount": 0,
+  "falseFailCount": 0,
+  "attributionCounts": {
+    "confirmed": 12
+  },
+  "clusterCount": 12,
+  "bootstrap": {
+    "unit": "baseCaseId",
+    "seed": "ui-ir-r3.1-content-observable",
+    "samples": 256,
+    "confidence": 0.95
+  },
+  "detectionRecall": 1,
+  "falsePassRate": 0,
+  "falseFailRate": 0,
+  "confidenceIntervals": {
+    "detectionRecall": {
+      "lower": 1,
+      "upper": 1,
+      "confidence": 0.95,
+      "samples": 256
+    },
+    "falsePassRate": {
+      "lower": 0,
+      "upper": 0,
+      "confidence": 0.95,
+      "samples": 256
+    },
+    "falseFailRate": {
+      "lower": 0,
+      "upper": 0,
+      "confidence": 0.95,
+      "samples": 256
+    }
+  },
+  "entries": [
+    {
+      "caseId": "static-page.web.baseline",
+      "baseCaseId": "static-page.web.baseline",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "static-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "static-page.web.baseline",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "static-title",
+          "text": "Static summary",
+          "path": "screen.children[0].children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"static-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "Static summary",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://static-summary",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "static-title",
+        "text": "Static summary",
+        "path": "screen.children[0].children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "Static summary",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.baseline.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.baseline.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "static-page.web.long-copy",
+      "baseCaseId": "static-page.web.long-copy",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "static-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "static-page.web.long-copy",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "static-title",
+          "text": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+          "path": "screen.children[0].children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"static-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://static-summary",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "static-title",
+        "text": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+        "path": "screen.children[0].children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.long-copy.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.long-copy.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "static-page.web.asset-density",
+      "baseCaseId": "static-page.web.asset-density",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "static-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "static-page.web.asset-density",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "static-title",
+          "text": "Static summary",
+          "path": "screen.children[0].children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"static-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "Static summary",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://static-summary",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://research-density",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "static-title",
+        "text": "Static summary",
+        "path": "screen.children[0].children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "Static summary",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.asset-density.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.asset-density.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "static-page.web.accessibility",
+      "baseCaseId": "static-page.web.accessibility",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "static-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "static-page.web.accessibility",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "static-title",
+          "text": "Static summary",
+          "path": "screen.children[0].children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"static-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "Static summary",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Static summary",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://static-summary",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "static-title",
+        "text": "Static summary",
+        "path": "screen.children[0].children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "accessibility": "unknown",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "Static summary",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "accessibility": "unknown",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Static summary",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0].children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.accessibility.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\static-page.web.accessibility.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "reusable-card.web.baseline",
+      "baseCaseId": "reusable-card.web.baseline",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "reusable-card-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "reusable-card.web.baseline",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "reusable-card-title",
+          "text": "Reusable card title",
+          "path": "screen.children[0].slots.leading[0]",
+          "slot": "leading"
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"reusable-card-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "Reusable card title",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "reusable-card-title",
+        "text": "Reusable card title",
+        "path": "screen.children[0].slots.leading[0]",
+        "slot": "leading"
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "Reusable card title",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.baseline.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.baseline.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "reusable-card.web.long-copy",
+      "baseCaseId": "reusable-card.web.long-copy",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "reusable-card-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "reusable-card.web.long-copy",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "reusable-card-title",
+          "text": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+          "path": "screen.children[0].slots.leading[0]",
+          "slot": "leading"
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"reusable-card-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "reusable-card-title",
+        "text": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+        "path": "screen.children[0].slots.leading[0]",
+        "slot": "leading"
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "reusable-card.web.asset-density",
+      "baseCaseId": "reusable-card.web.asset-density",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "reusable-card-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "reusable-card.web.asset-density",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "reusable-card-title",
+          "text": "Reusable card title",
+          "path": "screen.children[0].slots.leading[0]",
+          "slot": "leading"
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"reusable-card-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "Reusable card title",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://research-density",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "reusable-card-title",
+        "text": "Reusable card title",
+        "path": "screen.children[0].slots.leading[0]",
+        "slot": "leading"
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "Reusable card title",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.asset-density.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.asset-density.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "reusable-card.web.accessibility",
+      "baseCaseId": "reusable-card.web.accessibility",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "reusable-card-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "reusable-card.web.accessibility",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "reusable-card-title",
+          "text": "Reusable card title",
+          "path": "screen.children[0].slots.leading[0]",
+          "slot": "leading"
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"reusable-card-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "Reusable card title",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Reusable card title",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "reusable-card-title",
+        "text": "Reusable card title",
+        "path": "screen.children[0].slots.leading[0]",
+        "slot": "leading"
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "accessibility": "unknown",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "Reusable card title",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "slots": "retained",
+          "accessibility": "unknown",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Reusable card title",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.accessibility.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.accessibility.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "interactive-form.web.baseline",
+      "baseCaseId": "interactive-form.web.baseline",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "form-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "interactive-form.web.baseline",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "form-title",
+          "text": "Account form",
+          "path": "screen.children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"form-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "Account form",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "form-title",
+        "text": "Account form",
+        "path": "screen.children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "Account form",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.baseline.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.baseline.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "interactive-form.web.long-copy",
+      "baseCaseId": "interactive-form.web.long-copy",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "form-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "interactive-form.web.long-copy",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "form-title",
+          "text": "Account form This controlled research variant extends the copy for deterministic content stress.",
+          "path": "screen.children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"form-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "Account form This controlled research variant extends the copy for deterministic content stress.",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form This controlled research variant extends the copy for deterministic content stress.",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "form-title",
+        "text": "Account form This controlled research variant extends the copy for deterministic content stress.",
+        "path": "screen.children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "Account form This controlled research variant extends the copy for deterministic content stress.",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form This controlled research variant extends the copy for deterministic content stress.",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.long-copy.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.long-copy.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "interactive-form.web.asset-density",
+      "baseCaseId": "interactive-form.web.asset-density",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "form-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "interactive-form.web.asset-density",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "form-title",
+          "text": "Account form",
+          "path": "screen.children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"form-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "Account form",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtimeErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime",
+              "field": "runtimeResourceErrors",
+              "reason": "runtime verification failed",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "field": "runtimeErrors",
+              "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            },
+            {
+              "field": "runtimeResourceErrors",
+              "url": "asset://research-density",
+              "message": "net::ERR_UNKNOWN_URL_SCHEME",
+              "severity": "warn",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "form-title",
+        "text": "Account form",
+        "path": "screen.children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "Account form",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime observation is unavailable",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtimeResourceErrors",
+            "reason": "runtime verification failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://research-density",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.asset-density.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.asset-density.mutation.text.web\\manifest.json"
+      }
+    },
+    {
+      "caseId": "interactive-form.web.accessibility",
+      "baseCaseId": "interactive-form.web.accessibility",
+      "mutation": {
+        "kind": "text",
+        "expectedChannel": "content",
+        "uiIrId": "form-title",
+        "replacement": "__UI_IR_R3_1_MUTATED__",
+        "expected": true,
+        "baseCaseId": "interactive-form.web.accessibility",
+        "applied": true,
+        "experimentVersion": "1.2",
+        "targetResolution": {
+          "status": "resolved",
+          "nodeId": "form-title",
+          "text": "Account form",
+          "path": "screen.children[0]",
+          "slot": null
+        },
+        "mutationApplication": "confirmed",
+        "contentOracle": {
+          "type": "external-observable",
+          "selector": "[data-ui-ir-id=\"form-title\"]",
+          "baseline": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "Account form",
+            "passed": true
+          },
+          "mutated": {
+            "id": "content-visible",
+            "channel": "content",
+            "expected": "Account form",
+            "actual": "__UI_IR_R3_1_MUTATED__",
+            "passed": false
+          }
+        },
+        "collateralLosses": {
+          "slots": [],
+          "other": [
+            {
+              "path": "runtime",
+              "field": "runtime",
+              "reason": "workflow observation failed",
+              "severity": "critical",
+              "allowed": false
+            }
+          ]
+        },
+        "attribution": {
+          "mutationApplication": "confirmed",
+          "contentChannelAttribution": "confirmed",
+          "slotsCollateralLoss": "absent",
+          "runtimeWorkflowEvidence": "sufficient",
+          "detection": "detected"
+        },
+        "detection": {
+          "detected": true,
+          "falsePass": false,
+          "falseFail": false,
+          "expectedChannel": "content"
+        }
+      },
+      "detection": {
+        "detected": true,
+        "falsePass": false,
+        "falseFail": false,
+        "expectedChannel": "content"
+      },
+      "targetResolution": {
+        "status": "resolved",
+        "nodeId": "form-title",
+        "text": "Account form",
+        "path": "screen.children[0]",
+        "slot": null
+      },
+      "baseline": {
+        "status": "inconclusive",
+        "channels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "accessibility": "unknown",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "pass",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "pass",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "Account form",
+          "passed": true
+        },
+        "losses": [
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "runtime observation is incomplete",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "mutated": {
+        "status": "fail",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable",
+          "provenance": "retained",
+          "accessibility": "unknown",
+          "assets": "unavailable"
+        },
+        "workflowStatus": "fail",
+        "workflowChannels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "browserAvailable": true,
+        "contentAssertion": {
+          "id": "content-visible",
+          "channel": "content",
+          "expected": "Account form",
+          "actual": "__UI_IR_R3_1_MUTATED__",
+          "passed": false
+        },
+        "losses": [
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "fallback": "preserve the channel or declare an explicit loss budget",
+            "severity": "critical",
+            "allowed": false
+          },
+          {
+            "path": "runtime",
+            "field": "runtime",
+            "reason": "workflow observation failed",
+            "severity": "critical",
+            "allowed": false
+          }
+        ]
+      },
+      "attribution": {
+        "mutationApplication": "confirmed",
+        "contentChannelAttribution": "confirmed",
+        "slotsCollateralLoss": "absent",
+        "runtimeWorkflowEvidence": "sufficient",
+        "detection": "detected"
+      },
+      "archive": {
+        "directory": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.accessibility.mutation.text.web",
+        "manifestPath": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\interactive-form.web.accessibility.mutation.text.web\\manifest.json"
+      }
+    }
+  ]
+}

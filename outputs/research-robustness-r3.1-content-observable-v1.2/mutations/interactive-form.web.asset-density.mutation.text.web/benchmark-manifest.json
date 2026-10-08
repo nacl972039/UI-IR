@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "kind": "ui-ir-benchmark-manifest",
+  "caseId": "interactive-form.web.asset-density.mutation.text",
+  "family": "interactive-form",
+  "target": "web",
+  "activeChannels": [
+    "structure",
+    "content",
+    "assets",
+    "state",
+    "events",
+    "transitions",
+    "bindings"
+  ],
+  "source": {
+    "kind": "ui-ir",
+    "digest": {
+      "algorithm": "fnv1a32",
+      "value": "fnv1a32-99b7b9c4"
+    }
+  },
+  "artifact": {
+    "kind": "projected-artifact",
+    "digest": {
+      "algorithm": "fnv1a32",
+      "value": "fnv1a32-f2c4390a"
+    }
+  },
+  "workflow": {
+    "steps": [],
+    "assertions": [
+      {
+        "id": "content-visible",
+        "channel": "content",
+        "observable": {
+          "type": "text",
+          "selector": "[data-ui-ir-id=\"form-title\"]"
+        },
+        "expected": "Account form"
+      }
+    ]
+  },
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1
+  },
+  "environment": {
+    "browser": "chromium",
+    "browserVersion": "153.0.8010.12",
+    "nodeVersion": "v22.23.2",
+    "os": "win32",
+    "arch": "x64",
+    "network": "offline",
+    "resources": "offline",
+    "animations": "disabled",
+    "fontFamily": null,
+    "screenshotWait": "load",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 1
+  },
+  "requiredRuntimeChannels": [],
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "interactive-form",
+    "sourceId": "synthetic:web:interactive-form:asset-density",
+    "importedAt": "2026-09-19",
+    "researchVariant": "asset-density"
+  }
+}

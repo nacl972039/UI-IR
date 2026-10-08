@@ -1,0 +1,17 @@
+{
+  "browser": "chromium",
+  "browserVersion": "153.0.8010.12",
+  "nodeVersion": "v22.23.2",
+  "os": "win32",
+  "arch": "x64",
+  "network": "offline",
+  "resources": "offline",
+  "animations": "disabled",
+  "fontFamily": null,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "deviceScaleFactor": 1,
+  "screenshotWait": "load"
+}

@@ -1,10 +1,17 @@
 import dotenv from 'dotenv'
 import path from 'path'
 import fs from 'fs'
-dotenv.config({ path: path.resolve(process.cwd(), '..', '.env') })
+import { fileURLToPath } from 'url'
+
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
+dotenv.config({ path: path.resolve(__dirname, '..', '.env') })
 import express from 'express'
 import cors from 'cors'
 import OpenAI from 'openai'
+import { buildResearchExportPack, validateUiIrCase } from '../src/ui-ir/index.js'
+import { writeEvidenceArchive, writeResearchArchive } from '../src/ui-ir/research-archive.js'
+import { runWebEvidenceCase } from '../packages/ui-ir/src/web-evidence.js'
 
 const app = express()
 // 仅允许本机前端（vite dev 5173 / 预览端口），避免部署成开放代理
@@ -20,7 +27,7 @@ const PORT = 8787
 // ---- load component schema once (source of truth for per-node enum constraints) ----
 let SCHEMA = {}
 try {
-  const p = path.resolve(process.cwd(), '..', 'public', 'tokens', 'component-schema.json')
+  const p = path.resolve(__dirname, '..', 'public', 'tokens', 'component-schema.json')
   SCHEMA = JSON.parse(fs.readFileSync(p, 'utf-8'))
 } catch (e) {
   console.warn('component-schema.json not loaded:', e.message)
@@ -55,6 +62,15 @@ function resolveModel(provider, model) {
   if (model) return model
   if (provider === 'stepfun') return DEFAULT_MODEL.stepfun
   return DEFAULT_MODEL[provider] || process.env.AI_MODEL || 'step-3.7-flash'
+}
+
+function decodePngBase64(value) {
+  if (!value) return null
+  const raw = String(value)
+  const match = raw.match(/^data:image\/png;base64,(.+)$/i)
+  const encoded = match ? match[1] : raw
+  if (!/^[A-Za-z0-9+/]+={0,2}$/.test(encoded)) throw new Error('expectedPngBase64 must contain valid base64 PNG data')
+  return Buffer.from(encoded, 'base64')
 }
 
 function findNode(node, id) {
@@ -495,6 +511,168 @@ app.post('/api/explain', async (req, res) => {
   }
 })
 
+app.post('/api/validate', async (req, res) => {
+  try {
+    const { caseId, platform, sourceDoc, projectedCode, provider, apiKey, baseURL, model, capabilityMatrix } = req.body
+    if (!sourceDoc || !projectedCode) {
+      return res.status(400).json({ error: '缺少 sourceDoc / projectedCode' })
+    }
+
+    const semanticScorer = apiKey || process.env.OPENAI_API_KEY || provider === 'local'
+      ? async ({ sourceDoc: doc, projectedCode: code, platform: targetPlatform }) => {
+          const sys = '你是 UI-IR 理论验证器中的语义评分器。只输出 JSON：' +
+            '{"score":0到1之间的小数,"observation":"一句中文结论","rootCause":"一句中文根因"}。' +
+            '你要判断 projectedCode 是否仍然保留 sourceDoc 的主要界面意图、组件语义、状态感知和可读性。不要写长解释。'
+          const user = 'sourceDoc:\n' + JSON.stringify(doc, null, 2) +
+            '\n\nplatform: ' + targetPlatform + '\n\nprojectedCode:\n' + code
+          const raw = await callModel(provider, apiKey, baseURL, model, [
+            { role: 'system', content: sys },
+            { role: 'user', content: user },
+          ])
+          let parsed
+          try {
+            parsed = JSON.parse(raw)
+          } catch {
+            const fence = String.fromCharCode(96).repeat(3)
+            parsed = JSON.parse(raw.replaceAll(fence + 'json', '').replaceAll(fence, '').trim())
+          }
+          return {
+            score: typeof parsed.score === 'number' ? parsed.score : 0,
+            observation: parsed.observation || '',
+            rootCause: parsed.rootCause || '',
+          }
+        }
+      : undefined
+
+    const report = await validateUiIrCase(
+      { caseId, platform, sourceDoc, projectedCode, capabilityMatrix },
+      { semanticScorer, capabilityMatrix },
+    )
+
+    res.json({ report })
+  } catch (e) {
+    console.error('validate error:', e)
+    res.status(500).json({ error: e.message || 'AI 服务异常' })
+  }
+})
+
+app.post('/api/research', async (req, res) => {
+  try {
+    const {
+      screen,
+      tokens,
+      platform,
+      caseId,
+      archive,
+      archiveRootDir,
+      capabilityMatrix,
+      provenance,
+      lossBudget,
+      states,
+      events,
+      transitions,
+      bindings,
+      extensions,
+      projectedCode,
+    } = req.body
+
+    if (!screen) {
+      return res.status(400).json({ error: '缺少 screen' })
+    }
+
+    const pack = await buildResearchExportPack(screen, tokens || {}, {
+      platform: platform || 'compose',
+      caseId,
+      capabilityMatrix,
+      provenance,
+      lossBudget,
+      states,
+      events,
+      transitions,
+      bindings,
+      extensions,
+      projectedCode,
+    })
+
+    let archiveResult = null
+    if (archive === true || archive === 'true') {
+      archiveResult = await writeResearchArchive(pack, { rootDir: archiveRootDir })
+    }
+
+    res.json({ pack, archive: archiveResult })
+  } catch (e) {
+    console.error('research error:', e)
+    res.status(500).json({ error: e.message || 'AI 服务异常' })
+  }
+})
+
+app.post('/api/research/web-evidence', async (req, res) => {
+  try {
+    const {
+      document,
+      workflow,
+      caseId,
+      family,
+      archive,
+      archiveRootDir,
+      capabilityContract,
+      requiredRuntimeChannels,
+      viewport,
+      environment,
+      screenshotDir,
+      browserExecutablePath,
+      expectedPngBase64,
+      visualRegions,
+      threshold,
+    } = req.body
+
+    if (!document || !workflow) {
+      return res.status(400).json({ error: '缺少 document / workflow' })
+    }
+
+    const result = await runWebEvidenceCase(document, workflow, {
+      caseId,
+      family,
+      capabilityContract,
+      requiredRuntimeChannels,
+      viewport,
+      environment,
+      screenshotDir,
+      browserExecutablePath,
+      expectedPng: decodePngBase64(expectedPngBase64),
+      regions: visualRegions,
+      threshold,
+    })
+
+    let archiveResult = null
+    if (archive === true || archive === 'true') {
+      const visualObservation = result.evidenceRun?.evidence?.visual || result.visual
+      const artifacts = [
+        { kind: 'source-ui-ir', filename: 'source-ui-ir.json', mime: 'application/json', text: JSON.stringify(document, null, 2) },
+        { kind: 'projected-artifact', filename: 'projected-artifact.html', mime: 'text/html', text: result.projection.artifact },
+        { kind: 'runtime-observation', filename: 'runtime-observation.json', mime: 'application/json', text: JSON.stringify(result.workflow, null, 2) },
+        { kind: 'workflow-observation', filename: 'workflow-observation.json', mime: 'application/json', text: JSON.stringify(result.workflow, null, 2) },
+        { kind: 'visual-observation', filename: 'visual-observation.json', mime: 'application/json', text: JSON.stringify(visualObservation, null, 2) },
+        { kind: 'verification-report', filename: 'verification-report.json', mime: 'application/json', text: JSON.stringify(result.report, null, 2) },
+      ]
+      if (result.visual?.artifacts?.actualPngBase64) artifacts.push({ kind: 'visual-actual', filename: 'visual-actual.png', mime: 'image/png', data: result.visual.artifacts.actualPngBase64, encoding: 'base64' })
+      if (result.visual?.artifacts?.referencePngBase64) artifacts.push({ kind: 'visual-reference', filename: 'visual-reference.png', mime: 'image/png', data: result.visual.artifacts.referencePngBase64, encoding: 'base64' })
+      if (result.visual?.artifacts?.diffPngBase64) artifacts.push({ kind: 'visual-diff', filename: 'visual-diff.png', mime: 'image/png', data: result.visual.artifacts.diffPngBase64, encoding: 'base64' })
+      archiveResult = await writeEvidenceArchive({
+        manifest: result.manifest,
+        evidenceRun: result.evidenceRun,
+        metrics: result.metrics,
+        artifacts,
+      }, { rootDir: archiveRootDir })
+    }
+
+    res.json({ result, archive: archiveResult })
+  } catch (e) {
+    console.error('web evidence error:', e)
+    res.status(500).json({ error: e.message || 'Web evidence experiment failed' })
+  }
+})
+
 app.listen(PORT, () => {
-  console.log(`UI Paradigm AI server on http://localhost:${PORT}`)
+  console.log('UI Paradigm AI server on http://localhost:' + PORT)
 })

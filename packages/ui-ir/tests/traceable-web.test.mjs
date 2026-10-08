@@ -110,3 +110,81 @@ test("traceable Web extraction detects undeclared visible nodes", () => {
   const extracted = extractUiIrFromCode(artifact, "web")
   assert.ok(extracted.lossBudget.records.some((record) => record.path === "screen.injected" && record.field === "structure"))
 })
+
+test("traceable Web projection preserves lowercase generic components as visible semantic nodes", () => {
+  const source = {
+    version: "0.1",
+    kind: "ui-ir",
+    name: "lowercase-projector-fixture",
+    screen: {
+      id: "root",
+      kind: "Screen",
+      children: [{
+        id: "form-container",
+        kind: "Component",
+        component: "container",
+        props: {},
+        children: [
+          {
+            id: "form-title",
+            kind: "Component",
+            component: "text",
+            text: "Account form",
+            props: { content: "Account form" },
+            children: [],
+          },
+          {
+            id: "form-email",
+            kind: "Component",
+            component: "input",
+            props: { placeholder: "Email" },
+            accessibility: { "aria-label": "Email input" },
+            children: [],
+          },
+          {
+            id: "form-submit",
+            kind: "Component",
+            component: "button",
+            text: "Submit",
+            props: { content: "Submit" },
+            accessibility: { "aria-label": "Submit button" },
+            children: [],
+          },
+        ],
+      }],
+    },
+  }
+
+  const artifact = renderTraceableWebHtml(source, { runtime: "workflow" })
+
+  assert.equal(source.screen.id, "root")
+  assert.match(artifact, /data-ui-ir-id="form-container"/)
+  assert.match(artifact, /data-ui-ir-id="form-title"[^>]*>Account form</)
+  assert.match(artifact, /<input[^>]*data-ui-ir-id="form-email"[^>]*placeholder="Email"/)
+  assert.match(artifact, /<button[^>]*data-ui-ir-id="form-submit"[^>]*aria-label="Submit button"[^>]*>Submit</)
+  assert.match(artifact, /data-ui-ir-runtime="workflow"/)
+})
+
+test("traceable Web projection keeps unknown lowercase components explicit", () => {
+  const source = {
+    version: "0.1",
+    kind: "ui-ir",
+    name: "unknown-projector-fixture",
+    screen: {
+      id: "root",
+      kind: "Screen",
+      children: [{
+        id: "unknown",
+        kind: "Component",
+        component: "mystery-widget",
+        props: {},
+        children: [],
+      }],
+    },
+  }
+
+  const artifact = renderTraceableWebHtml(source)
+
+  assert.match(artifact, /未知组件 mystery-widget/)
+  assert.doesNotMatch(artifact, /<button[^>]*data-ui-ir-id="unknown"/)
+})

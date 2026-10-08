@@ -57,6 +57,7 @@ body {
   flex: 1; padding: 8px; border: 1px solid #cdd4e0; border-radius: 8px;
   background: #f3f5f9; cursor: pointer; font-size: 12px;
 }
+.export-sep { border: none; border-top: 1px solid #e3e7ee; margin: 12px 0; }
 .layout { flex: 1; display: flex; overflow: hidden; }
 .canvas {
   flex: 1; display: flex; align-items: flex-start; justify-content: center;

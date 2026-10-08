@@ -109,5 +109,7 @@ npm run typecheck # tsc --noEmit
 ## 路线图
 
 - [x] codegen：JSON → Compose / SwiftUI / Flutter（已落地）
-- [ ] 更多组件 + 猫兔主题 SVG 图标集
 - [ ] 屏幕级历史（多屏管理）
+## UI-IR package
+
+UI-IR 已从应用研究工作台中抽离为 `packages/ui-ir` 独立包边界。Google Stitch 输入先通过该包 Normalize 为 canonical UI-IR，再 Project 到 Web、Compose、SwiftUI 或 Flutter，最后由 Verify 输出能力保留和显式 loss records。研究 benchmark、论文材料和归档仍属于工作台，不属于 UI-IR 核心模块。

@@ -41,6 +41,19 @@ test('creates a canonical UI-IR document from the legacy editor screen', () => {
   assert.ok(doc.states.some((state) => state.nodeId === 'notify_switch'))
 })
 
+test('creates validation metadata required for a loss-aware projection', () => {
+  const doc = createUiIrDocument({
+    name: 'home-demo',
+    screen: sample.root,
+    tokens,
+    sourceUiMdPath: 'UI.md',
+  })
+
+  assert.equal(doc.provenance.sourceFormat, 'legacy-editor')
+  assert.deepEqual(doc.lossBudget, { allowed: [], records: [] })
+  assert.deepEqual(doc.capabilities, {})
+})
+
 test('renders a companion UI.md with the required sections', () => {
   const doc = createUiIrDocument({
     name: 'home-demo',

@@ -2,13 +2,16 @@ import {
   createResearchBundleFromBenchmark,
   renderResearchBundleMarkdown,
   renderResearchNoteMarkdown,
+} from "./research.js"
+import {
   toLegacyScreen,
-  validateUiIrCase,
   createUiIrDocument,
   renderComposeKt,
   renderFlutterDart,
   renderSwiftUi,
-} from "./index.js"
+} from "./core.js"
+import { validateUiIrCase } from "./validation.js"
+import { buildWebRuntimeDescriptor, buildWebRuntimeHook } from "./web-runtime.js"
 
 export const UI_IR_RESEARCH_EXPORT_VERSION = "0.1"
 
@@ -45,9 +48,66 @@ function escapeHtmlAttribute(value) {
     .replace(/>/g, "&gt;")
 }
 
-function traceAttributes(node, traceable) {
+function escapeHtmlText(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+}
+
+function normalizeComponentType(node) {
+  const aliases = {
+    button: "Button",
+    card: "Card",
+    container: "Card",
+    image: "Image",
+    input: "Input",
+    list: "List",
+    progressbar: "ProgressBar",
+    sheet: "Sheet",
+    slider: "Slider",
+    switch: "Switch",
+    text: "Text",
+  }
+  const values = [node?.type, node?.legacyType, node?.component, node?.kind].filter((value) => value != null && String(value).trim() !== "")
+  for (const value of values) {
+    const normalized = String(value).trim().toLowerCase().replace(/[\s_-]+/g, "")
+    if (aliases[normalized]) return aliases[normalized]
+  }
+  return String(values[0] || "")
+}
+
+function accessibilityAttributes(node) {
+  const accessibility = node?.accessibility || {}
+  const attributes = []
+  const ariaLabel = accessibility["aria-label"] ?? accessibility.label ?? node?.props?.["aria-label"]
+  const role = accessibility.role ?? node?.role
+  if (ariaLabel != null && String(ariaLabel) !== "") {
+    attributes.push(' aria-label="' + escapeHtmlAttribute(ariaLabel) + '"')
+  }
+  if (role != null && String(role) !== "") {
+    attributes.push(' role="' + escapeHtmlAttribute(role) + '"')
+  }
+  return attributes.join("")
+}
+
+function nodeContent(node, keys) {
+  for (const key of keys) {
+    const value = key === "props.label"
+      ? node?.props?.label
+      : key === "props.content"
+        ? node?.props?.content
+        : key === "text"
+          ? node?.text
+          : node?.[key]
+    if (value !== undefined && value !== null && String(value) !== "") return value
+  }
+  return ""
+}
+function traceAttributes(node, traceable, slotName = null) {
   if (!traceable || !node?.id) return ""
-  return " data-ui-ir-id=\"" + escapeHtmlAttribute(node.id) + "\" data-ui-ir-kind=\"" + escapeHtmlAttribute(node.__uiIrKind || node.kind || node.type || "") + "\""
+  const slot = slotName ? " data-ui-ir-slot=\"" + escapeHtmlAttribute(slotName) + "\"" : ""
+  return " data-ui-ir-id=\"" + escapeHtmlAttribute(node.id) + "\" data-ui-ir-kind=\"" + escapeHtmlAttribute(node.__uiIrKind || node.kind || node.type || "") + "\"" + slot
 }
 
 function attachTraceKinds(canonical, legacy) {
@@ -75,6 +135,15 @@ function serializeTraceManifest(document) {
     .replace(/\u2029/g, "\\u2029")
 }
 
+function serializeRuntimeDescriptor(descriptor) {
+  return JSON.stringify(descriptor)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026")
+    .replace(/\u2028/g, "\\u2028")
+    .replace(/\u2029/g, "\\u2029")
+}
+
 function shadowCss(tokens, variant) {
   const up = resolve(tokens, "shadow.up")
   const dn = resolve(tokens, "shadow.dn")
@@ -85,8 +154,16 @@ function shadowCss(tokens, variant) {
 }
 
 function childrenHtml(node, tokens, indent, options) {
-  if (!Array.isArray(node.children) || node.children.length === 0) return ""
-  return node.children.map((child) => nodeToHtml(child, tokens, indent, options)).join("\n") + "\n"
+  const children = [...(Array.isArray(node.children) ? node.children : [])]
+  if (options.renderSlots) {
+    for (const [slotName, values] of Object.entries(node.slots || {})) {
+      if (Array.isArray(values)) {
+        for (const child of values) children.push({ ...child, __uiIrSlotName: slotName })
+      }
+    }
+  }
+  if (children.length === 0) return ""
+  return children.map((child) => nodeToHtml(child, tokens, indent, options)).join("\n") + "\n"
 }
 
 function nodeToHtml(node, tokens, indent, options = {}) {
@@ -94,24 +171,26 @@ function nodeToHtml(node, tokens, indent, options = {}) {
   const bg = resolve(tokens, "color.bg")
   const radius = dpToPx(resolve(tokens, "radius." + (props.radius || "sm")))
   const shadow = shadowCss(tokens, props.variant || "flat")
-  const trace = traceAttributes(node, options.traceable)
+  const trace = traceAttributes(node, options.traceable, node.__uiIrSlotName)
+  const accessibility = accessibilityAttributes(node)
+  const type = normalizeComponentType(node)
 
-  switch (node.type) {
+  switch (type) {
     case "Button":
-      return indent + '<button class="btn"' + trace + ' style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">' + (props.label || "按钮") + "</button>"
+      return indent + '<button class="btn"' + trace + accessibility + ' style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">' + escapeHtmlText(nodeContent(node, ["props.label", "props.content", "text"]) || "按钮") + "</button>"
     case "Card":
-      return indent + '<div class="card"' + trace + ' style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
+      return indent + '<div class="card"' + trace + accessibility + ' style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
     case "Input":
-      return indent + '<input class="input"' + trace + ' placeholder="' + (props.placeholder || "") + '" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '" />'
+      return indent + '<input class="input"' + trace + accessibility + ' placeholder="' + escapeHtmlAttribute(props.placeholder || "") + '" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '" />'
     case "Text": {
       const sizes = { sm: 13, base: 15, lg: 18, title: 26 }
       const weights = { regular: 400, medium: 500, bold: 700 }
-      return indent + '<div class="txt"' + trace + ' style="font-size:' + (sizes[props.size || "base"]) + 'px;font-weight:' + (weights[props.weight || "regular"]) + ';color:' + resolve(tokens, "color.text-primary") + '">' + (props.content || "") + "</div>"
+      return indent + '<div class="txt"' + trace + accessibility + ' style="font-size:' + (sizes[props.size || "base"]) + 'px;font-weight:' + (weights[props.weight || "regular"]) + ';color:' + resolve(tokens, "color.text-primary") + '">' + escapeHtmlText(nodeContent(node, ["props.content", "text"])) + "</div>"
     }
     case "List":
-      return indent + '<div class="list"' + trace + ' style="display:flex;flex-direction:column;gap:' + dpToPx(resolve(tokens, "space." + (props.gap || "md"))) + 'px">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
+      return indent + '<div class="list"' + trace + accessibility + ' style="display:flex;flex-direction:column;gap:' + dpToPx(resolve(tokens, "space." + (props.gap || "md"))) + 'px">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
     case "Sheet":
-      return indent + '<div class="sheet"' + trace + ' style="border-radius:24px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
+      return indent + '<div class="sheet"' + trace + accessibility + ' style="border-radius:24px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ", options) + indent + "</div>"
     case "Slider":
       return indent + '<div class="slider"' + trace + ' style="background:' + bg + ';box-shadow:' + shadowCss(tokens, "concave") + '"><div style="width:' + (props.value || 0) + '%;background:' + resolve(tokens, "color.status-normal") + '"></div></div>'
     case "ProgressBar":
@@ -123,7 +202,7 @@ function nodeToHtml(node, tokens, indent, options = {}) {
     case "Image":
       return indent + '<div class="image"' + trace + ' style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">' + (props.src ? '<img src="' + escapeHtmlAttribute(props.src) + '"/>' : "图片占位") + "</div>"
     default:
-      return indent + "<!-- 未知组件 " + node.type + " -->"
+      return indent + "<!-- 未知组件 " + escapeHtmlText(type) + " (unsupported UI-IR component, id=" + escapeHtmlText(node?.id || "") + ") -->"
   }
 }
 
@@ -133,6 +212,7 @@ export function renderWebHtml(doc, options = {}) {
   const tokens = (doc && doc.tokens) || {}
   const body = nodeToHtml(legacyScreen, tokens, "    ", options)
   const traceManifest = options.traceable ? '  <script type="application/ui-ir+json" data-ui-ir-manifest="0.1">' + serializeTraceManifest(doc) + "</script>\n" : ""
+  const runtime = options.runtime === "workflow" && doc ? '  <script type="application/ui-ir+json" data-ui-ir-runtime="workflow">' + serializeRuntimeDescriptor(buildWebRuntimeDescriptor(doc)) + "</script>\n  <script>" + buildWebRuntimeHook(doc) + "</script>\n" : ""
 
   return '<!DOCTYPE html>\n' +
     '<html lang="zh-CN">\n' +
@@ -145,6 +225,7 @@ export function renderWebHtml(doc, options = {}) {
     '  .phone { width:390px; background:' + resolve(tokens, "color.bg") + '; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n' +
     '</style>\n' +
     traceManifest +
+    runtime +
     '</head>\n' +
     '<body>\n' +
     '  <div class="phone">\n' +
@@ -154,8 +235,22 @@ export function renderWebHtml(doc, options = {}) {
     '</html>'
 }
 
-export function renderTraceableWebHtml(doc) {
-  return renderWebHtml(doc, { traceable: true })
+export function renderTraceableWebHtml(doc, options = {}) {
+  return renderWebHtml(doc, { traceable: true, ...options })
+}
+
+export function createUiIrTraceManifest(document, target) {
+  const cloneDocument = document && typeof document === "object"
+    ? typeof structuredClone === "function"
+      ? structuredClone(document)
+      : JSON.parse(JSON.stringify(document))
+    : null
+  return {
+    version: "0.1",
+    kind: "ui-ir-trace-manifest",
+    target: String(target || ""),
+    document: cloneDocument,
+  }
 }
 
 function renderPlatformCode(doc, platform) {

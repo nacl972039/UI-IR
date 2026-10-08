@@ -1,0 +1,1610 @@
+{
+  "version": "0.2",
+  "kind": "ui-ir-direct-code-baseline-experiment",
+  "experimentManifest": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-batch-manifest",
+    "experimentId": "llm-uiir-harness-v0.2",
+    "caseId": null,
+    "group": "A",
+    "model": {
+      "name": "qwen2.5-coder:7b",
+      "quantization": "Q4_K_M",
+      "backend": "ollama-cuda",
+      "contextLength": 8192,
+      "temperature": 0,
+      "seed": 7
+    },
+    "provider": {
+      "name": "ollama",
+      "baseURL": "http://127.0.0.1:11434/v1"
+    },
+    "promptDigest": null,
+    "inputDigest": null,
+    "proposalDigest": null,
+    "finalProposalDigest": null,
+    "target": "web",
+    "projectorVersion": "none-direct-code",
+    "validatorVersion": "existing-ui-ir-verifier",
+    "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+    "environment": {
+      "hostRole": "controller-and-inference",
+      "hostId": "rtx-4070-local-smoke",
+      "os": "win32",
+      "arch": "x64",
+      "nodeVersion": "v24.21.0",
+      "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+      "inferenceBackend": "ollama-cuda",
+      "hardwareProfile": {
+        "cpu": "AMD Ryzen 5 5600XT",
+        "ramGb": 32,
+        "gpu": "RTX 4070",
+        "vramGb": 12
+      }
+    },
+    "seed": 7,
+    "temperature": 0,
+    "contextLength": 8192,
+    "caseIds": [
+      "interactive-form.web.baseline"
+    ],
+    "caseCount": 1,
+    "fixedVariables": {
+      "target": "web",
+      "projector": "none-direct-code",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-direct-code-negative-control"
+    }
+  },
+  "protocol": {
+    "version": "0.2",
+    "group": "A",
+    "fixedVariables": {
+      "target": "web",
+      "projector": "none-direct-code",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-direct-code-negative-control"
+    },
+    "projector": "none-direct-code",
+    "benchmark": "ui-ir-web-research-v1",
+    "caseCount": 1
+  },
+  "runs": [
+    {
+      "version": "0.2",
+      "kind": "ui-ir-direct-code-baseline-run",
+      "baseline": "direct-code",
+      "status": "rejected",
+      "caseId": "interactive-form.web.baseline",
+      "baseCaseId": "interactive-form.web.baseline",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "group": "A",
+      "projector": "none-direct-code",
+      "verifier": "existing-ui-ir-verifier",
+      "directCode": "```json\n{\n  \"structure\": {\n    \"type\": \"form\",\n    \"id\": \"interactive-form\",\n    \"attributes\": {\n      \"action\": \"/submit\",\n      \"method\": \"post\"\n    },\n    \"children\": [\n      {\n        \"type\": \"label\",\n        \"for\": \"name\",\n        \"content\": \"Name\"\n      },\n      {\n        \"type\": \"input\",\n        \"id\": \"name\",\n        \"name\": \"name\",\n        \"type\": \"text\",\n        \"placeholder\": \"Enter your name\"\n      },\n      {\n        \"type\": \"label\",\n        \"for\": \"email\",\n        \"content\": \"Email\"\n      },\n      {\n        \"type\": \"input\",\n        \"id\": \"email\",\n        \"name\": \"email\",\n        \"type\": \"email\",\n        \"placeholder\": \"Enter your email\"\n      },\n      {\n        \"type\": \"button\",\n        \"type\": \"submit\",\n        \"content\": \"Submit\"\n      }\n    ]\n  },\n  \"content\": {\n    \"name\": \"John Doe\",\n    \"email\": \"john.doe@example.com\"\n  },\n  \"state\": {\n    \"isSubmitting\": false\n  },\n  \"events\": {\n    \"submit\": {\n      \"handler\": \"handleSubmit\"\n    }\n  },\n  \"transitions\": {\n    \"isSubmitting\": {\n      \"from\": false,\n      \"to\": true,\n      \"duration\": 300,\n      \"easing\": \"ease-in-out\"\n    }\n  },\n  \"bindings\": {\n    \"name\": {\n      \"type\": \"input\",\n      \"selector\": \"#name\"\n    },\n    \"email\": {\n      \"type\": \"input\",\n      \"selector\": \"#email\"\n    },\n    \"isSubmitting\": {\n      \"type\": \"button\",\n      \"selector\": \"#submit\",\n      \"attribute\": \"disabled\"\n    }\n  },\n  \"accessibility\": {\n    \"label\": {\n      \"name\": \"Name\",\n      \"email\": \"Email\"\n    },\n    \"button\": {\n      \"submit\": \"Submit\"\n    }\n  }\n}\n```",
+      "workflow": {
+        "version": "1",
+        "target": "web",
+        "mode": "browser-workflow",
+        "scope": "traceable-runtime",
+        "status": "fail",
+        "channels": {
+          "structure": "fail",
+          "content": "fail",
+          "assets": "fail",
+          "state": "fail",
+          "events": "fail",
+          "transitions": "fail",
+          "bindings": "fail"
+        },
+        "scenarios": [],
+        "screenshots": [],
+        "losses": [
+          {
+            "path": "runtime.hook",
+            "field": "runtime",
+            "reason": "runtime hook is missing",
+            "severity": "critical",
+            "allowed": false
+          }
+        ],
+        "evidence": {}
+      },
+      "runtimeObservation": {
+        "status": "fail",
+        "reason": "workflow observation failed",
+        "channels": {
+          "structure": "fail",
+          "content": "fail",
+          "assets": "fail",
+          "state": "fail",
+          "events": "fail",
+          "transitions": "fail",
+          "bindings": "fail"
+        },
+        "mode": "browser-workflow",
+        "scope": "traceable-runtime",
+        "losses": [
+          {
+            "path": "runtime.hook",
+            "field": "runtime",
+            "reason": "runtime hook is missing",
+            "severity": "critical",
+            "allowed": false
+          }
+        ],
+        "evidence": {},
+        "scenarios": [],
+        "screenshots": []
+      },
+      "roundTrip": {
+        "target": "web",
+        "artifact": "```json\n{\n  \"structure\": {\n    \"type\": \"form\",\n    \"id\": \"interactive-form\",\n    \"attributes\": {\n      \"action\": \"/submit\",\n      \"method\": \"post\"\n    },\n    \"children\": [\n      {\n        \"type\": \"label\",\n        \"for\": \"name\",\n        \"content\": \"Name\"\n      },\n      {\n        \"type\": \"input\",\n        \"id\": \"name\",\n        \"name\": \"name\",\n        \"type\": \"text\",\n        \"placeholder\": \"Enter your name\"\n      },\n      {\n        \"type\": \"label\",\n        \"for\": \"email\",\n        \"content\": \"Email\"\n      },\n      {\n        \"type\": \"input\",\n        \"id\": \"email\",\n        \"name\": \"email\",\n        \"type\": \"email\",\n        \"placeholder\": \"Enter your email\"\n      },\n      {\n        \"type\": \"button\",\n        \"type\": \"submit\",\n        \"content\": \"Submit\"\n      }\n    ]\n  },\n  \"content\": {\n    \"name\": \"John Doe\",\n    \"email\": \"john.doe@example.com\"\n  },\n  \"state\": {\n    \"isSubmitting\": false\n  },\n  \"events\": {\n    \"submit\": {\n      \"handler\": \"handleSubmit\"\n    }\n  },\n  \"transitions\": {\n    \"isSubmitting\": {\n      \"from\": false,\n      \"to\": true,\n      \"duration\": 300,\n      \"easing\": \"ease-in-out\"\n    }\n  },\n  \"bindings\": {\n    \"name\": {\n      \"type\": \"input\",\n      \"selector\": \"#name\"\n    },\n    \"email\": {\n      \"type\": \"input\",\n      \"selector\": \"#email\"\n    },\n    \"isSubmitting\": {\n      \"type\": \"button\",\n      \"selector\": \"#submit\",\n      \"attribute\": \"disabled\"\n    }\n  },\n  \"accessibility\": {\n    \"label\": {\n      \"name\": \"Name\",\n      \"email\": \"Email\"\n    },\n    \"button\": {\n      \"submit\": \"Submit\"\n    }\n  }\n}\n```",
+        "evidenceMap": {
+          "version": "1",
+          "target": "web",
+          "entries": [
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen",
+                "id": "root"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"root\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0]",
+                "id": "form-title"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-title\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "content",
+              "source": {
+                "path": "screen.children[0]",
+                "id": "form-title"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-title\"]",
+                "kind": "css-text"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[1]",
+                "id": "form-email"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-email\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[2]",
+                "id": "form-error"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-error\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "content",
+              "source": {
+                "path": "screen.children[2]",
+                "id": "form-error"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-error\"]",
+                "kind": "css-text"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[3]",
+                "id": "form-submit"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-submit\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "content",
+              "source": {
+                "path": "screen.children[3]",
+                "id": "form-submit"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"form-submit\"]",
+                "kind": "css-text"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "state",
+              "source": {
+                "path": "document.state"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            },
+            {
+              "channel": "events",
+              "source": {
+                "path": "document.events"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            },
+            {
+              "channel": "transitions",
+              "source": {
+                "path": "document.transitions"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            },
+            {
+              "channel": "bindings",
+              "source": {
+                "path": "document.bindings"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            },
+            {
+              "channel": "provenance",
+              "source": {
+                "path": "document.provenance"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            }
+          ]
+        },
+        "extractedDocument": {
+          "version": "0.1",
+          "kind": "ui-ir",
+          "name": "interactive-form-web-baseline",
+          "sourceUiMdPath": "UI.md",
+          "primitives": [
+            "Screen",
+            "Container",
+            "Component",
+            "Token",
+            "Asset",
+            "Content",
+            "State",
+            "Event",
+            "Transition",
+            "Binding"
+          ],
+          "tokens": {},
+          "screen": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "layout": {
+              "gap": "md"
+            },
+            "props": {},
+            "children": []
+          },
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "assets": [],
+          "states": [],
+          "events": [],
+          "transitions": [],
+          "bindings": [],
+          "provenance": {
+            "sourceTool": "ui-ir-code-extractor",
+            "sourceFormat": "web-html",
+            "normalizedBy": "extractUiIrFromCode"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": [
+              {
+                "path": "screen.relationships",
+                "field": "structure",
+                "reason": "HTML extraction confirms node presence but cannot reliably recover the original UI-IR parent and slot relationships",
+                "severity": "warn",
+                "allowed": false
+              }
+            ]
+          },
+          "capabilities": {
+            "web": [
+              "structure",
+              "content",
+              "assets"
+            ]
+          },
+          "extensions": {
+            "codeExtraction": {
+              "target": "web",
+              "parser": "web-marker-v0.1"
+            },
+            "importedFrom": {
+              "source": "ui-json",
+              "format": "ui-json"
+            }
+          }
+        },
+        "sourceChannels": {
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "structure": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "containerKind": null,
+            "component": null,
+            "contentKind": null,
+            "assetKind": null,
+            "source": null,
+            "text": null,
+            "props": {
+              "gap": "md"
+            },
+            "layout": {
+              "flow": "column",
+              "gap": "md"
+            },
+            "typography": {},
+            "children": [
+              {
+                "id": "form-title",
+                "kind": "Content",
+                "legacyType": "Text",
+                "containerKind": null,
+                "component": null,
+                "contentKind": "text",
+                "assetKind": null,
+                "source": null,
+                "text": "Account form",
+                "props": {
+                  "content": "Account form",
+                  "size": "title",
+                  "weight": "bold"
+                },
+                "layout": {},
+                "typography": {
+                  "size": "title",
+                  "weight": "bold"
+                },
+                "children": [],
+                "slots": {}
+              },
+              {
+                "id": "form-email",
+                "kind": "Component",
+                "legacyType": "Input",
+                "containerKind": null,
+                "component": "Input",
+                "contentKind": null,
+                "assetKind": null,
+                "source": null,
+                "text": null,
+                "props": {
+                  "placeholder": "Email",
+                  "disabled": false
+                },
+                "layout": {},
+                "typography": {},
+                "children": [],
+                "slots": {}
+              },
+              {
+                "id": "form-error",
+                "kind": "Content",
+                "legacyType": "Text",
+                "containerKind": null,
+                "component": null,
+                "contentKind": "text",
+                "assetKind": null,
+                "source": null,
+                "text": "Email is invalid",
+                "props": {
+                  "content": "Email is invalid",
+                  "size": "sm",
+                  "weight": "regular"
+                },
+                "layout": {},
+                "typography": {
+                  "size": "sm",
+                  "weight": "regular"
+                },
+                "children": [],
+                "slots": {}
+              },
+              {
+                "id": "form-submit",
+                "kind": "Component",
+                "legacyType": "Button",
+                "containerKind": null,
+                "component": "Button",
+                "contentKind": null,
+                "assetKind": null,
+                "source": null,
+                "text": null,
+                "props": {
+                  "label": "Submit",
+                  "variant": "convex",
+                  "radius": "btn",
+                  "disabled": true
+                },
+                "layout": {},
+                "typography": {},
+                "children": [],
+                "slots": {}
+              }
+            ],
+            "slots": {}
+          },
+          "tokens": {},
+          "content": [
+            {
+              "id": "form-title",
+              "text": "Account form"
+            },
+            {
+              "id": "form-error",
+              "text": "Email is invalid"
+            }
+          ],
+          "assets": [],
+          "behavior": {
+            "states": [
+              {
+                "id": "state:form:loading",
+                "kind": "State",
+                "nodeId": "form",
+                "name": "loading",
+                "type": "boolean",
+                "value": true,
+                "default": false
+              },
+              {
+                "id": "state:form:error",
+                "kind": "State",
+                "nodeId": "form",
+                "name": "error",
+                "type": "string",
+                "value": "email-invalid",
+                "default": ""
+              },
+              {
+                "id": "state:form:disabled",
+                "kind": "State",
+                "nodeId": "form",
+                "name": "disabled",
+                "type": "boolean",
+                "value": true,
+                "default": false
+              }
+            ],
+            "events": [
+              {
+                "id": "event:form:email-change",
+                "kind": "Event",
+                "nodeId": "form-email",
+                "name": "email-change",
+                "trigger": "change"
+              },
+              {
+                "id": "event:form:submit",
+                "kind": "Event",
+                "nodeId": "form-submit",
+                "name": "submit",
+                "trigger": "tap"
+              }
+            ],
+            "transitions": [
+              {
+                "id": "transition:form:submit",
+                "kind": "Transition",
+                "nodeId": "form",
+                "event": "event:form:submit",
+                "from": "state:form:loading",
+                "to": "state:form:error"
+              }
+            ],
+            "bindings": [
+              {
+                "id": "binding:form:email",
+                "kind": "Binding",
+                "nodeId": "form-email",
+                "target": "props.value",
+                "source": "state:form:loading",
+                "mode": "state"
+              },
+              {
+                "id": "binding:form:submit",
+                "kind": "Binding",
+                "nodeId": "form-submit",
+                "target": "props.disabled",
+                "source": "state:form:loading",
+                "mode": "state"
+              }
+            ]
+          },
+          "provenance": {
+            "sourceTool": "ui-ir-standard-benchmark",
+            "sourceFormat": "ui-json",
+            "benchmark": "interactive-form",
+            "sourceId": "synthetic:web:interactive-form:baseline",
+            "importedAt": "2026-09-19",
+            "researchVariant": "baseline"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": []
+          }
+        },
+        "extractedChannels": {
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "structure": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "containerKind": null,
+            "component": null,
+            "contentKind": null,
+            "assetKind": null,
+            "source": null,
+            "text": null,
+            "props": {},
+            "layout": {
+              "gap": "md"
+            },
+            "typography": {},
+            "children": [],
+            "slots": {}
+          },
+          "tokens": {},
+          "content": [],
+          "assets": [],
+          "behavior": {
+            "states": [],
+            "events": [],
+            "transitions": [],
+            "bindings": []
+          },
+          "provenance": {
+            "sourceTool": "ui-ir-code-extractor",
+            "sourceFormat": "web-html",
+            "normalizedBy": "extractUiIrFromCode"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": [
+              {
+                "path": "screen.relationships",
+                "field": "structure",
+                "reason": "HTML extraction confirms node presence but cannot reliably recover the original UI-IR parent and slot relationships",
+                "severity": "warn",
+                "allowed": false
+              }
+            ]
+          }
+        },
+        "channelDelta": {
+          "intent": {
+            "status": "retained",
+            "active": false,
+            "source": {
+              "goal": null,
+              "constraints": []
+            },
+            "extracted": {
+              "goal": null,
+              "constraints": []
+            },
+            "allowed": false,
+            "reason": null
+          },
+          "structure": {
+            "status": "lost",
+            "active": true,
+            "source": {
+              "id": "root",
+              "kind": "Screen",
+              "legacyType": "List",
+              "containerKind": null,
+              "component": null,
+              "contentKind": null,
+              "assetKind": null,
+              "source": null,
+              "text": null,
+              "props": {
+                "gap": "md"
+              },
+              "layout": {
+                "flow": "column",
+                "gap": "md"
+              },
+              "typography": {},
+              "children": [
+                {
+                  "id": "form-title",
+                  "kind": "Content",
+                  "legacyType": "Text",
+                  "containerKind": null,
+                  "component": null,
+                  "contentKind": "text",
+                  "assetKind": null,
+                  "source": null,
+                  "text": "Account form",
+                  "props": {
+                    "content": "Account form",
+                    "size": "title",
+                    "weight": "bold"
+                  },
+                  "layout": {},
+                  "typography": {
+                    "size": "title",
+                    "weight": "bold"
+                  },
+                  "children": [],
+                  "slots": {}
+                },
+                {
+                  "id": "form-email",
+                  "kind": "Component",
+                  "legacyType": "Input",
+                  "containerKind": null,
+                  "component": "Input",
+                  "contentKind": null,
+                  "assetKind": null,
+                  "source": null,
+                  "text": null,
+                  "props": {
+                    "placeholder": "Email",
+                    "disabled": false
+                  },
+                  "layout": {},
+                  "typography": {},
+                  "children": [],
+                  "slots": {}
+                },
+                {
+                  "id": "form-error",
+                  "kind": "Content",
+                  "legacyType": "Text",
+                  "containerKind": null,
+                  "component": null,
+                  "contentKind": "text",
+                  "assetKind": null,
+                  "source": null,
+                  "text": "Email is invalid",
+                  "props": {
+                    "content": "Email is invalid",
+                    "size": "sm",
+                    "weight": "regular"
+                  },
+                  "layout": {},
+                  "typography": {
+                    "size": "sm",
+                    "weight": "regular"
+                  },
+                  "children": [],
+                  "slots": {}
+                },
+                {
+                  "id": "form-submit",
+                  "kind": "Component",
+                  "legacyType": "Button",
+                  "containerKind": null,
+                  "component": "Button",
+                  "contentKind": null,
+                  "assetKind": null,
+                  "source": null,
+                  "text": null,
+                  "props": {
+                    "label": "Submit",
+                    "variant": "convex",
+                    "radius": "btn",
+                    "disabled": true
+                  },
+                  "layout": {},
+                  "typography": {},
+                  "children": [],
+                  "slots": {}
+                }
+              ],
+              "slots": {}
+            },
+            "extracted": {
+              "id": "root",
+              "kind": "Screen",
+              "legacyType": "List",
+              "containerKind": null,
+              "component": null,
+              "contentKind": null,
+              "assetKind": null,
+              "source": null,
+              "text": null,
+              "props": {},
+              "layout": {
+                "gap": "md"
+              },
+              "typography": {},
+              "children": [],
+              "slots": {}
+            },
+            "allowed": false,
+            "reason": "projection evidence reports channel loss"
+          },
+          "tokens": {
+            "status": "retained",
+            "active": false,
+            "source": {},
+            "extracted": {},
+            "allowed": false,
+            "reason": null
+          },
+          "content": {
+            "status": "lost",
+            "active": true,
+            "source": [
+              {
+                "id": "form-title",
+                "text": "Account form"
+              },
+              {
+                "id": "form-error",
+                "text": "Email is invalid"
+              }
+            ],
+            "extracted": [],
+            "allowed": false,
+            "reason": "projection evidence reports channel loss"
+          },
+          "assets": {
+            "status": "retained",
+            "active": false,
+            "source": [],
+            "extracted": [],
+            "allowed": false,
+            "reason": null
+          },
+          "behavior": {
+            "status": "lost",
+            "active": true,
+            "source": {
+              "states": [
+                {
+                  "id": "state:form:loading",
+                  "kind": "State",
+                  "nodeId": "form",
+                  "name": "loading",
+                  "type": "boolean",
+                  "value": true,
+                  "default": false
+                },
+                {
+                  "id": "state:form:error",
+                  "kind": "State",
+                  "nodeId": "form",
+                  "name": "error",
+                  "type": "string",
+                  "value": "email-invalid",
+                  "default": ""
+                },
+                {
+                  "id": "state:form:disabled",
+                  "kind": "State",
+                  "nodeId": "form",
+                  "name": "disabled",
+                  "type": "boolean",
+                  "value": true,
+                  "default": false
+                }
+              ],
+              "events": [
+                {
+                  "id": "event:form:email-change",
+                  "kind": "Event",
+                  "nodeId": "form-email",
+                  "name": "email-change",
+                  "trigger": "change"
+                },
+                {
+                  "id": "event:form:submit",
+                  "kind": "Event",
+                  "nodeId": "form-submit",
+                  "name": "submit",
+                  "trigger": "tap"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "transition:form:submit",
+                  "kind": "Transition",
+                  "nodeId": "form",
+                  "event": "event:form:submit",
+                  "from": "state:form:loading",
+                  "to": "state:form:error"
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "binding:form:email",
+                  "kind": "Binding",
+                  "nodeId": "form-email",
+                  "target": "props.value",
+                  "source": "state:form:loading",
+                  "mode": "state"
+                },
+                {
+                  "id": "binding:form:submit",
+                  "kind": "Binding",
+                  "nodeId": "form-submit",
+                  "target": "props.disabled",
+                  "source": "state:form:loading",
+                  "mode": "state"
+                }
+              ]
+            },
+            "extracted": {
+              "states": [],
+              "events": [],
+              "transitions": [],
+              "bindings": []
+            },
+            "allowed": false,
+            "reason": "projection evidence reports channel loss"
+          },
+          "provenance": {
+            "status": "unknown",
+            "active": true,
+            "source": {
+              "sourceTool": "ui-ir-standard-benchmark",
+              "sourceFormat": "ui-json",
+              "benchmark": "interactive-form",
+              "sourceId": "synthetic:web:interactive-form:baseline",
+              "importedAt": "2026-09-19",
+              "researchVariant": "baseline"
+            },
+            "extracted": {
+              "sourceTool": "ui-ir-code-extractor",
+              "sourceFormat": "web-html",
+              "normalizedBy": "extractUiIrFromCode"
+            },
+            "allowed": false,
+            "reason": "projection evidence is unknown"
+          },
+          "lossBudget": {
+            "status": "retained",
+            "active": false,
+            "source": {
+              "allowed": [],
+              "records": []
+            },
+            "extracted": {
+              "allowed": [],
+              "records": [
+                {
+                  "path": "screen.relationships",
+                  "field": "structure",
+                  "reason": "HTML extraction confirms node presence but cannot reliably recover the original UI-IR parent and slot relationships",
+                  "severity": "warn",
+                  "allowed": false
+                }
+              ]
+            },
+            "allowed": false,
+            "reason": null
+          },
+          "slots": {
+            "status": "retained",
+            "active": false,
+            "allowed": false,
+            "reason": null
+          },
+          "accessibility": {
+            "status": "retained",
+            "active": false,
+            "allowed": false,
+            "reason": null
+          },
+          "responsive": {
+            "status": "retained",
+            "active": false,
+            "allowed": false,
+            "reason": null
+          },
+          "missingChannels": [
+            "structure",
+            "content",
+            "behavior"
+          ],
+          "changedChannels": [
+            "structure",
+            "content",
+            "behavior",
+            "provenance"
+          ]
+        },
+        "verification": {
+          "version": "1",
+          "target": "web",
+          "declarationVerdict": "pass",
+          "artifactVerdict": "fail",
+          "runtimeVerdict": {
+            "status": "fail",
+            "reason": "workflow observation failed",
+            "channels": {
+              "structure": "fail",
+              "content": "fail",
+              "assets": "fail",
+              "state": "fail",
+              "events": "fail",
+              "transitions": "fail",
+              "bindings": "fail"
+            },
+            "losses": [
+              {
+                "path": "runtime.hook",
+                "field": "runtime",
+                "reason": "runtime hook is missing",
+                "severity": "critical",
+                "allowed": false
+              }
+            ]
+          },
+          "evidenceStatus": "invalid",
+          "channels": {
+            "structure": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen",
+                    "id": "root"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"root\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[0]",
+                    "id": "form-title"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-title\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[1]",
+                    "id": "form-email"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-email\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[2]",
+                    "id": "form-error"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-error\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "structure",
+                  "source": {
+                    "path": "screen.children[3]",
+                    "id": "form-submit"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-submit\"]",
+                    "kind": "css"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                }
+              ]
+            },
+            "content": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "content",
+                  "source": {
+                    "path": "screen.children[0]",
+                    "id": "form-title"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-title\"]",
+                    "kind": "css-text"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "content",
+                  "source": {
+                    "path": "screen.children[2]",
+                    "id": "form-error"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-error\"]",
+                    "kind": "css-text"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                },
+                {
+                  "channel": "content",
+                  "source": {
+                    "path": "screen.children[3]",
+                    "id": "form-submit"
+                  },
+                  "artifact": {
+                    "locator": "[data-ui-ir-id=\"form-submit\"]",
+                    "kind": "css-text"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "lost"
+                }
+              ]
+            },
+            "state": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "state",
+                  "source": {
+                    "path": "document.state"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "events": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "events",
+                  "source": {
+                    "path": "document.events"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "transitions": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "transitions",
+                  "source": {
+                    "path": "document.transitions"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "bindings": {
+              "status": "lost",
+              "evidence": [
+                {
+                  "channel": "bindings",
+                  "source": {
+                    "path": "document.bindings"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": null,
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            },
+            "provenance": {
+              "status": "unknown",
+              "evidence": [
+                {
+                  "channel": "provenance",
+                  "source": {
+                    "path": "document.provenance"
+                  },
+                  "artifact": {
+                    "locator": "",
+                    "kind": "document"
+                  },
+                  "evidence": {
+                    "declaration": "capability-contract",
+                    "artifact": null,
+                    "runtime": null
+                  },
+                  "status": "unknown"
+                }
+              ]
+            }
+          },
+          "losses": [
+            {
+              "path": "screen",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[1]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[2]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[3]",
+              "field": "structure",
+              "reason": "structure evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[0]",
+              "field": "content",
+              "reason": "content evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[2]",
+              "field": "content",
+              "reason": "content evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "screen.children[3]",
+              "field": "content",
+              "reason": "content evidence is marked lost",
+              "fallback": "preserve the channel or declare an explicit loss budget",
+              "severity": "critical",
+              "allowed": false
+            },
+            {
+              "path": "runtime.hook",
+              "field": "runtime",
+              "reason": "runtime hook is missing",
+              "severity": "critical",
+              "allowed": false
+            }
+          ],
+          "criticalLossCount": 9,
+          "verdict": "fail"
+        },
+        "equivalence": "failed"
+      },
+      "lossReport": {
+        "generation": [
+          {
+            "stage": "generation",
+            "path": "directCode.structure",
+            "field": "structure",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          },
+          {
+            "stage": "generation",
+            "path": "directCode.content",
+            "field": "content",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          },
+          {
+            "stage": "generation",
+            "path": "directCode.behavior",
+            "field": "behavior",
+            "reason": "projection evidence reports channel loss",
+            "severity": "critical"
+          }
+        ],
+        "irCompleteness": [],
+        "projection": [],
+        "runtime": [
+          {
+            "stage": "runtime",
+            "path": "runtime.hook",
+            "field": "runtime",
+            "reason": "runtime hook is missing",
+            "severity": "critical"
+          }
+        ],
+        "verifier": [
+          {
+            "stage": "verifier",
+            "path": "directCode.provenance",
+            "field": "provenance",
+            "reason": "projection evidence is unknown",
+            "severity": "warn"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[0]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[1]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[2]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[3]",
+            "field": "structure",
+            "reason": "structure evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[0]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[2]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "severity": "critical"
+          },
+          {
+            "stage": "verifier",
+            "path": "screen.children[3]",
+            "field": "content",
+            "reason": "content evidence is marked lost",
+            "severity": "critical"
+          }
+        ]
+      },
+      "experimentManifest": {
+        "version": "0.2",
+        "kind": "ui-ir-llm-harness-experiment-manifest",
+        "experimentId": "llm-uiir-harness-v0.2",
+        "caseId": "interactive-form.web.baseline",
+        "group": "A",
+        "model": {
+          "name": "qwen2.5-coder:7b",
+          "quantization": "Q4_K_M",
+          "backend": "ollama-cuda",
+          "contextLength": 8192,
+          "temperature": 0,
+          "seed": 7
+        },
+        "provider": {
+          "name": "ollama",
+          "baseURL": "http://127.0.0.1:11434/v1"
+        },
+        "promptDigest": "fnv1a32-a739e60b",
+        "inputDigest": "fnv1a32-2cf3d557",
+        "proposalDigest": null,
+        "finalProposalDigest": null,
+        "target": "web",
+        "projectorVersion": "none-direct-code",
+        "validatorVersion": "existing-ui-ir-verifier",
+        "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+        "environment": {
+          "hostRole": "controller-and-inference",
+          "hostId": "rtx-4070-local-smoke",
+          "os": "win32",
+          "arch": "x64",
+          "nodeVersion": "v24.21.0",
+          "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+          "inferenceBackend": "ollama-cuda",
+          "hardwareProfile": {
+            "cpu": "AMD Ryzen 5 5600XT",
+            "ramGb": 32,
+            "gpu": "RTX 4070",
+            "vramGb": 12
+          }
+        },
+        "seed": 7,
+        "temperature": 0,
+        "contextLength": 8192
+      },
+      "metrics": {
+        "schemaValidity": null,
+        "semanticCompleteness": null,
+        "clarificationRate": 0,
+        "repairSuccess": 0,
+        "acceptedProposal": null,
+        "acceptedUiIrProposal": null,
+        "directCodeGenerated": 1,
+        "projectorChannelRetention": null,
+        "runtimeWorkflowPassRate": 0,
+        "criticalLossCount": 9,
+        "falsePassRate": null,
+        "falseFailRate": null,
+        "tokenCost": 567,
+        "latencyMs": 8078,
+        "retryCount": 0
+      },
+      "usage": {
+        "promptTokens": 124,
+        "completionTokens": 443,
+        "totalTokens": 567
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "status": "rejected",
+      "missingChannels": [],
+      "clarificationRequired": false,
+      "repairAttemptCount": 0,
+      "projectionLosses": [],
+      "runtimeEvidenceStatus": "unavailable"
+    }
+  ],
+  "summary": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-summary",
+    "runCount": 1,
+    "statuses": {
+      "accepted": 0,
+      "needs-clarification": 0,
+      "rejected": 1,
+      "inconclusive": 0
+    },
+    "schemaValidityRate": null,
+    "semanticCompletenessRate": null,
+    "clarificationRate": 0,
+    "repairSuccessRate": 0,
+    "acceptedProposalRate": null,
+    "projectorChannelRetentionRate": null,
+    "runtimeWorkflowPassRate": 0,
+    "criticalLossRate": 1,
+    "falsePassRate": null,
+    "falseFailRate": null,
+    "tokenCost": 567,
+    "latencyMs": 8078,
+    "retryCount": 0,
+    "lossRates": {
+      "generation": 1,
+      "irCompleteness": 0,
+      "projection": 0,
+      "runtime": 1,
+      "verifier": 1
+    }
+  }
+}

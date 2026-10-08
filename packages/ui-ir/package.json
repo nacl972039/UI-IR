@@ -9,6 +9,22 @@
     ".": {
       "types": "./src/index.d.ts",
       "import": "./src/index.js"
+    },
+    "./workflow-web": {
+      "types": "./src/workflow-web.d.ts",
+      "import": "./src/workflow-web.js"
+    },
+    "./visual-web": {
+      "types": "./src/visual-web.d.ts",
+      "import": "./src/visual-web.js"
+    },
+    "./native-runtime": {
+      "types": "./src/native-runtime.d.ts",
+      "import": "./src/native-runtime.js"
+    },
+    "./web-evidence": {
+      "types": "./src/web-evidence.d.ts",
+      "import": "./src/web-evidence.js"
     }
   }
 }

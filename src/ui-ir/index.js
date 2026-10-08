@@ -415,7 +415,20 @@ function validateNode(node, issues, path = []) {
   for (const child of node.children || []) validateNode(child, issues, nextPath)
 }
 
-export function createUiIrDocument({ name, screen, tokens, sourceUiMdPath = "UI.md", extensions = {} }) {
+export function createUiIrDocument({
+  name,
+  screen,
+  tokens,
+  sourceUiMdPath = "UI.md",
+  extensions = {},
+  provenance,
+  lossBudget,
+  capabilities,
+  states,
+  events,
+  transitions,
+  bindings,
+}) {
   const canonicalScreen = legacyToCanonical(screen, true)
   return {
     version: UI_IR_VERSION,
@@ -426,10 +439,13 @@ export function createUiIrDocument({ name, screen, tokens, sourceUiMdPath = "UI.
     tokens: clone(tokens || {}),
     screen: canonicalScreen,
     assets: collectAssets(canonicalScreen),
-    states: collectStates(canonicalScreen),
-    events: collectEvents(canonicalScreen),
-    transitions: collectTransitions(canonicalScreen),
-    bindings: collectBindings(canonicalScreen),
+    states: Array.isArray(states) ? clone(states) : collectStates(canonicalScreen),
+    events: Array.isArray(events) ? clone(events) : collectEvents(canonicalScreen),
+    transitions: Array.isArray(transitions) ? clone(transitions) : collectTransitions(canonicalScreen),
+    bindings: Array.isArray(bindings) ? clone(bindings) : collectBindings(canonicalScreen),
+    provenance: clone(provenance || { sourceTool: "legacy-editor", sourceFormat: "legacy-editor", normalizedBy: "createUiIrDocument" }),
+    lossBudget: clone(lossBudget || { allowed: [], records: [] }),
+    capabilities: clone(capabilities || {}),
     extensions: clone(extensions || {}),
   }
 }
@@ -1087,4 +1103,12 @@ export function renderFlutterDart(doc) {
   ])
 }
 
+export * from "./validation.js"
+export * from "./research.js"
+export * from "./publication.js"
+export * from "./research-export.js"
+export * from "./benchmarks.js"
+export * from "./protocol.js"
+export * from "./dataset.js"
+export * from "../../packages/ui-ir/src/robustness.js"
 export * from "./importers.js"

@@ -1,0 +1,24 @@
+{
+  "provider": "openai-compatible-hosted",
+  "baseURLEnv": "LLM_BASE_URL",
+  "modelEnv": "LLM_MODEL",
+  "apiKeyEnv": "LLM_API_KEY",
+  "backend": "hosted-api",
+  "contextLength": 8192,
+  "temperature": 0,
+  "seed": 7,
+  "target": "web",
+  "hostRole": "controller-and-remote-inference",
+  "hostId": "hosted-openai-compatible-smoke",
+  "manifestPath": "docs/research/datasets/ui-ir-v1/manifest.json",
+  "cases": [
+    "interactive-form.web.baseline"
+  ],
+  "groups": [
+    "A",
+    "C",
+    "D"
+  ],
+  "runKind": "smoke",
+  "captureScreenshots": false
+}
