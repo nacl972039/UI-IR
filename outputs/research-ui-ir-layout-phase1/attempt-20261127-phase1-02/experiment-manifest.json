@@ -1,0 +1,2390 @@
+{
+  "version": "uiir.layout.phase1.experiment.v1",
+  "attemptId": "attempt-20261127-phase1-02",
+  "date": "2026-11-27",
+  "browserVersion": "153.0.8010.12",
+  "caseIds": [
+    "P1",
+    "P2",
+    "P3a",
+    "P3b",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5a",
+    "N5b",
+    "N6",
+    "N7a",
+    "N7b",
+    "N7c",
+    "N8",
+    "N9a",
+    "N9b",
+    "N9c",
+    "N10a",
+    "N10b"
+  ],
+  "nativeCaseIds": [
+    "compose-linear",
+    "compose-overlay",
+    "compose-uniformgrid",
+    "compose-box",
+    "compose-degraded",
+    "swiftui-linear",
+    "swiftui-overlay",
+    "swiftui-uniformgrid",
+    "swiftui-box",
+    "swiftui-degraded",
+    "flutter-linear",
+    "flutter-overlay",
+    "flutter-uniformgrid",
+    "flutter-box",
+    "flutter-degraded"
+  ],
+  "perCase": [
+    {
+      "caseId": "P1",
+      "inputSha256": "sha256:ed745c16c20da7fe8328d1fe1f810eeadbb64a060126739e97121070014c62c4",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "probe"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "text",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P2",
+      "inputSha256": "sha256:96d2e1518e1ff2139f6a4c843fadcaf20a5d76d01c1506b9623cba99121a6c7d",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-bounds",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-bounds",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P3a",
+      "inputSha256": "sha256:38480c9d23dd61fa35aafa957b3137dcd7bcef36152df3fb1b5d21490cf531da",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P3b",
+      "inputSha256": "sha256:96f4f47cb1ae994e4537a383c7238d0ab493ca126f3f267479ac2a3568e73c9b",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "probe"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "text",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-bounds",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P4",
+      "inputSha256": "sha256:77d383230cb35d20636c1e269e7afbc3578dd41b651f6355a16113aa4b090ea3",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "layer-order",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "anchor",
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "anchor",
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P5",
+      "inputSha256": "sha256:5cd77959f72e9360503612d57f0d41f66c136f123999f64dc3253b986191520b",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "probe"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "overlap",
+            "overlap",
+            "overlap",
+            "ordered",
+            "gap",
+            "track-equality",
+            "cell-assignment",
+            "grid-row-sizing",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "c",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P6",
+      "inputSha256": "sha256:0e8860656f042dc737b96d78ad5e54062a66cbfde752ecc988a015eb4decef14",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "overlap",
+            "overlap",
+            "overlap",
+            "ordered",
+            "gap",
+            "track-equality",
+            "cell-assignment",
+            "grid-row-sizing",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "c",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P7",
+      "inputSha256": "sha256:d6c9b0fa39e0e3c32e308c2bd39043c194e38d53a55412218932448954876176",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        {
+          "id": "web-800",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 800,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P8",
+      "inputSha256": "sha256:609d6ea034fc5cfd5fd8e83f65d94ae511b43bc6b4a9c45b128dab20e858964d",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment",
+            "scroll-viewport",
+            "content-extent",
+            "scroll-viewport",
+            "content-extent"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "P9",
+      "inputSha256": "sha256:c1e27caae27a814307d573f77679772b3635a7446f273983a2010ffac3ed971f",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        {
+          "id": "web-480",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 480,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N1",
+      "inputSha256": "sha256:2446bf0f9d0097536f36db6c08c4add4b632c85453d3a180d71c01b38fc23eab",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N2",
+      "inputSha256": "sha256:47bf4b89d884fe1b93cf94e8318cc955ffd9c6784088672962ed92f23d63a246",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment",
+            "scroll-viewport",
+            "content-extent"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N3",
+      "inputSha256": "sha256:e4ac506d56c3de75e1db4ba37dde69f147e3c55505f8495a0b7a5be024fb2032",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N4",
+      "inputSha256": "sha256:79971404bd07854b715341899e177ec20799e18d0fb40efc2fb0cb6e39004c26",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N5a",
+      "inputSha256": "sha256:ec245394822cae1d902378514ff323ab8db13db66c1f6d3185ca2fb063694356",
+      "environments": [
+        {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N5b",
+      "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+      "environments": [
+        {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N6",
+      "inputSha256": "sha256:723b38bb3df2a891aff4567757b29e47e36da8cdec2e6f8ab62ad990ae938f97",
+      "environments": [
+        {
+          "id": "swiftui-320",
+          "target": "swiftui",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "logical",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N7a",
+      "inputSha256": "sha256:11079f7b3be3872242e023b582c6c4547f20d33fe4f8ffa9cfa71e0c3dfc95fe",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N7b",
+      "inputSha256": "sha256:0b10fe52e9bddaffbdb827ad94408a49d8e75523b6392f0a9f960ae7c1c38726",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N7c",
+      "inputSha256": "sha256:40ec2fff1027533621649d7ccef81379ada7d70fe7495b28f998268197d9cafd",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N8",
+      "inputSha256": "sha256:28e56f58c0bde2088fd4610df4701e46e3981598a1f4b15eb4c686fa99054818",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N9a",
+      "inputSha256": "sha256:365d02ae383d05b73bfa1b2c0e3cbda2ff957d22d8fe7275c7df3a9339748d5a",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N9b",
+      "inputSha256": "sha256:0ddea9c95d219c1bfcfe9fea1ea110d351746a85bea0f352c45cc2ebe301b26e",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N9c",
+      "inputSha256": "sha256:c110861cf3f0b903dbcde5059b2ec703427f2318d5a0b5d3a2e9e51cd95919c6",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N10a",
+      "inputSha256": "sha256:99e5d8c765ea20bd71af4c934356a3f5fd394213fd826aaf05cac12a0080fa46",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "N10b",
+      "inputSha256": "sha256:c93a3ba9d00cfdd2944d9588c2d9a7219672cbed9b5d283d108910faa21c4dc2",
+      "environments": [
+        {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceDigests": {
+    "packages/ui-ir/src/benchmark-v2.js": "sha256:e20b03c0254630b3111baaf4b949fb586ea6d24d39e36727545cf1219f64d5ef",
+    "packages/ui-ir/src/benchmarks.js": "sha256:cd2fc371a21280621c5d7ba5a2537adda972069d5b50638ad49433c0db6f5d33",
+    "packages/ui-ir/src/code-extractor.js": "sha256:7550c21df7b46aae722c39a7e778b41ce9b0237fe0a1143f8bd46ddeeb1cf821",
+    "packages/ui-ir/src/core.js": "sha256:94c87366e18ffe2f1943028b785e4791b3094f102c00979e1f1ac6ba97081e59",
+    "packages/ui-ir/src/dataset.js": "sha256:e0e673ec493005ea78bb026c2fca226cbe6c0e7e2c01f9e07ec29391ddf4d45a",
+    "packages/ui-ir/src/evidence.js": "sha256:66b95fd7d932ac5e30e4a3c3e89de06e4dd36e6008fa1ba03b23baa76e5dce91",
+    "packages/ui-ir/src/facade.js": "sha256:43883529b36fa996d17cf703a249149457c36a6e159119ca7233e56aaa878da2",
+    "packages/ui-ir/src/importers.js": "sha256:ddc9c36d6087a207fde79107da3c5c8b17a351caf65004ac8317bbbed746fa80",
+    "packages/ui-ir/src/index.d.ts": "sha256:57ddb55b20125766bf86dee53b5c44d1149774c7043c3df8599c234936631e78",
+    "packages/ui-ir/src/index.js": "sha256:c37766daa335ce87e1c93f91891784b43bd6dce773162418e1458ebab31ab317",
+    "packages/ui-ir/src/layout-internal/layout-artifact-audit.js": "sha256:9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819",
+    "packages/ui-ir/src/layout-internal/layout-capabilities.js": "sha256:e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696",
+    "packages/ui-ir/src/layout-internal/layout-lowering.js": "sha256:2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318",
+    "packages/ui-ir/src/layout-internal/layout-measurements.js": "sha256:2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb",
+    "packages/ui-ir/src/layout-internal/layout-semantics.js": "sha256:c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848",
+    "packages/ui-ir/src/layout-internal/layout-verification.js": "sha256:0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2",
+    "packages/ui-ir/src/layout-internal/web-geometry-adapter.js": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+    "packages/ui-ir/src/layout-internal/web-layout-oracle.js": "sha256:cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac",
+    "packages/ui-ir/src/layout-internal/web-layout-relations.js": "sha256:86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50",
+    "packages/ui-ir/src/layout-internal/web-measurement-adapter.js": "sha256:24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d",
+    "packages/ui-ir/src/llm-harness-validation.js": "sha256:2efd781e0a41e7dbf32ef87120008d8ed4f995ba773aecddc7f794741c965888",
+    "packages/ui-ir/src/llm-harness.js": "sha256:86a0471486c93e0e30c54378cdc12545efbb3b4aa7788ffa0d0a916ba567cce9",
+    "packages/ui-ir/src/native-runtime.d.ts": "sha256:a987fd697ab9a875c63c7cb198f45ddc4fec3eb6f9a384874a7d5cb1be1d4e35",
+    "packages/ui-ir/src/native-runtime.js": "sha256:9b18598e158ded1eee5b798124c3616b052a690257d51050a02efd1402c42d97",
+    "packages/ui-ir/src/projectors.js": "sha256:858b47c94698a244a2b980d6c41c8ebfb5ea98b1a524f650a7c0dd6dc65719f3",
+    "packages/ui-ir/src/protocol.js": "sha256:fbc79b526444daf42e125b1bd9ba807370019c25ad9b4f91f6c50bb52e02c9d1",
+    "packages/ui-ir/src/publication.js": "sha256:ee7233efd2a0de54ed850cb958ce0876445140fb6fe93369c4aceb933b60d7fa",
+    "packages/ui-ir/src/research-export.js": "sha256:bb2367006aeb280ecb39e9f1887eefc96ed7ec98fc5d6e1c47d639578ff65fa2",
+    "packages/ui-ir/src/research.js": "sha256:c89e453599a03af21e29001b58e266647679540d2364232590f003afd4d68a7f",
+    "packages/ui-ir/src/robustness.js": "sha256:f91dbe75e7ce24aab6c8570907e20596c3b811292b64b939c729d7a969e51049",
+    "packages/ui-ir/src/roundtrip-v1.js": "sha256:1b5237a43f3cab69556d28ab4f9812e55a05092d4d6e43c08a5b12d22966ad61",
+    "packages/ui-ir/src/runtime-web.d.ts": "sha256:05fd8099aca0ce3402b90f5e7b6603579fba4dd4c6811e4440ab602e03e465cf",
+    "packages/ui-ir/src/runtime-web.js": "sha256:6df0aa31387169da2b4f694795c3f8e3271881aa08bf652338f4cc7371040390",
+    "packages/ui-ir/src/semantic.js": "sha256:c24add1503e91134663be370f0f8b81ec5ed73ac9f3c3ef287e75bbb2988d7f3",
+    "packages/ui-ir/src/traceable.js": "sha256:a95e1c14b2ce0e7c17a5bebca8127584e7d3ace84716b3f9ade6b27c94fcce84",
+    "packages/ui-ir/src/validation-v1.js": "sha256:90af929939475d658f2d2cae26e2d7bd3bc3bf4ea0adaceda0144ed211806d68",
+    "packages/ui-ir/src/validation.js": "sha256:ee42a958ba16f0c18706bd7e8590987489e3313a82b36516688888a8544f34c1",
+    "packages/ui-ir/src/visual-web.d.ts": "sha256:21bf606abb7dcde129aa0b578ffbfda9639597ffbb5b62e2af683d093fa09a8a",
+    "packages/ui-ir/src/visual-web.js": "sha256:908ec754811af8ad2870a886a5e6ffc31f877bba1b687efb708bbfc7dd06a5be",
+    "packages/ui-ir/src/web-behavior-v2-model-evaluation.js": "sha256:4367295acaa6be71b7571a12d416e884125fc174e841a08a269403b7fa8a63a4",
+    "packages/ui-ir/src/web-behavior-v2-model-projector.js": "sha256:fb230aad5ae9b6f41fe6b9ba52a0ab89d22c11e7ceeeddaa6ffd8085ac9ab832",
+    "packages/ui-ir/src/web-behavior-v2-model-runtime.js": "sha256:da3b7b9cd5b5a487255e6eb7b88ec91a3f65d1cf5d875d5070de7d660baed21f",
+    "packages/ui-ir/src/web-behavior-v2-model-tasks.js": "sha256:1ddbcfcda8fbbab20463ced2ee47513d5d80cd025292ae40fa399d935b2953ba",
+    "packages/ui-ir/src/web-evidence.d.ts": "sha256:475c63cf049759811363cff1972048b6c4dfbd2dc6adec92409d62acade93983",
+    "packages/ui-ir/src/web-evidence.js": "sha256:ea4fc5e444c953b4d56a1b5a8f59c39b9f2eb785bff662cdc581a231da7bb503",
+    "packages/ui-ir/src/web-runtime.js": "sha256:6e8c86946795fc8fdf49f323e95db052e1a5752f437b402c81f5afa742c2fe12",
+    "packages/ui-ir/src/workflow-web.d.ts": "sha256:003d68647f41c8b5256ae6d12be909558387350e9130dd8e9a8ebcaf81163698",
+    "packages/ui-ir/src/workflow-web.js": "sha256:31fdc7591d66db19a74a8110083571a24f292f405ac9431f63ed707a6060666b",
+    "packages/ui-ir/tests/fixtures/layout-2d/cases.mjs": "sha256:d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96",
+    "packages/ui-ir/tests/fixtures/layout-2d/index.mjs": "sha256:d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8",
+    "packages/ui-ir/tests/fixtures/layout-2d/N1.json": "sha256:55909a01a0a86cf61133ac465670800d6bfe2ad66fe6cc90b431618766a9ba7a",
+    "packages/ui-ir/tests/fixtures/layout-2d/N10a.json": "sha256:ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8",
+    "packages/ui-ir/tests/fixtures/layout-2d/N10b.json": "sha256:ca03fd874aedb8f604791f5d3f3ebe07c512530cc71159123f75ce20fa9249d7",
+    "packages/ui-ir/tests/fixtures/layout-2d/N2.json": "sha256:bbec953e50e404eb5764b4255d3243bf962a3fdee098ea0c3e3adf6a24bb3678",
+    "packages/ui-ir/tests/fixtures/layout-2d/N3.json": "sha256:f6c0f97940329d2e14110cd979527ce23c97f2c2a6eee9ed3e02b160b5c76f28",
+    "packages/ui-ir/tests/fixtures/layout-2d/N4.json": "sha256:8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2",
+    "packages/ui-ir/tests/fixtures/layout-2d/N5a.json": "sha256:17fbe78770f6e5166c0aadecc9a297d0c172d343dbc14547e85f373c9fec82cb",
+    "packages/ui-ir/tests/fixtures/layout-2d/N5b.json": "sha256:64eb84ff5160bd4b901df96cff919db523fac325c22d40a30e3c85ec1a325906",
+    "packages/ui-ir/tests/fixtures/layout-2d/N6.json": "sha256:719aa6771daa0bd773a553e25b64047f4d4a0040f1baf44453ea074c6ebaf9ac",
+    "packages/ui-ir/tests/fixtures/layout-2d/N7a.json": "sha256:0e936931a18894e00ef2355011371972676bec204d27c262e7e92710fa958cc7",
+    "packages/ui-ir/tests/fixtures/layout-2d/N7b.json": "sha256:6004b65d458919440f967ba2c7f22509d340a9b5b0d080c58c7acf837e6369a9",
+    "packages/ui-ir/tests/fixtures/layout-2d/N7c.json": "sha256:6b27fff3591f45f36ef1eac11aeeb56213f829b811151a2bba699ea72f8dd3da",
+    "packages/ui-ir/tests/fixtures/layout-2d/N8.json": "sha256:4f94c71cdd84ecc12ac11731a6b4d0906c34a3ca47e4f54b6ae584157f254c3b",
+    "packages/ui-ir/tests/fixtures/layout-2d/N9a.json": "sha256:774c582c76309cb330e58812fb5dc58bd30070cadfa115bfab4ac76dda94e454",
+    "packages/ui-ir/tests/fixtures/layout-2d/N9b.json": "sha256:dabc268bf4a30a0d68d482cc091944a9dd9e525d1d94449427060f6b99024708",
+    "packages/ui-ir/tests/fixtures/layout-2d/N9c.json": "sha256:fcbfbc31afeb9ccfbed39ea735c7e4671ea7897644aa2fcb64742777e7d601e8",
+    "packages/ui-ir/tests/fixtures/layout-2d/native-supplement.json": "sha256:e6db69860b035c8c292b5295e4f406911c7ac4575370746729d0afacd666deff",
+    "packages/ui-ir/tests/fixtures/layout-2d/P1.json": "sha256:2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921",
+    "packages/ui-ir/tests/fixtures/layout-2d/P2.json": "sha256:0cec895c6c3aa3dfd5f1720472a1f236bc419483ed879ee6077a9ff384429206",
+    "packages/ui-ir/tests/fixtures/layout-2d/P3a.json": "sha256:173bef98366db8a4a91cdeb1132832fa89a0e34727c194e4f23e57830c66ffd6",
+    "packages/ui-ir/tests/fixtures/layout-2d/P3b.json": "sha256:75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0",
+    "packages/ui-ir/tests/fixtures/layout-2d/P4.json": "sha256:aa291c4911810a6e64fff4b1052561cf811c137f7fad69060591b2b9e75ec2aa",
+    "packages/ui-ir/tests/fixtures/layout-2d/P5.json": "sha256:1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d",
+    "packages/ui-ir/tests/fixtures/layout-2d/P6.json": "sha256:124cbadb6747840949d6ab667b4dcc2bf47ad3be255a92ea537d1d80eddd6263",
+    "packages/ui-ir/tests/fixtures/layout-2d/P7.json": "sha256:27940849637a3ea8cd49b240212f05b72a607d741bb7ed96c6f52444d1baef27",
+    "packages/ui-ir/tests/fixtures/layout-2d/P8.json": "sha256:dd7247fd01335510ef2c29340511acb6b11d3b39956490b5b7f889ac173f090d",
+    "packages/ui-ir/tests/fixtures/layout-2d/P9.json": "sha256:55215f052f06cb2c2628ba40780981646a2b311a77ad3c4d82ce3a83322522bb",
+    "packages/ui-ir/tests/fixtures/layout-2d/runner.mjs": "sha256:203714e3a0e24dce4bdd2bba49f4184fcc339900578ea06198b08d6401ff0791",
+    "packages/ui-ir/tests/layout-semantics.test.mjs": "sha256:4a0d7b734cfae922202e5521321665e6d91f4cacf063ace8b55f7a0aecdafb78",
+    "packages/ui-ir/tests/layout-runtime-web.test.mjs": "sha256:65262816e62e0adcf5217174352e657257739d22189562813ac3fd95af240f4a",
+    "packages/ui-ir/tests/layout-verification.test.mjs": "sha256:8c492c395773a7a9dc44e61e4fcf45f03a4b95c8e9f96df865d0c02ae55cff03",
+    "packages/ui-ir/tests/layout-internal-boundary.test.mjs": "sha256:224fd2ff53ca149e5bdd952be51f65ceaf908b4c7697ca6879775623e6107cdd"
+  },
+  "hostedRequests": 0,
+  "independentCalibration": true,
+  "excludedDraft": "attempt-20261127-phase1-01 is invalid and is not used for acceptance"
+}

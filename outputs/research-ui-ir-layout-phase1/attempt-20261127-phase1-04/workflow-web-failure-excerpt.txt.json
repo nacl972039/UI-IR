@@ -1,0 +1,4 @@
+{
+  "format": "verbatim diagnostic excerpt from final full-suite output",
+  "text": "# Subtest: two-step afterStep assertions execute immediately after each step\nnot ok 542 - two-step afterStep assertions execute immediately after each step\n  ---\n  duration_ms: 6198.2187\n  type: 'test'\n  failureType: 'testCodeFailure'\n  error: |-\n    Expected values to be strictly equal:\n    \n    'fail' !== 'pass'\n    \n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 'pass'\n  actual: 'fail'\n  operator: 'strictEqual'\n  ...\n1..544\n# tests 544\n# pass 543\n# fail 1\n# duration_ms 90302.4184"
+}
