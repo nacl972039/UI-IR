@@ -1,0 +1,85 @@
+[
+  {
+    "log": "phase2a-layout.log",
+    "command": [
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node.exe",
+      "--test",
+      "--test-reporter=spec",
+      "packages/ui-ir/tests/layout-artifact-audit.test.mjs",
+      "packages/ui-ir/tests/layout-capabilities.test.mjs",
+      "packages/ui-ir/tests/layout-internal-boundary.test.mjs",
+      "packages/ui-ir/tests/layout-measurements.test.mjs",
+      "packages/ui-ir/tests/layout-runtime-web.test.mjs",
+      "packages/ui-ir/tests/layout-semantics.test.mjs",
+      "packages/ui-ir/tests/layout-verification.test.mjs",
+      "packages/ui-ir/tests/phase2a-acceptance.test.mjs",
+      "packages/ui-ir/tests/phase2a-archive.test.mjs",
+      "packages/ui-ir/tests/phase2a-artifact-locator.test.mjs",
+      "packages/ui-ir/tests/phase2a-attribution.test.mjs",
+      "packages/ui-ir/tests/phase2a-decoys.test.mjs",
+      "packages/ui-ir/tests/phase2a-epistemic-map.test.mjs",
+      "packages/ui-ir/tests/phase2a-families.test.mjs",
+      "packages/ui-ir/tests/phase2a-guards.test.mjs",
+      "packages/ui-ir/tests/phase2a-integrity-probe.test.mjs",
+      "packages/ui-ir/tests/phase2a-internal-boundary.test.mjs",
+      "packages/ui-ir/tests/phase2a-loop.test.mjs",
+      "packages/ui-ir/tests/phase2a-matrix.test.mjs",
+      "packages/ui-ir/tests/phase2a-proposer-contract.test.mjs",
+      "packages/ui-ir/tests/phase2a-scope.test.mjs"
+    ],
+    "exitCode": 0,
+    "totals": {
+      "tests": 630,
+      "passed": 630,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0
+    }
+  },
+  {
+    "log": "full-test-ui-ir.log",
+    "command": [
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node.exe",
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node_modules\\npm\\bin\\npm-cli.js",
+      "run",
+      "test:ui-ir"
+    ],
+    "exitCode": 0,
+    "totals": {
+      "tests": 923,
+      "passed": 923,
+      "failed": 0,
+      "skipped": 0,
+      "cancelled": 0
+    }
+  },
+  {
+    "log": "typecheck.log",
+    "command": [
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node.exe",
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node_modules\\npm\\bin\\npm-cli.js",
+      "run",
+      "typecheck"
+    ],
+    "exitCode": 0
+  },
+  {
+    "log": "build.log",
+    "command": [
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node.exe",
+      "C:\\Users\\NaCl\\AppData\\Local\\hermes\\node\\node_modules\\npm\\bin\\npm-cli.js",
+      "run",
+      "build"
+    ],
+    "exitCode": 0
+  },
+  {
+    "log": "git-diff-check.log",
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exitCode": 0
+  }
+]

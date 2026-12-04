@@ -1,0 +1,488 @@
+{
+  "baselinePath": "outputs/research-ui-ir-layout-phase2a/attempt-20261127-phase2a-01/g0/frozen-baseline.json",
+  "before": [
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-artifact-audit.js",
+      "expected": "9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819",
+      "actual": "9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-capabilities.js",
+      "expected": "e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696",
+      "actual": "e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-lowering.js",
+      "expected": "2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318",
+      "actual": "2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-measurements.js",
+      "expected": "2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb",
+      "actual": "2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-semantics.js",
+      "expected": "c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848",
+      "actual": "c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-verification.js",
+      "expected": "0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2",
+      "actual": "0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-geometry-adapter.js",
+      "expected": "dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+      "actual": "dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-layout-oracle.js",
+      "expected": "cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac",
+      "actual": "cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-layout-relations.js",
+      "expected": "86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50",
+      "actual": "86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-measurement-adapter.js",
+      "expected": "24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d",
+      "actual": "24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N1.json",
+      "expected": "55909a01a0a86cf61133ac465670800d6bfe2ad66fe6cc90b431618766a9ba7a",
+      "actual": "55909a01a0a86cf61133ac465670800d6bfe2ad66fe6cc90b431618766a9ba7a"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N10a.json",
+      "expected": "ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8",
+      "actual": "ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N10b.json",
+      "expected": "ca03fd874aedb8f604791f5d3f3ebe07c512530cc71159123f75ce20fa9249d7",
+      "actual": "ca03fd874aedb8f604791f5d3f3ebe07c512530cc71159123f75ce20fa9249d7"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N2.json",
+      "expected": "bbec953e50e404eb5764b4255d3243bf962a3fdee098ea0c3e3adf6a24bb3678",
+      "actual": "bbec953e50e404eb5764b4255d3243bf962a3fdee098ea0c3e3adf6a24bb3678"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N3.json",
+      "expected": "f6c0f97940329d2e14110cd979527ce23c97f2c2a6eee9ed3e02b160b5c76f28",
+      "actual": "f6c0f97940329d2e14110cd979527ce23c97f2c2a6eee9ed3e02b160b5c76f28"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N4.json",
+      "expected": "8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2",
+      "actual": "8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N5a.json",
+      "expected": "17fbe78770f6e5166c0aadecc9a297d0c172d343dbc14547e85f373c9fec82cb",
+      "actual": "17fbe78770f6e5166c0aadecc9a297d0c172d343dbc14547e85f373c9fec82cb"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N5b.json",
+      "expected": "64eb84ff5160bd4b901df96cff919db523fac325c22d40a30e3c85ec1a325906",
+      "actual": "64eb84ff5160bd4b901df96cff919db523fac325c22d40a30e3c85ec1a325906"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N6.json",
+      "expected": "719aa6771daa0bd773a553e25b64047f4d4a0040f1baf44453ea074c6ebaf9ac",
+      "actual": "719aa6771daa0bd773a553e25b64047f4d4a0040f1baf44453ea074c6ebaf9ac"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7a.json",
+      "expected": "0e936931a18894e00ef2355011371972676bec204d27c262e7e92710fa958cc7",
+      "actual": "0e936931a18894e00ef2355011371972676bec204d27c262e7e92710fa958cc7"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7b.json",
+      "expected": "6004b65d458919440f967ba2c7f22509d340a9b5b0d080c58c7acf837e6369a9",
+      "actual": "6004b65d458919440f967ba2c7f22509d340a9b5b0d080c58c7acf837e6369a9"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7c.json",
+      "expected": "6b27fff3591f45f36ef1eac11aeeb56213f829b811151a2bba699ea72f8dd3da",
+      "actual": "6b27fff3591f45f36ef1eac11aeeb56213f829b811151a2bba699ea72f8dd3da"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N8.json",
+      "expected": "4f94c71cdd84ecc12ac11731a6b4d0906c34a3ca47e4f54b6ae584157f254c3b",
+      "actual": "4f94c71cdd84ecc12ac11731a6b4d0906c34a3ca47e4f54b6ae584157f254c3b"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9a.json",
+      "expected": "774c582c76309cb330e58812fb5dc58bd30070cadfa115bfab4ac76dda94e454",
+      "actual": "774c582c76309cb330e58812fb5dc58bd30070cadfa115bfab4ac76dda94e454"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9b.json",
+      "expected": "dabc268bf4a30a0d68d482cc091944a9dd9e525d1d94449427060f6b99024708",
+      "actual": "dabc268bf4a30a0d68d482cc091944a9dd9e525d1d94449427060f6b99024708"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9c.json",
+      "expected": "fcbfbc31afeb9ccfbed39ea735c7e4671ea7897644aa2fcb64742777e7d601e8",
+      "actual": "fcbfbc31afeb9ccfbed39ea735c7e4671ea7897644aa2fcb64742777e7d601e8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P1.json",
+      "expected": "2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921",
+      "actual": "2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P2.json",
+      "expected": "0cec895c6c3aa3dfd5f1720472a1f236bc419483ed879ee6077a9ff384429206",
+      "actual": "0cec895c6c3aa3dfd5f1720472a1f236bc419483ed879ee6077a9ff384429206"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P3a.json",
+      "expected": "173bef98366db8a4a91cdeb1132832fa89a0e34727c194e4f23e57830c66ffd6",
+      "actual": "173bef98366db8a4a91cdeb1132832fa89a0e34727c194e4f23e57830c66ffd6"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P3b.json",
+      "expected": "75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0",
+      "actual": "75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P4.json",
+      "expected": "aa291c4911810a6e64fff4b1052561cf811c137f7fad69060591b2b9e75ec2aa",
+      "actual": "aa291c4911810a6e64fff4b1052561cf811c137f7fad69060591b2b9e75ec2aa"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P5.json",
+      "expected": "1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d",
+      "actual": "1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P6.json",
+      "expected": "124cbadb6747840949d6ab667b4dcc2bf47ad3be255a92ea537d1d80eddd6263",
+      "actual": "124cbadb6747840949d6ab667b4dcc2bf47ad3be255a92ea537d1d80eddd6263"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P7.json",
+      "expected": "27940849637a3ea8cd49b240212f05b72a607d741bb7ed96c6f52444d1baef27",
+      "actual": "27940849637a3ea8cd49b240212f05b72a607d741bb7ed96c6f52444d1baef27"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P8.json",
+      "expected": "dd7247fd01335510ef2c29340511acb6b11d3b39956490b5b7f889ac173f090d",
+      "actual": "dd7247fd01335510ef2c29340511acb6b11d3b39956490b5b7f889ac173f090d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P9.json",
+      "expected": "55215f052f06cb2c2628ba40780981646a2b311a77ad3c4d82ce3a83322522bb",
+      "actual": "55215f052f06cb2c2628ba40780981646a2b311a77ad3c4d82ce3a83322522bb"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/cases.mjs",
+      "expected": "d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96",
+      "actual": "d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/index.mjs",
+      "expected": "d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8",
+      "actual": "d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/native-supplement.json",
+      "expected": "e6db69860b035c8c292b5295e4f406911c7ac4575370746729d0afacd666deff",
+      "actual": "e6db69860b035c8c292b5295e4f406911c7ac4575370746729d0afacd666deff"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/runner.mjs",
+      "expected": "203714e3a0e24dce4bdd2bba49f4184fcc339900578ea06198b08d6401ff0791",
+      "actual": "203714e3a0e24dce4bdd2bba49f4184fcc339900578ea06198b08d6401ff0791"
+    },
+    {
+      "file": "packages/ui-ir/src/projectors.js",
+      "expected": "950b68d798656b0acffe90b146d1c76a4ab4be5bc8639921b54bb30c696b4a17",
+      "actual": "950b68d798656b0acffe90b146d1c76a4ab4be5bc8639921b54bb30c696b4a17"
+    },
+    {
+      "file": "packages/ui-ir/src/traceable.js",
+      "expected": "565a4f902914ea6c40f0143f1346e61c62168a858ca8f008756051b4568b2d78",
+      "actual": "565a4f902914ea6c40f0143f1346e61c62168a858ca8f008756051b4568b2d78"
+    },
+    {
+      "file": "packages/ui-ir/src/index.js",
+      "expected": "41b22937478f9946cc1e79cb99c6bc73ef85afc31458908d1b0c822555effdef",
+      "actual": "41b22937478f9946cc1e79cb99c6bc73ef85afc31458908d1b0c822555effdef"
+    },
+    {
+      "file": "packages/ui-ir/src/index.d.ts",
+      "expected": "c376aa21058ca6620f37a32b2251647d784d3061b3795e3fa684bded2d33b131",
+      "actual": "c376aa21058ca6620f37a32b2251647d784d3061b3795e3fa684bded2d33b131"
+    },
+    {
+      "file": "packages/ui-ir/src/core.js",
+      "expected": "2632b1c84a23ef49eca0e1a79ee2bc8740016e139aa2e2bdcfad2b6769c08e78",
+      "actual": "2632b1c84a23ef49eca0e1a79ee2bc8740016e139aa2e2bdcfad2b6769c08e78"
+    },
+    {
+      "file": "packages/ui-ir/src/protocol.js",
+      "expected": "3ccd15d11d65d4ecaa4724c270881673176256f7a2316138f16f3da7e8fad1b5",
+      "actual": "3ccd15d11d65d4ecaa4724c270881673176256f7a2316138f16f3da7e8fad1b5"
+    },
+    {
+      "file": "packages/ui-ir/src/validation.js",
+      "expected": "f5c7dd7931871e317612924f761c71fc0d0a55e936085959e87c054b938abbe5",
+      "actual": "f5c7dd7931871e317612924f761c71fc0d0a55e936085959e87c054b938abbe5"
+    },
+    {
+      "file": "packages/ui-ir/src/llm-harness.js",
+      "expected": "7152ffd4b9c789b8b8cd34bd0a1b65873478adaf8f24810c915cb748cb24f40b",
+      "actual": "7152ffd4b9c789b8b8cd34bd0a1b65873478adaf8f24810c915cb748cb24f40b"
+    }
+  ],
+  "after": [
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-artifact-audit.js",
+      "expected": "9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819",
+      "actual": "9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-capabilities.js",
+      "expected": "e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696",
+      "actual": "e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-lowering.js",
+      "expected": "2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318",
+      "actual": "2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-measurements.js",
+      "expected": "2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb",
+      "actual": "2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-semantics.js",
+      "expected": "c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848",
+      "actual": "c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/layout-verification.js",
+      "expected": "0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2",
+      "actual": "0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-geometry-adapter.js",
+      "expected": "dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+      "actual": "dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-layout-oracle.js",
+      "expected": "cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac",
+      "actual": "cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-layout-relations.js",
+      "expected": "86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50",
+      "actual": "86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50"
+    },
+    {
+      "file": "packages/ui-ir/src/layout-internal/web-measurement-adapter.js",
+      "expected": "24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d",
+      "actual": "24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N1.json",
+      "expected": "55909a01a0a86cf61133ac465670800d6bfe2ad66fe6cc90b431618766a9ba7a",
+      "actual": "55909a01a0a86cf61133ac465670800d6bfe2ad66fe6cc90b431618766a9ba7a"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N10a.json",
+      "expected": "ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8",
+      "actual": "ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N10b.json",
+      "expected": "ca03fd874aedb8f604791f5d3f3ebe07c512530cc71159123f75ce20fa9249d7",
+      "actual": "ca03fd874aedb8f604791f5d3f3ebe07c512530cc71159123f75ce20fa9249d7"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N2.json",
+      "expected": "bbec953e50e404eb5764b4255d3243bf962a3fdee098ea0c3e3adf6a24bb3678",
+      "actual": "bbec953e50e404eb5764b4255d3243bf962a3fdee098ea0c3e3adf6a24bb3678"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N3.json",
+      "expected": "f6c0f97940329d2e14110cd979527ce23c97f2c2a6eee9ed3e02b160b5c76f28",
+      "actual": "f6c0f97940329d2e14110cd979527ce23c97f2c2a6eee9ed3e02b160b5c76f28"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N4.json",
+      "expected": "8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2",
+      "actual": "8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N5a.json",
+      "expected": "17fbe78770f6e5166c0aadecc9a297d0c172d343dbc14547e85f373c9fec82cb",
+      "actual": "17fbe78770f6e5166c0aadecc9a297d0c172d343dbc14547e85f373c9fec82cb"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N5b.json",
+      "expected": "64eb84ff5160bd4b901df96cff919db523fac325c22d40a30e3c85ec1a325906",
+      "actual": "64eb84ff5160bd4b901df96cff919db523fac325c22d40a30e3c85ec1a325906"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N6.json",
+      "expected": "719aa6771daa0bd773a553e25b64047f4d4a0040f1baf44453ea074c6ebaf9ac",
+      "actual": "719aa6771daa0bd773a553e25b64047f4d4a0040f1baf44453ea074c6ebaf9ac"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7a.json",
+      "expected": "0e936931a18894e00ef2355011371972676bec204d27c262e7e92710fa958cc7",
+      "actual": "0e936931a18894e00ef2355011371972676bec204d27c262e7e92710fa958cc7"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7b.json",
+      "expected": "6004b65d458919440f967ba2c7f22509d340a9b5b0d080c58c7acf837e6369a9",
+      "actual": "6004b65d458919440f967ba2c7f22509d340a9b5b0d080c58c7acf837e6369a9"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N7c.json",
+      "expected": "6b27fff3591f45f36ef1eac11aeeb56213f829b811151a2bba699ea72f8dd3da",
+      "actual": "6b27fff3591f45f36ef1eac11aeeb56213f829b811151a2bba699ea72f8dd3da"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N8.json",
+      "expected": "4f94c71cdd84ecc12ac11731a6b4d0906c34a3ca47e4f54b6ae584157f254c3b",
+      "actual": "4f94c71cdd84ecc12ac11731a6b4d0906c34a3ca47e4f54b6ae584157f254c3b"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9a.json",
+      "expected": "774c582c76309cb330e58812fb5dc58bd30070cadfa115bfab4ac76dda94e454",
+      "actual": "774c582c76309cb330e58812fb5dc58bd30070cadfa115bfab4ac76dda94e454"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9b.json",
+      "expected": "dabc268bf4a30a0d68d482cc091944a9dd9e525d1d94449427060f6b99024708",
+      "actual": "dabc268bf4a30a0d68d482cc091944a9dd9e525d1d94449427060f6b99024708"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/N9c.json",
+      "expected": "fcbfbc31afeb9ccfbed39ea735c7e4671ea7897644aa2fcb64742777e7d601e8",
+      "actual": "fcbfbc31afeb9ccfbed39ea735c7e4671ea7897644aa2fcb64742777e7d601e8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P1.json",
+      "expected": "2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921",
+      "actual": "2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P2.json",
+      "expected": "0cec895c6c3aa3dfd5f1720472a1f236bc419483ed879ee6077a9ff384429206",
+      "actual": "0cec895c6c3aa3dfd5f1720472a1f236bc419483ed879ee6077a9ff384429206"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P3a.json",
+      "expected": "173bef98366db8a4a91cdeb1132832fa89a0e34727c194e4f23e57830c66ffd6",
+      "actual": "173bef98366db8a4a91cdeb1132832fa89a0e34727c194e4f23e57830c66ffd6"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P3b.json",
+      "expected": "75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0",
+      "actual": "75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P4.json",
+      "expected": "aa291c4911810a6e64fff4b1052561cf811c137f7fad69060591b2b9e75ec2aa",
+      "actual": "aa291c4911810a6e64fff4b1052561cf811c137f7fad69060591b2b9e75ec2aa"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P5.json",
+      "expected": "1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d",
+      "actual": "1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P6.json",
+      "expected": "124cbadb6747840949d6ab667b4dcc2bf47ad3be255a92ea537d1d80eddd6263",
+      "actual": "124cbadb6747840949d6ab667b4dcc2bf47ad3be255a92ea537d1d80eddd6263"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P7.json",
+      "expected": "27940849637a3ea8cd49b240212f05b72a607d741bb7ed96c6f52444d1baef27",
+      "actual": "27940849637a3ea8cd49b240212f05b72a607d741bb7ed96c6f52444d1baef27"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P8.json",
+      "expected": "dd7247fd01335510ef2c29340511acb6b11d3b39956490b5b7f889ac173f090d",
+      "actual": "dd7247fd01335510ef2c29340511acb6b11d3b39956490b5b7f889ac173f090d"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/P9.json",
+      "expected": "55215f052f06cb2c2628ba40780981646a2b311a77ad3c4d82ce3a83322522bb",
+      "actual": "55215f052f06cb2c2628ba40780981646a2b311a77ad3c4d82ce3a83322522bb"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/cases.mjs",
+      "expected": "d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96",
+      "actual": "d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/index.mjs",
+      "expected": "d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8",
+      "actual": "d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/native-supplement.json",
+      "expected": "e6db69860b035c8c292b5295e4f406911c7ac4575370746729d0afacd666deff",
+      "actual": "e6db69860b035c8c292b5295e4f406911c7ac4575370746729d0afacd666deff"
+    },
+    {
+      "file": "packages/ui-ir/tests/fixtures/layout-2d/runner.mjs",
+      "expected": "203714e3a0e24dce4bdd2bba49f4184fcc339900578ea06198b08d6401ff0791",
+      "actual": "203714e3a0e24dce4bdd2bba49f4184fcc339900578ea06198b08d6401ff0791"
+    },
+    {
+      "file": "packages/ui-ir/src/projectors.js",
+      "expected": "950b68d798656b0acffe90b146d1c76a4ab4be5bc8639921b54bb30c696b4a17",
+      "actual": "950b68d798656b0acffe90b146d1c76a4ab4be5bc8639921b54bb30c696b4a17"
+    },
+    {
+      "file": "packages/ui-ir/src/traceable.js",
+      "expected": "565a4f902914ea6c40f0143f1346e61c62168a858ca8f008756051b4568b2d78",
+      "actual": "565a4f902914ea6c40f0143f1346e61c62168a858ca8f008756051b4568b2d78"
+    },
+    {
+      "file": "packages/ui-ir/src/index.js",
+      "expected": "41b22937478f9946cc1e79cb99c6bc73ef85afc31458908d1b0c822555effdef",
+      "actual": "41b22937478f9946cc1e79cb99c6bc73ef85afc31458908d1b0c822555effdef"
+    },
+    {
+      "file": "packages/ui-ir/src/index.d.ts",
+      "expected": "c376aa21058ca6620f37a32b2251647d784d3061b3795e3fa684bded2d33b131",
+      "actual": "c376aa21058ca6620f37a32b2251647d784d3061b3795e3fa684bded2d33b131"
+    },
+    {
+      "file": "packages/ui-ir/src/core.js",
+      "expected": "2632b1c84a23ef49eca0e1a79ee2bc8740016e139aa2e2bdcfad2b6769c08e78",
+      "actual": "2632b1c84a23ef49eca0e1a79ee2bc8740016e139aa2e2bdcfad2b6769c08e78"
+    },
+    {
+      "file": "packages/ui-ir/src/protocol.js",
+      "expected": "3ccd15d11d65d4ecaa4724c270881673176256f7a2316138f16f3da7e8fad1b5",
+      "actual": "3ccd15d11d65d4ecaa4724c270881673176256f7a2316138f16f3da7e8fad1b5"
+    },
+    {
+      "file": "packages/ui-ir/src/validation.js",
+      "expected": "f5c7dd7931871e317612924f761c71fc0d0a55e936085959e87c054b938abbe5",
+      "actual": "f5c7dd7931871e317612924f761c71fc0d0a55e936085959e87c054b938abbe5"
+    },
+    {
+      "file": "packages/ui-ir/src/llm-harness.js",
+      "expected": "7152ffd4b9c789b8b8cd34bd0a1b65873478adaf8f24810c915cb748cb24f40b",
+      "actual": "7152ffd4b9c789b8b8cd34bd0a1b65873478adaf8f24810c915cb748cb24f40b"
+    }
+  ],
+  "mismatches": []
+}

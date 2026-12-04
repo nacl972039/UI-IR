@@ -1,0 +1,15 @@
+{
+  "caseId": "U9",
+  "initialStage": "declaration",
+  "progressOutcome": "no-improvement",
+  "stopReason": "non-patchable:capability-gap",
+  "rounds": 0,
+  "oracleRuns": 1,
+  "proposerCalls": 0,
+  "repairClass": "capability-gap",
+  "attributionDigest": "sha256:7585c7913649d10b9bf548400f1b749b28bc8b1345ed933b49b6d675db777c89",
+  "integrity": null,
+  "measurementMode": "live-frozen-pipeline",
+  "mode": "loop",
+  "binding": "uncertified"
+}
