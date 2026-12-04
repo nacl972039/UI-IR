@@ -1,0 +1,85 @@
+TAP version 13
+# Subtest: Stage0: blind evidence aliases are restored without correcting illegal operation fields
+ok 1 - Stage0: blind evidence aliases are restored without correcting illegal operation fields
+  ---
+  duration_ms: 53.5657
+  type: 'test'
+  ...
+# Subtest: Stage0: API Key echoes cannot escape through proposed rationales or experiment artifacts
+not ok 2 - Stage0: API Key echoes cannot escape through proposed rationales or experiment artifacts
+  ---
+  duration_ms: 838.2433
+  type: 'test'
+  location: 'C:\\Users\\NaCl\\.codex\\worktrees\\ui-ir-v2-benchmark\\ui-paradigm\\packages\\ui-ir\\tests\\phase2a-model-proposer.test.mjs:315:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:327:10)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Stage0: Chromium preflight failure is unavailable, not a rejected Promise
+not ok 3 - Stage0: Chromium preflight failure is unavailable, not a rejected Promise
+  ---
+  duration_ms: 18.9758
+  type: 'test'
+  location: 'C:\\Users\\NaCl\\.codex\\worktrees\\ui-ir-v2-benchmark\\ui-paradigm\\packages\\ui-ir\\tests\\phase2a-model-proposer.test.mjs:330:1'
+  failureType: 'testCodeFailure'
+  error: 'mock browser unavailable'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    Object.isConnected (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:334:38)
+    runModelExperiment (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/scripts/research/phase2a-model/runner.mjs:25:18)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async TestContext.<anonymous> (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:333:18)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Stage0: actual CLI uses mock config and creates a new isolated output directory
+not ok 4 - Stage0: actual CLI uses mock config and creates a new isolated output directory
+  ---
+  duration_ms: 1098.6774
+  type: 'test'
+  location: 'C:\\Users\\NaCl\\.codex\\worktrees\\ui-ir-v2-benchmark\\ui-paradigm\\packages\\ui-ir\\tests\\phase2a-model-proposer.test.mjs:338:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    model experiment unavailable
+    
+    
+    2 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 2
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:350:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Stage0: routing distribution comes from distinct server responses over HTTP
+ok 5 - Stage0: routing distribution comes from distinct server responses over HTTP
+  ---
+  duration_ms: 20.7538
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 2
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2638.0236

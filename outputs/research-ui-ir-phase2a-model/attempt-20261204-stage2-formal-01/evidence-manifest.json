@@ -1,0 +1,7 @@
+{
+  "kind": "phase2a-model-output-digests",
+  "algorithm": "raw-sha256",
+  "files": {
+    "experiment.json": "f07323effd0865cd0001dc55ab965912cc4fb2e9b11bb7ffbf64c6961a888a85"
+  }
+}
