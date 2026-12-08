@@ -9,7 +9,9 @@ const record = value => value !== null && typeof value === "object" && !Array.is
 
 export function redact(value, secret = "") {
   let text = String(value ?? "")
-  for (const token of [secret, secret && encodeURIComponent(secret), secret && JSON.stringify(secret).slice(1, -1)]) {
+  const secrets = Array.isArray(secret) ? secret : [secret]
+  const tokens = secrets.filter(Boolean).flatMap(token => [token, encodeURIComponent(token), JSON.stringify(token).slice(1, -1)])
+  for (const token of [...new Set(tokens)].sort((a, b) => b.length - a.length)) {
     if (token) text = text.split(token).join("[REDACTED]")
   }
   return text.replace(/Bearer\s+[^\s"\\]+/gi, "Bearer [REDACTED]")
@@ -17,6 +19,29 @@ export function redact(value, secret = "") {
 
 export function credentials(config) {
   return privateConfig.get(config) ?? null
+}
+
+export function redactConfig(value, config) {
+  return redact(value, credentials(config)?.redactionTokens ?? [])
+}
+
+// Redact JSON strings and keys before serialization; never replace numeric JSON syntax.
+export function redactValue(value, secret = "") {
+  if (typeof value === "string") return redact(value, secret)
+  if (Array.isArray(value)) return value.map(item => redactValue(item, secret))
+  if (value !== null && typeof value === "object") return Object.fromEntries(Object.entries(value)
+    .map(([key, item]) => [redact(key, secret), redactValue(item, secret)]))
+  return value
+}
+
+export function redactSnapshot(value, config) {
+  return redactValue(value, credentials(config)?.redactionTokens ?? [])
+}
+
+export function runtimeFailure(error, config, context) {
+  return { ...context, errorName: redactConfig(error?.name ?? "Error", config),
+    message: redactConfig(error?.message ?? String(error), config),
+    stack: typeof error?.stack === "string" ? redactConfig(error.stack, config) : null }
 }
 
 // Preserve the hosted JSON names, adding support for its direct apiKey field.
@@ -37,6 +62,7 @@ export async function loadModelConfig({ configPath = defaultConfigPath, env = pr
     if (![base, requested, secret].every(v => typeof v === "string" && v.trim())) return unavailable()
     const url = new URL(base)
     if (!["http:", "https:"].includes(url.protocol) || url.username || url.password) return unavailable()
+    const redactionTokens = [secret, ...url.searchParams.values()].filter(Boolean)
     url.search = ""; url.hash = ""
     const pathname = url.pathname.replace(/\/+$/, "")
     url.pathname = pathname.endsWith("/v1") ? pathname : pathname + "/v1"
@@ -46,9 +72,9 @@ export async function loadModelConfig({ configPath = defaultConfigPath, env = pr
     if (input.temperature !== undefined && (!Number.isFinite(input.temperature) || input.temperature < 0)) return unavailable()
     if (input.seed !== undefined && !Number.isSafeInteger(input.seed)) return unavailable()
     const result = Object.freeze({ status: "pass", publicConfig: Object.freeze({ configExists: true,
-      baseUrl: redact(url.href.replace(/\/$/, ""), secret), requestedModel: redact(requested.trim(), secret) }),
+      baseUrl: redact(url.href.replace(/\/$/, ""), redactionTokens), requestedModel: redact(requested.trim(), redactionTokens) }),
       requestTimeoutMs: timeout, wallclockMs: clock, temperature: input.temperature ?? 0, seed: input.seed ?? 7 })
-    privateConfig.set(result, { baseURL: url.href.replace(/\/$/, ""), model: requested.trim(), apiKey: secret })
+    privateConfig.set(result, { baseURL: url.href.replace(/\/$/, ""), model: requested.trim(), apiKey: secret, redactionTokens })
     return result
   } catch { return unavailable() }
 }

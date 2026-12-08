@@ -404,3 +404,166 @@ test("Stage0: invalid CLI output fails before any mock HTTP request", async t =>
     /output outside experiment root/)
   assert.equal(server.requests.length, 0)
 })
+
+test("Retention: a second-case failure preserves completed runs, manifest and partial summary", { timeout: 60000 }, async t => {
+  const browser = await chromium.launch({ headless: true })
+  t.after(() => browser.close())
+  const server = await mockServer(t, (request, res) => complete(res, decision(request.body)))
+  const querySecret = "mock-query-credential-retention"
+  const config = await loaded(t, { baseURL: server.baseURL + "/v1?token=" + querySecret })
+  const result = await required("runModelExperiment")({ stage: "smoke", config, browser, transport: "mock",
+    onCase: id => { if (id === "I1") throw new TypeError("mock case failed " + key + " " + querySecret) } })
+  assert.equal(result.status, "unavailable")
+  assert.equal(result.reason, "experiment-runtime-unavailable")
+  assert.deepEqual(result.runs.map(run => run.caseId), ["A1"])
+  assert.equal(result.runs[0].out.stopReason, "converged")
+  assert.ok(result.runs[0].replay.every(row => row.verified))
+  assert.equal(result.manifest.stage, "smoke")
+  assert.equal(result.summary.full.cases, 1)
+  assert.equal(result.summary.full.llmRequests, 1)
+  assert.deepEqual({ ...result.failure, message: undefined, stack: undefined }, {
+    caseId: "I1", mode: "full", stage: "smoke", phase: "before-case", errorName: "TypeError",
+    message: undefined, stack: undefined })
+  assert.match(result.failure.message, /mock case failed/)
+  assert.match(result.failure.stack, /TypeError/)
+  for (const token of [key, encodeURIComponent(key), querySecret]) assert.equal(JSON.stringify(result).includes(token), false)
+})
+
+test("Retention: replay exceptions keep the interrupted case loop, proposals and telemetry", { timeout: 60000 }, async t => {
+  const actual = await chromium.launch({ headless: true })
+  t.after(() => actual.close())
+  let replay = false
+  const browser = { isConnected: () => true, version: () => actual.version(), browserType: () => chromium,
+    newContext: (...args) => {
+      if (replay) throw new Error("mock replay unavailable")
+      return actual.newContext(...args)
+    } }
+  const server = await mockServer(t, (request, res) => complete(res, decision(request.body)))
+  const config = await loaded(t, { baseURL: server.baseURL })
+  const result = await required("runModelExperiment")({ stage: "smoke", config, browser, transport: "mock",
+    onPhase: phase => { if (phase === "replay") replay = true } })
+  assert.equal(result.status, "unavailable")
+  assert.equal(result.failure.caseId, "A1")
+  assert.equal(result.failure.phase, "replay")
+  assert.equal(result.runs.length, 0)
+  assert.equal(result.partialRun.caseId, "A1")
+  assert.equal(result.partialRun.out.stopReason, "converged")
+  assert.equal(result.partialRun.telemetry.length, 1)
+  assert.equal(result.partialRun.proposals.length, 1)
+  assert.equal(result.partialRun.replay, null)
+  assert.equal(result.summary.full.cases, 0)
+})
+
+test("Retention: runtime failure archives and CLI output redact mock keys and query credentials", { timeout: 30000 }, async t => {
+  const server = await mockServer(t, (_request, res) => res.end("{}"))
+  const querySecret = "mock-cli-query-credential"
+  const file = await configFile(t, { baseURL: server.baseURL + "/v1?token=" + querySecret + "&counter=120000",
+    model: "group/smart-split", apiKey: key })
+  const root = fileURLToPath(new URL("../../../", import.meta.url))
+  const destination = path.join(root, "outputs/research-ui-ir-phase2a-model", "mock-failure-" + process.pid + "-" + Date.now())
+  t.after(() => rm(destination, { recursive: true, force: true }))
+  const script = `import { chromium } from "playwright";
+    import { modelCli } from "./scripts/research/phase2a-model/runner.mjs";
+    chromium.launch = async () => { const error = new Error(${JSON.stringify("mock launch " + key + " " + querySecret)});
+      error.stack += ${JSON.stringify("\nencoded " + encodeURIComponent(key) + " " + JSON.stringify(key).slice(1, -1))}; throw error };
+    process.exitCode = await modelCli(process.argv.slice(1));`
+  const child = spawn(process.execPath, ["--input-type=module", "-e", script, "preflight", "--config", file,
+    "--transport", "mock", "--output", destination], { cwd: root })
+  let output = ""
+  child.stdout.on("data", data => { output += data })
+  child.stderr.on("data", data => { output += data })
+  const code = await new Promise((resolve, reject) => { child.on("error", reject); child.on("close", resolve) })
+  assert.equal(code, 2)
+  const text = await readFile(path.join(destination, "experiment.json"), "utf8")
+  const result = JSON.parse(text)
+  assert.equal(result.reason, "experiment-runtime-unavailable")
+  assert.equal(result.failure.phase, "chromium-launch")
+  assert.equal(result.failure.errorName, "Error")
+  assert.match(result.failure.message, /mock launch/)
+  const manifest = await readFile(path.join(destination, "evidence-manifest.json"), "utf8")
+  for (const token of [key, encodeURIComponent(key), JSON.stringify(key).slice(1, -1), querySecret])
+    assert.equal((output + text + manifest).includes(token), false)
+  assert.match(output, /unavailable/)
+})
+
+test("Retention: an owned-browser close failure cannot erase completed preflight evidence", async t => {
+  const original = chromium.launch
+  t.after(() => { chromium.launch = original })
+  chromium.launch = async () => ({ isConnected: () => true, version: () => "mock/chromium",
+    close: async () => { throw new Error("mock close failure") } })
+  const server = await mockServer(t, (_request, res) => res.end("{}"))
+  const config = await loaded(t, { baseURL: server.baseURL })
+  const result = await required("runModelExperiment")({ stage: "preflight", config, transport: "mock" })
+  assert.equal(result.status, "unavailable")
+  assert.equal(result.manifest.chromiumVersion, "mock/chromium")
+  assert.equal(result.failure.phase, "chromium-close")
+  assert.match(result.failure.message, /mock close failure/)
+})
+
+test("Retention: prompt construction errors produce a redacted diagnostic without HTTP or an uncaught rejection", async t => {
+  const querySecret = "mock-prompt-query-credential"
+  const config = await loaded(t, { baseURL: "http://127.0.0.1:1/v1?token=" + querySecret })
+  const proposer = required("createModelProposer")({ config, transport: "mock" })
+  const ctx = { get round() { throw new TypeError("mock context access " + key + " " + querySecret) } }
+  assert.equal(await proposer.propose(ctx), null)
+  assert.equal(proposer.telemetry.length, 1)
+  assert.equal(proposer.telemetry[0].parseStatus, "prompt-error")
+  assert.equal(proposer.telemetry[0].promptDigest, null)
+  assert.equal(proposer.telemetry[0].failure.errorName, "TypeError")
+  assert.match(proposer.telemetry[0].failure.message, /mock context access/)
+  for (const token of [key, querySecret]) assert.equal(JSON.stringify(proposer.telemetry).includes(token), false)
+})
+
+test("Retention: numeric query credentials cannot corrupt JSON budgets during error redaction", async t => {
+  const server = await mockServer(t, (_request, res) => res.end("{}"))
+  const config = await loaded(t, { baseURL: server.baseURL + "/v1?token=480000" })
+  const result = await required("runModelExperiment")({ stage: "smoke", config, transport: "mock", wallclockMs: 480000,
+    browser: { isConnected: () => true, version: () => "mock/chromium" },
+    onCase: () => { throw new Error("mock query 480000") } })
+  assert.equal(result.status, "unavailable")
+  assert.equal(result.manifest.wallclockMs, 480000)
+  assert.equal(result.failure.message, "mock query [REDACTED]")
+  assert.equal(result.runs.length, 0)
+  assert.equal(result.summary.full.cases, 0)
+})
+
+for (const scenario of ["rejected-round", "same-round", "accepted-rounds"]) {
+  test("Replay identity: duplicate patch IDs select exact accepted proposals: " + scenario, { timeout: 60000 }, async t => {
+    const browser = await chromium.launch({ headless: true })
+    t.after(() => browser.close())
+    const caseId = scenario === "accepted-rounds" ? "S1" : "A5"
+    const server = await mockServer(t, (request, res) => {
+      const proposals = decision(request.body)
+      const round = JSON.parse(request.body.messages[1].content).context.round
+      proposals[0].patchId = "p-dup"
+      if (scenario === "accepted-rounds") proposals[0].ops[0].after = round === 1 ? 10 : 20
+      if (scenario === "rejected-round" && round === 1) proposals[0].proposer = "openai-layout"
+      if (scenario === "same-round") {
+        const rejected = structuredClone(proposals[0])
+        rejected.proposer = "openai-layout"
+        proposals.unshift(rejected)
+      }
+      complete(res, proposals)
+    })
+    const config = await loaded(t, { baseURL: server.baseURL })
+    const result = await required("runModelCase")({ caseId, browser, config, transport: "mock", wallclockMs: 30000 })
+      .catch(error => { assert.fail(JSON.stringify(error.caseFailure ?? { message: error.message })) })
+    assert.equal(result.out.stopReason, "converged")
+    assert.equal(result.out.rounds, scenario === "same-round" ? 1 : 2)
+    assert.equal(result.proposals.length, 2, "raw rejected and accepted proposals must both remain")
+    assert.ok(result.proposals.every(p => p.patchId === "p-dup"), "never rename raw proposal IDs")
+    assert.ok(result.out.history.accepted.every(p => p.patchId === "p-dup"), "never rewrite loop history")
+    assert.equal(result.replay.length, scenario === "accepted-rounds" ? 2 : 1)
+    assert.ok(result.replay.every(row => row.verified && row.patchId === "p-dup"))
+    const selections = result.out.audit.filter(row => row.kind === "select")
+    assert.deepEqual(result.replay.map(row => row.round), selections.map(row => row.round))
+    assert.deepEqual(result.replay.map(row => row.proposalIndex), scenario === "same-round" ? [1] : result.replay.map(() => 0))
+    if (scenario !== "accepted-rounds") {
+      assert.equal(result.proposals[0].proposer, "openai-layout")
+      assert.deepEqual(result.proposals[1].proposer, identity)
+      assert.ok(result.out.audit.some(row => row.kind === "reject" && row.rule === "schema"))
+    } else {
+      assert.deepEqual(result.proposals.map(p => p.ops[0].after), [10, 20])
+    }
+  })
+}

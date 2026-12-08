@@ -1,0 +1,64 @@
+{
+  "status": "pass",
+  "manifest": {
+    "version": "phase2a-model-stage0-v1",
+    "stage": "preflight",
+    "transport": "live",
+    "config": {
+      "configExists": true,
+      "baseUrl": "https://new.zhushouzl.cloud/v1",
+      "requestedModel": "claude-sonnet-5"
+    },
+    "wallclockMs": 120000,
+    "requestTimeoutMs": 30000,
+    "chromiumVersion": "153.0.8010.12",
+    "arms": [
+      "full"
+    ],
+    "reservations": [
+      "U10 unavailable: pre-revision-structured-result-missing",
+      "C-L2a unavailable: phase1-frozen-viewport-invariant"
+    ],
+    "crossViewportPass": 0,
+    "modelQualityClaim": false
+  },
+  "runs": [],
+  "summary": {
+    "full": {
+      "cases": 0,
+      "positiveCases": 0,
+      "convergenceRate": null,
+      "averageRounds": null,
+      "oracleRuns": 0,
+      "llmRequests": 0,
+      "l0Rejections": {},
+      "l2Rejections": {},
+      "otherRejections": {},
+      "tokens": {
+        "total": null,
+        "prompt": null,
+        "completion": null,
+        "missingUsageRequests": 0
+      },
+      "responseModels": {}
+    },
+    "no-attribution": {
+      "cases": 0,
+      "positiveCases": 0,
+      "convergenceRate": null,
+      "averageRounds": null,
+      "oracleRuns": 0,
+      "llmRequests": 0,
+      "l0Rejections": {},
+      "l2Rejections": {},
+      "otherRejections": {},
+      "tokens": {
+        "total": null,
+        "prompt": null,
+        "completion": null,
+        "missingUsageRequests": 0
+      },
+      "responseModels": {}
+    }
+  }
+}

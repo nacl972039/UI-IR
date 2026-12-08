@@ -1,6 +1,6 @@
 import { performance } from "node:perf_hooks"
 import { phase2aCanonicalDigest as digest } from "../../../packages/ui-ir/src/layout-phase2a/attribution.js"
-import { credentials, redact } from "./config.mjs"
+import { credentials, redactConfig, redactSnapshot, runtimeFailure } from "./config.mjs"
 import { buildModelPrompt, evidenceBinding } from "./prompt.mjs"
 
 export function transportAllowed(config, transport) {
@@ -18,12 +18,14 @@ export function createModelProposer({ config, mode = "full", transport = "mock",
     async propose(context) {
       const started = performance.now()
       const secret = credentials(config)
-      const clean = value => redact(value, secret?.apiKey)
-      const prompt = buildModelPrompt(context, { mode, proposer: identity })
-      const entry = { promptDigest: digest(prompt), rawResponse: "", parseStatus: "transport-denied",
+      const clean = value => redactConfig(value, config)
+      const entry = { promptDigest: null, rawResponse: "", parseStatus: "prompt-error",
         requestedModel: config?.publicConfig?.requestedModel ?? null, responseModel: null, usage: null, elapsedMs: 0 }
       let timer
       try {
+        const prompt = buildModelPrompt(context, { mode, proposer: identity })
+        entry.promptDigest = digest(prompt)
+        entry.parseStatus = "transport-denied"
         if (!transportAllowed(config, transport)) return null
         const timeout = requestTimeoutMs ?? config.requestTimeoutMs
         if (!Number.isSafeInteger(timeout) || timeout < 1) { entry.parseStatus = "invalid-timeout"; return null }
@@ -41,7 +43,7 @@ export function createModelProposer({ config, mode = "full", transport = "mock",
         try { payload = JSON.parse(raw) } catch { entry.parseStatus = "malformed-response"; return null }
         entry.responseModel = typeof payload.model === "string" ? clean(payload.model) : null
         entry.usage = payload.usage && typeof payload.usage === "object" && !Array.isArray(payload.usage)
-          ? JSON.parse(clean(JSON.stringify(payload.usage))) : null
+          ? redactSnapshot(payload.usage, config) : null
         const content = payload.choices?.[0]?.message?.content
         if (typeof content !== "string") { entry.parseStatus = "missing-content"; return null }
         let proposals
@@ -59,7 +61,8 @@ export function createModelProposer({ config, mode = "full", transport = "mock",
         }
         return proposals
       } catch (error) {
-        entry.parseStatus = error?.name === "AbortError" ? "timeout" : "request-error"
+        if (entry.parseStatus !== "prompt-error") entry.parseStatus = error?.name === "AbortError" ? "timeout" : "request-error"
+        entry.failure = runtimeFailure(error, config, { phase: entry.parseStatus })
         return null
       } finally {
         clearTimeout(timer)

@@ -1,7 +1,7 @@
 import { mkdir, writeFile, readFile } from "node:fs/promises"
 import { createHash } from "node:crypto"
 import path from "node:path"
-import { repositoryRoot, redact } from "./config.mjs"
+import { repositoryRoot, redact, redactValue } from "./config.mjs"
 
 export function evidenceDestination(output) {
   const outputRoot = path.join(repositoryRoot, "outputs/research-ui-ir-phase2a-model")
@@ -19,7 +19,7 @@ export async function writeModelEvidence({ output, files, secret = "" }) {
   if (entries.some(([name]) => !/^[a-z0-9][a-z0-9.-]*\.(json|log|md)$/.test(name)
     || /config|manifest/i.test(name))) throw new TypeError("invalid evidence file name")
   const payloads = entries.map(([name, value]) => [name,
-    redact(typeof value === "string" ? value : JSON.stringify(value, null, 2) + "\n", secret)])
+    typeof value === "string" ? redact(value, secret) : JSON.stringify(redactValue(value, secret), null, 2) + "\n"])
   await mkdir(outputRoot, { recursive: true })
   await mkdir(destination, { recursive: false })
   const digests = {}
