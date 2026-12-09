@@ -1,0 +1,3624 @@
+{
+  "attemptId": "attempt-20261209-phase2b-cp4-01",
+  "baselineCommit": "7f731a94411519199634e38f8a80fc7c9b7f38a4",
+  "branch": "feat/ui-ir-layout-phase2b",
+  "cases": [
+    {
+      "caseId": "2B/C-L2a-swap",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "narrow>wide",
+      "metricCase": "2B/C-L2a-swap",
+      "metricKind": "falsification",
+      "oracleCalls": {
+        "loop": 4,
+        "replay": 2
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "replay": {
+        "acceptedTransactions": 0,
+        "code": null,
+        "environmentId": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "ok": true,
+        "rule": "replay",
+        "steps": [],
+        "viewportChecks": 0
+      },
+      "run": {
+        "accepted": [],
+        "blocking": [],
+        "caseId": "2B/C-L2a-swap",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "finalJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          },
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 340955000,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "violated"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 4,
+            "residualLu6": 340955000,
+            "runtimeStatus": "violated",
+            "scopeNodes": [
+              "a"
+            ],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          }
+        ],
+        "gate": null,
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [
+          {
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "code": "cross-viewport-regression",
+            "detail": {
+              "jointAfter": [
+                -4,
+                -9,
+                -28,
+                1,
+                25595624
+              ],
+              "jointBefore": [
+                -4,
+                -9,
+                -28,
+                1,
+                340955000
+              ],
+              "regressions": [
+                {
+                  "environmentId": "narrow",
+                  "lostAssertions": [
+                    {
+                      "after": "violated",
+                      "before": "pass",
+                      "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]"
+                    }
+                  ],
+                  "lostPc": [],
+                  "lostPiOut": [
+                    "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]"
+                  ],
+                  "phiAfter": [
+                    -4,
+                    -14,
+                    1,
+                    25595624
+                  ],
+                  "phiBefore": [
+                    -5,
+                    -14,
+                    0,
+                    0
+                  ],
+                  "phiWorse": true,
+                  "rankAfter": 4,
+                  "rankBefore": 5,
+                  "residualIncreases": [],
+                  "terminal": null,
+                  "unavailable": null
+                }
+              ]
+            },
+            "environmentId": "narrow",
+            "outcome": "rejected",
+            "patchId": "cp3-weight-0.1",
+            "proposal": {
+              "basedOn": {
+                "recordIds": [
+                  "attr-44ff2e3fe6cc8799"
+                ],
+                "resultDigest": "sha256:c6be730548bb8dd397830d0cca0ff33287964cd17acae84e61e943f68a200373"
+              },
+              "layer": "ir-inferred",
+              "ops": [
+                {
+                  "after": 0.1,
+                  "beforeDigest": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+                  "op": "set",
+                  "path": "candidate-a/a/size.inline.value.weight"
+                }
+              ],
+              "patchId": "cp3-weight-0.1",
+              "proposer": {
+                "id": "cp3-scripted",
+                "kind": "injected",
+                "version": "1"
+              }
+            },
+            "proposalDigest": "sha256:d8ebcd4953762d5213650e0a99d0a1bdaa57096db40c5528f3c51c59923a446c",
+            "proposalIndex": 0,
+            "round": 1,
+            "rule": "l2"
+          }
+        ],
+        "proposerCalls": 2,
+        "replay": null,
+        "status": "stopped",
+        "stopReason": "proposer-exhausted",
+        "viewportEvaluations": 4
+      },
+      "scriptedProposerCalls": [
+        1,
+        2
+      ]
+    },
+    {
+      "caseId": "2B/C-L2a-swap",
+      "frameBindingDigest": "sha256:179a13b0ce532ff710a4d0fb66c5f9d094334aadde3ffdc84723892a8f200c5e",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "wide>narrow",
+      "metricCase": "2B/C-L2a-swap",
+      "metricKind": "falsification",
+      "oracleCalls": {
+        "loop": 4,
+        "replay": 2
+      },
+      "order": [
+        "wide",
+        "narrow"
+      ],
+      "plan": {
+        "digest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "wide",
+          "narrow"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "replay": {
+        "acceptedTransactions": 0,
+        "code": null,
+        "environmentId": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "ok": true,
+        "rule": "replay",
+        "steps": [],
+        "viewportChecks": 0
+      },
+      "run": {
+        "accepted": [],
+        "blocking": [],
+        "caseId": "2B/C-L2a-swap",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "finalJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 340955000,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "violated"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+            "rank": 4,
+            "residualLu6": 340955000,
+            "runtimeStatus": "violated",
+            "scopeNodes": [
+              "a"
+            ],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          },
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          }
+        ],
+        "gate": null,
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "order": [
+          "wide",
+          "narrow"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+        "proposals": [
+          {
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "code": "cross-viewport-regression",
+            "detail": {
+              "jointAfter": [
+                -4,
+                -9,
+                -28,
+                1,
+                25595624
+              ],
+              "jointBefore": [
+                -4,
+                -9,
+                -28,
+                1,
+                340955000
+              ],
+              "regressions": [
+                {
+                  "environmentId": "narrow",
+                  "lostAssertions": [
+                    {
+                      "after": "violated",
+                      "before": "pass",
+                      "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]"
+                    }
+                  ],
+                  "lostPc": [],
+                  "lostPiOut": [
+                    "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]"
+                  ],
+                  "phiAfter": [
+                    -4,
+                    -14,
+                    1,
+                    25595624
+                  ],
+                  "phiBefore": [
+                    -5,
+                    -14,
+                    0,
+                    0
+                  ],
+                  "phiWorse": true,
+                  "rankAfter": 4,
+                  "rankBefore": 5,
+                  "residualIncreases": [],
+                  "terminal": null,
+                  "unavailable": null
+                }
+              ]
+            },
+            "environmentId": "narrow",
+            "outcome": "rejected",
+            "patchId": "cp3-weight-0.1",
+            "proposal": {
+              "basedOn": {
+                "recordIds": [
+                  "attr-44ff2e3fe6cc8799"
+                ],
+                "resultDigest": "sha256:c6be730548bb8dd397830d0cca0ff33287964cd17acae84e61e943f68a200373"
+              },
+              "layer": "ir-inferred",
+              "ops": [
+                {
+                  "after": 0.1,
+                  "beforeDigest": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+                  "op": "set",
+                  "path": "candidate-a/a/size.inline.value.weight"
+                }
+              ],
+              "patchId": "cp3-weight-0.1",
+              "proposer": {
+                "id": "cp3-scripted",
+                "kind": "injected",
+                "version": "1"
+              }
+            },
+            "proposalDigest": "sha256:d8ebcd4953762d5213650e0a99d0a1bdaa57096db40c5528f3c51c59923a446c",
+            "proposalIndex": 0,
+            "round": 1,
+            "rule": "l2"
+          }
+        ],
+        "proposerCalls": 2,
+        "replay": null,
+        "status": "stopped",
+        "stopReason": "proposer-exhausted",
+        "viewportEvaluations": 4
+      },
+      "scriptedProposerCalls": [
+        1,
+        2
+      ]
+    },
+    {
+      "caseId": "2B/P-dual-fit",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "narrow>wide",
+      "metricCase": "2B/P-dual-fit",
+      "metricKind": "convergence",
+      "oracleCalls": {
+        "loop": 4,
+        "replay": 4
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "replay": {
+        "acceptedTransactions": 1,
+        "code": null,
+        "environmentId": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:11fb1aef1bcfbf7f6714c0ffd1245c13a2c9a5d028273595dc645d293e5d6f41",
+          "wide": "sha256:d836b6bf6078fdfbdb744aa74c0a5da165912e8456494fdcea12ea9122ee1922"
+        },
+        "finalFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+        "ok": true,
+        "rule": "replay",
+        "steps": [
+          {
+            "afterStateFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "jointAfter": [
+              -5,
+              -10,
+              -28,
+              0,
+              0
+            ],
+            "jointBefore": [
+              -4,
+              -9,
+              -28,
+              1,
+              340955000
+            ],
+            "proposalDigest": "sha256:afe0a6fa7f7b70673e74de424563d625bccd6119bea2a7333cf39772c040c97b",
+            "proposalIndex": 0,
+            "round": 1
+          }
+        ],
+        "viewportChecks": 2
+      },
+      "run": {
+        "accepted": [
+          {
+            "afterStateFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "jointAfter": [
+              -5,
+              -10,
+              -28,
+              0,
+              0
+            ],
+            "jointBefore": [
+              -4,
+              -9,
+              -28,
+              1,
+              340955000
+            ],
+            "patchId": "cp3-weight-0.4",
+            "proposalDigest": "sha256:afe0a6fa7f7b70673e74de424563d625bccd6119bea2a7333cf39772c040c97b",
+            "proposalIndex": 0,
+            "round": 1
+          }
+        ],
+        "blocking": [],
+        "caseId": "2B/P-dual-fit",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:11fb1aef1bcfbf7f6714c0ffd1245c13a2c9a5d028273595dc645d293e5d6f41",
+          "wide": "sha256:d836b6bf6078fdfbdb744aa74c0a5da165912e8456494fdcea12ea9122ee1922"
+        },
+        "finalFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+        "finalJointPhi": [
+          -5,
+          -10,
+          -28,
+          0,
+          0
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          },
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          }
+        ],
+        "gate": null,
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [
+          {
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "code": "joint-phi-decrease",
+            "detail": null,
+            "environmentId": null,
+            "outcome": "accepted",
+            "patchId": "cp3-weight-0.4",
+            "proposal": {
+              "basedOn": {
+                "recordIds": [
+                  "attr-44ff2e3fe6cc8799"
+                ],
+                "resultDigest": "sha256:c6be730548bb8dd397830d0cca0ff33287964cd17acae84e61e943f68a200373"
+              },
+              "layer": "ir-inferred",
+              "ops": [
+                {
+                  "after": 0.4,
+                  "beforeDigest": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+                  "op": "set",
+                  "path": "candidate-a/a/size.inline.value.weight"
+                }
+              ],
+              "patchId": "cp3-weight-0.4",
+              "proposer": {
+                "id": "cp3-scripted",
+                "kind": "injected",
+                "version": "1"
+              }
+            },
+            "proposalDigest": "sha256:afe0a6fa7f7b70673e74de424563d625bccd6119bea2a7333cf39772c040c97b",
+            "proposalIndex": 0,
+            "round": 1,
+            "rule": "l2"
+          }
+        ],
+        "proposerCalls": 1,
+        "replay": null,
+        "status": "converged",
+        "stopReason": "all-viewports-pass",
+        "viewportEvaluations": 4
+      },
+      "scriptedProposerCalls": [
+        1
+      ]
+    },
+    {
+      "caseId": "2B/cp3-patchid-reuse",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "narrow>wide",
+      "metricCase": null,
+      "metricKind": null,
+      "oracleCalls": {
+        "loop": 6,
+        "replay": 4
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "replay": {
+        "acceptedTransactions": 1,
+        "code": null,
+        "environmentId": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:11fb1aef1bcfbf7f6714c0ffd1245c13a2c9a5d028273595dc645d293e5d6f41",
+          "wide": "sha256:d836b6bf6078fdfbdb744aa74c0a5da165912e8456494fdcea12ea9122ee1922"
+        },
+        "finalFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+        "ok": true,
+        "rule": "replay",
+        "steps": [
+          {
+            "afterStateFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "jointAfter": [
+              -5,
+              -10,
+              -28,
+              0,
+              0
+            ],
+            "jointBefore": [
+              -4,
+              -9,
+              -28,
+              1,
+              340955000
+            ],
+            "proposalDigest": "sha256:06567397865f5dcc70ff39638701c79ca0c984bd80a76e85956f785c955af6a3",
+            "proposalIndex": 0,
+            "round": 2
+          }
+        ],
+        "viewportChecks": 2
+      },
+      "run": {
+        "accepted": [
+          {
+            "afterStateFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "jointAfter": [
+              -5,
+              -10,
+              -28,
+              0,
+              0
+            ],
+            "jointBefore": [
+              -4,
+              -9,
+              -28,
+              1,
+              340955000
+            ],
+            "patchId": "cp3-shared-fix",
+            "proposalDigest": "sha256:06567397865f5dcc70ff39638701c79ca0c984bd80a76e85956f785c955af6a3",
+            "proposalIndex": 0,
+            "round": 2
+          }
+        ],
+        "blocking": [],
+        "caseId": "2B/cp3-patchid-reuse",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:11fb1aef1bcfbf7f6714c0ffd1245c13a2c9a5d028273595dc645d293e5d6f41",
+          "wide": "sha256:d836b6bf6078fdfbdb744aa74c0a5da165912e8456494fdcea12ea9122ee1922"
+        },
+        "finalFingerprint": "sha256:b5d6e2e6b719ae6c259e0425ebf9f1d77286acbefa123963afcc6a60ea0a251c",
+        "finalJointPhi": [
+          -5,
+          -10,
+          -28,
+          0,
+          0
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          },
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+                "nodes": [
+                  "a"
+                ]
+              },
+              {
+                "key": "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+                "nodes": [
+                  "a",
+                  "b",
+                  "root"
+                ]
+              }
+            ],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          }
+        ],
+        "gate": null,
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -28,
+          1,
+          340955000
+        ],
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [
+          {
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "code": "cross-viewport-regression",
+            "detail": {
+              "jointAfter": [
+                -4,
+                -9,
+                -28,
+                1,
+                25595624
+              ],
+              "jointBefore": [
+                -4,
+                -9,
+                -28,
+                1,
+                340955000
+              ],
+              "regressions": [
+                {
+                  "environmentId": "narrow",
+                  "lostAssertions": [
+                    {
+                      "after": "violated",
+                      "before": "pass",
+                      "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]"
+                    }
+                  ],
+                  "lostPc": [],
+                  "lostPiOut": [
+                    "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]"
+                  ],
+                  "phiAfter": [
+                    -4,
+                    -14,
+                    1,
+                    25595624
+                  ],
+                  "phiBefore": [
+                    -5,
+                    -14,
+                    0,
+                    0
+                  ],
+                  "phiWorse": true,
+                  "rankAfter": 4,
+                  "rankBefore": 5,
+                  "residualIncreases": [],
+                  "terminal": null,
+                  "unavailable": null
+                }
+              ]
+            },
+            "environmentId": "narrow",
+            "outcome": "rejected",
+            "patchId": "cp3-shared-fix",
+            "proposal": {
+              "basedOn": {
+                "recordIds": [
+                  "attr-44ff2e3fe6cc8799"
+                ],
+                "resultDigest": "sha256:c6be730548bb8dd397830d0cca0ff33287964cd17acae84e61e943f68a200373"
+              },
+              "layer": "ir-inferred",
+              "ops": [
+                {
+                  "after": 0.1,
+                  "beforeDigest": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+                  "op": "set",
+                  "path": "candidate-a/a/size.inline.value.weight"
+                }
+              ],
+              "patchId": "cp3-shared-fix",
+              "proposer": {
+                "id": "cp3-scripted",
+                "kind": "injected",
+                "version": "1"
+              }
+            },
+            "proposalDigest": "sha256:58ec94cbba77b9917156eef2428e674a27d336af97240a447c94366e1dc05b04",
+            "proposalIndex": 0,
+            "round": 1,
+            "rule": "l2"
+          },
+          {
+            "beforeStateFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+            "code": "joint-phi-decrease",
+            "detail": null,
+            "environmentId": null,
+            "outcome": "accepted",
+            "patchId": "cp3-shared-fix",
+            "proposal": {
+              "basedOn": {
+                "recordIds": [
+                  "attr-44ff2e3fe6cc8799"
+                ],
+                "resultDigest": "sha256:c6be730548bb8dd397830d0cca0ff33287964cd17acae84e61e943f68a200373"
+              },
+              "layer": "ir-inferred",
+              "ops": [
+                {
+                  "after": 0.4,
+                  "beforeDigest": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+                  "op": "set",
+                  "path": "candidate-a/a/size.inline.value.weight"
+                }
+              ],
+              "patchId": "cp3-shared-fix",
+              "proposer": {
+                "id": "cp3-scripted",
+                "kind": "injected",
+                "version": "1"
+              }
+            },
+            "proposalDigest": "sha256:06567397865f5dcc70ff39638701c79ca0c984bd80a76e85956f785c955af6a3",
+            "proposalIndex": 0,
+            "round": 2,
+            "rule": "l2"
+          }
+        ],
+        "proposerCalls": 2,
+        "replay": null,
+        "status": "converged",
+        "stopReason": "all-viewports-pass",
+        "viewportEvaluations": 6
+      },
+      "scriptedProposerCalls": [
+        1,
+        2
+      ]
+    }
+  ],
+  "crossViewport": {
+    "metrics": {
+      "cases": [
+        {
+          "caseId": "2B/C-L2a-swap",
+          "kind": "falsification",
+          "pass": true,
+          "runs": 2
+        },
+        {
+          "caseId": "2B/P-dual-fit",
+          "kind": "convergence",
+          "pass": true,
+          "runs": 1
+        }
+      ],
+      "crossViewportConvergencePass": 1,
+      "crossViewportFalsificationPass": 1,
+      "crossViewportPass": 2
+    }
+  },
+  "dependencies": {
+    "files": [
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-artifact-audit.js",
+        "sha256": "sha256:9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-capabilities.js",
+        "sha256": "sha256:e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-lowering.js",
+        "sha256": "sha256:2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-measurements.js",
+        "sha256": "sha256:2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-semantics.js",
+        "sha256": "sha256:c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-verification.js",
+        "sha256": "sha256:0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-geometry-adapter.js",
+        "sha256": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-layout-oracle.js",
+        "sha256": "sha256:cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-layout-relations.js",
+        "sha256": "sha256:86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-measurement-adapter.js",
+        "sha256": "sha256:24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/acceptance.js",
+        "sha256": "sha256:927dad30dd52755e987e52925beecb148c4171a6529744206a361ce09137eb02"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/artifact-locator.js",
+        "sha256": "sha256:145d8c3a814e46f7fa60a4a2e00cb1ab83bdc186b88e389f049dd3460e06a695"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/attribution.js",
+        "sha256": "sha256:baf512d070d9efaa009dc14f551c0bc22168989cdf244f307a3a68dea508264f"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/epistemic-map.js",
+        "sha256": "sha256:bf9a7de8147cdfd405e3f11f7edd7d4a73661a5a1efebdc2460b25df9d39f827"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/families.js",
+        "sha256": "sha256:57914dd601d02029e650e661a34c12ed1767c3470f6b6076deb5f31f7cc297f3"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/guards.js",
+        "sha256": "sha256:720a283ca3f2e4e954b39fbe707b584be555eb8450e554d873ebf26cec8b22b2"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/integrity-probe.js",
+        "sha256": "sha256:4da7fffc5fc4c71b9688c67213be037d1ca56f5c0b8972f8ac525af66c370699"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/loop.js",
+        "sha256": "sha256:1531fd738e40f2b2877022217739638b8fa30689842eb354aa5dd03f3b252d3c"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/oracle-adapter.js",
+        "sha256": "sha256:fbbe9917f294df7a53a2702289a06045acdbb26f1f51c4e2dafd26ca2e43c327"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/proposer-contract.js",
+        "sha256": "sha256:302ccefd09b64d90368f6529023fab572051a43820fbc067bbe9d639d07e5bc7"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/scope.js",
+        "sha256": "sha256:6276ba04c34fb84c5fd6df2babd857e77315def75adb6c5e01a93fbcaf75ca3c"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/acceptance.js",
+        "sha256": "sha256:d6b3501bf61bf86aef02f3aed4e4422b84e57337d36955e6762bc4e6046efade"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/evaluation.js",
+        "sha256": "sha256:90b474d40d56f9e11cccc2cd505fcfd42a09e01bf37470f7f7acea70c88b0124"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/loop.js",
+        "sha256": "sha256:58ee041603fd8e98bd01c0c56f2006fa05d64f8dcb8a2fde6e693f02f63b42cb"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/replay.js",
+        "sha256": "sha256:c74e8f3e2d493588a532db08309333a460743a5b3941349af86c4f0d2bfcb6d5"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/viewport-plan.js",
+        "sha256": "sha256:30dc92ea1893030ea101b29a346889bed1b95d894db7490f17a2d821dd320b72"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-2d/cases.mjs",
+        "sha256": "sha256:d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-2d/index.mjs",
+        "sha256": "sha256:d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2a/guard-views.mjs",
+        "sha256": "sha256:bd1242eb0bad4468a56148d7bd80bf14e38817fe999163c1dd2d958ea9c2cec6"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2a/matrix-cases.mjs",
+        "sha256": "sha256:bed282b0e6d68e911ebf1a8b8a41a738d6de7843c2860341edb0eb8508f2c2fa"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp1-cases.mjs",
+        "sha256": "sha256:c73a2bba96ce3d8a3152817f68d77ac5c8f746f5d0a61ab061e332bcbfe93a02"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp2-cases.mjs",
+        "sha256": "sha256:67eac9997f6511dbdcbfd2273ee9678deacf21b77185022c65ac768ea13aad6f"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp3-cases.mjs",
+        "sha256": "sha256:e1385edb69d1311638ed47f26159ce92fa341f553c42d8e0b29d2f032f49f91c"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp1.test.mjs",
+        "sha256": "sha256:988e2e81c85f430b2b14f6f8a2a53de05e5b3a5ae27527849b0b6f5e4f0a1ce9"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp2.test.mjs",
+        "sha256": "sha256:980e7cb05e478b1eadc16fb91c15da50be86752b3a6a614af008270c4c0df958"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp3.test.mjs",
+        "sha256": "sha256:083508eb2e2783fad9c01b4c119a47b8fede8e2f21d1c167b178143d69866ad2"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp4.test.mjs",
+        "sha256": "sha256:4ce7ce68018c017b90d6377401f5970efe7e34f2a6c8ffdcd8f8d4d322374f7a"
+      },
+      {
+        "path": "scripts/research/phase2b/archive.mjs",
+        "sha256": "sha256:60f0a7e367bb88a906b292afffee2a785f5202eedbd1993af42dbbc28d3ae145"
+      },
+      {
+        "path": "scripts/research/phase2b/cases.mjs",
+        "sha256": "sha256:1babf256ad4b6e15d61ad953a17d34412e1f6156f726f567b460b134e1d85899"
+      },
+      {
+        "path": "scripts/research/phase2b/run-cp4.mjs",
+        "sha256": "sha256:4d47f0a9452e62c59c6fa6cfe8fbcedda6dbf81e76171214fc4346d3bad0f921"
+      }
+    ],
+    "packages": [
+      "playwright"
+    ]
+  },
+  "environment": {
+    "arch": "x64",
+    "chromium": "153.0.8010.12",
+    "node": "v24.22.3",
+    "platform": "win32",
+    "playwright": "1.63.0"
+  },
+  "execution": {
+    "browserLaunches": 1,
+    "configLoaded": false,
+    "httpRequests": 0,
+    "llmRequests": 0,
+    "mode": "offline-scripted",
+    "networkGuard": "globalThis.fetch",
+    "proposerKinds": [
+      "injected"
+    ]
+  },
+  "historical": [
+    {
+      "availability": "unavailable",
+      "caseId": "U10",
+      "countedAsNegativePass": false,
+      "oracleCalls": 0,
+      "proposerCalls": 0,
+      "reason": "pre-revision-structured-result-missing",
+      "source": "docs/superpowers/specs/2026-11-27-ui-ir-phase2a-attributed-patch-loop-design.md#10.2"
+    }
+  ],
+  "negativeControls": {
+    "pass": 3,
+    "total": 3
+  },
+  "negatives": [
+    {
+      "caseId": "2B/cp3-explicit-write",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "narrow>wide",
+      "name": "explicit-write",
+      "oracleCalls": {
+        "loop": 2
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "run": {
+        "accepted": [],
+        "blocking": [
+          "semantic-engine-divergence"
+        ],
+        "caseId": "2B/cp3-explicit-write",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:62113013f03f6bb97aa93885d169c669c0b2b7ccc5e67084dfe120140336a451",
+        "finalJointPhi": [
+          -4,
+          -9,
+          -35,
+          1,
+          340955000
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.maxLu\"]",
+              "[\"narrow\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          },
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-bounds\",\"size.inline.minLu\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 340955000,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-bounds\",\"size.inline.maxLu\",\"a-range\",1]",
+                "status": "violated"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 4,
+            "residualLu6": 340955000,
+            "runtimeStatus": "violated",
+            "scopeNodes": [],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          }
+        ],
+        "gate": "no-patch-scope",
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:62113013f03f6bb97aa93885d169c669c0b2b7ccc5e67084dfe120140336a451",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -35,
+          1,
+          340955000
+        ],
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [],
+        "proposerCalls": 0,
+        "replay": null,
+        "status": "blocked",
+        "stopReason": "non-patchable:no-patch-scope",
+        "viewportEvaluations": 2
+      },
+      "scriptedProposerCalls": []
+    },
+    {
+      "caseId": "2B/cp3-frame-constraint-conflict",
+      "frameBindingDigest": "sha256:0613f7eb79eff8b98723f10013c7ca8d90123a56454990dce3beeb230d0df33b",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:11c161b0dba7998542e27a9d436c9489f7ae56ea306be415c83b8c2ac7f653f4"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:11c161b0dba7998542e27a9d436c9489f7ae56ea306be415c83b8c2ac7f653f4"
+        }
+      ],
+      "label": "narrow>wide",
+      "name": "frame-constraint-conflict",
+      "oracleCalls": {
+        "loop": 2
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "run": {
+        "accepted": [],
+        "blocking": [
+          "semantic-engine-divergence"
+        ],
+        "caseId": "2B/cp3-frame-constraint-conflict",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:e8461b9a59f7cf80c301f379c0fd659e7c941f269dc0b3bf9b7f8003596090fb",
+          "wide": "sha256:8617eba6157b384575d5f40e58fd6cc47ab619bede06aedbcce715ad4683c020"
+        },
+        "finalFingerprint": "sha256:6035c8cdf87bf2dcf9a2238dce71d3d514439ff9303021cc4a6054f21116dd0b",
+        "finalJointPhi": [
+          -4,
+          -9,
+          -35,
+          1,
+          267955000
+        ],
+        "finalSummaries": [
+          {
+            "Pc": [
+              "[\"narrow\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"a\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"narrow\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"narrow\",\"root\",\"containment\",\"#2\"]",
+              "[\"narrow\",\"root\",\"containment\",null]",
+              "[\"narrow\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"narrow\",\"root\",\"overflow\",\"#2\"]",
+              "[\"narrow\",\"root\",\"overflow\",null]",
+              "[\"narrow\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+              "[\"narrow\",\"root\",\"size-bounds\",\"size.inline.maxLu\"]",
+              "[\"narrow\",\"root\",\"size-bounds\",\"size.inline.minLu\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"narrow\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-bounds\",\"size.inline.minLu\",\"root-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"narrow\",\"candidate-a\",\"root\",\"size-bounds\",\"size.inline.maxLu\",\"root-range\",1]",
+                "status": "pass"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 5,
+            "residualLu6": 0,
+            "runtimeStatus": "pass",
+            "scopeNodes": [],
+            "stage": "pass",
+            "terminal": null,
+            "violationCount": 0
+          },
+          {
+            "Pc": [
+              "[\"wide\",\"a\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"a\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"a\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"b\",\"alignment\",\"position.block\"]",
+              "[\"wide\",\"b\",\"ordered\",\"position.inline\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"b\",\"size-policy\",\"size.inline\"]",
+              "[\"wide\",\"root\",\"containment\",\"#2\"]",
+              "[\"wide\",\"root\",\"containment\",null]",
+              "[\"wide\",\"root\",\"gap\",\"gap.a.b\"]",
+              "[\"wide\",\"root\",\"overflow\",\"#2\"]",
+              "[\"wide\",\"root\",\"overflow\",null]",
+              "[\"wide\",\"root\",\"overlap\",\"overlap.a\\u0000b\"]",
+              "[\"wide\",\"root\",\"size-bounds\",\"size.inline.minLu\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.block\"]",
+              "[\"wide\",\"root\",\"size-policy\",\"size.inline\"]"
+            ],
+            "Pi": [],
+            "assertions": [
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"ordered\",\"position.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"gap\",\"gap.a.b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"alignment\",\"position.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"a\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.inline\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"b\",\"size-policy\",\"size.block\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overlap\",\"overlap.a\\u0000b\",null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"overflow\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"containment\",null,null,2]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 0,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-bounds\",\"size.inline.minLu\",\"root-range\",1]",
+                "status": "pass"
+              },
+              {
+                "excessLu6": 267955000,
+                "key": "[\"wide\",\"candidate-a\",\"root\",\"size-bounds\",\"size.inline.maxLu\",\"root-range\",1]",
+                "status": "violated"
+              }
+            ],
+            "availability": "available",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 4,
+            "residualLu6": 267955000,
+            "runtimeStatus": "violated",
+            "scopeNodes": [],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          }
+        ],
+        "gate": "no-patch-scope",
+        "initialArtifactDigests": {
+          "narrow": "sha256:e8461b9a59f7cf80c301f379c0fd659e7c941f269dc0b3bf9b7f8003596090fb",
+          "wide": "sha256:8617eba6157b384575d5f40e58fd6cc47ab619bede06aedbcce715ad4683c020"
+        },
+        "initialFingerprint": "sha256:6035c8cdf87bf2dcf9a2238dce71d3d514439ff9303021cc4a6054f21116dd0b",
+        "initialJointPhi": [
+          -4,
+          -9,
+          -35,
+          1,
+          267955000
+        ],
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [],
+        "proposerCalls": 0,
+        "replay": null,
+        "status": "blocked",
+        "stopReason": "non-patchable:no-patch-scope",
+        "viewportEvaluations": 2
+      },
+      "scriptedProposerCalls": []
+    },
+    {
+      "caseId": "2B/cp3-missing-evidence",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "frameBindings": [
+        {
+          "environmentId": "narrow",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 288,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        },
+        {
+          "environmentId": "wide",
+          "kind": "viewport-frame",
+          "patchable": false,
+          "path": "candidate-a/root/size.inline.value.valueLu",
+          "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+          "rootInlineLu": 768,
+          "sourceViewDigest": "sha256:2773dfb11ae7a955f204004a7cf56f4907bd63f0a309d771c83eded8d00e9758"
+        }
+      ],
+      "label": "narrow>wide",
+      "name": "missing-evidence",
+      "oracleCalls": {
+        "loop": 2
+      },
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "plan": {
+        "digest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "environments": [
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "narrow",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 320
+            }
+          },
+          {
+            "adapterVersion": "layout-phase1-v1",
+            "dpr": 1,
+            "id": "wide",
+            "pixelsPerLu": 1,
+            "scaleSource": "logical-identity",
+            "target": "web",
+            "targetUnit": "css-px",
+            "typographyProfile": {
+              "digest": "sha256:mono-system",
+              "id": "mono",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            },
+            "viewportLu": {
+              "block": 800,
+              "inline": 800
+            }
+          }
+        ],
+        "frame": {
+          "candidateId": "candidate-a",
+          "insetInlineEndLu": 16,
+          "insetInlineStartLu": 16,
+          "kind": "viewport-frame",
+          "nodeId": "root"
+        },
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66",
+        "toleranceProfile": {
+          "id": "independent-phase1-calibration-v1",
+          "maxToleranceLuByRelation": {
+            "alignment": 0.5,
+            "anchor": 0.5,
+            "aspect-ratio": 0.5,
+            "cell-assignment": 0.5,
+            "containment": 3,
+            "content-extent": 3,
+            "gap": 0.5,
+            "grid-row-sizing": 0.5,
+            "layer-order": 0.5,
+            "ordered": 0.5,
+            "overflow": 3,
+            "overlap": 0.5,
+            "responsive-selection": 0.5,
+            "scroll-viewport": 3,
+            "size-bounds": 0.5,
+            "size-policy": 0.5,
+            "track-equality": 0.5
+          }
+        },
+        "version": "ViewportPlanV1"
+      },
+      "run": {
+        "accepted": [],
+        "blocking": [
+          "narrow",
+          "wide"
+        ],
+        "caseId": "2B/cp3-missing-evidence",
+        "failure": null,
+        "finalArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "finalFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "finalJointPhi": null,
+        "finalSummaries": [
+          {
+            "Pc": [],
+            "Pi": [],
+            "assertions": [],
+            "availability": "unavailable",
+            "candidateId": "candidate-a",
+            "environmentId": "narrow",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 4,
+            "residualLu6": 0,
+            "runtimeStatus": "unavailable",
+            "scopeNodes": [],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          },
+          {
+            "Pc": [],
+            "Pi": [],
+            "assertions": [],
+            "availability": "unavailable",
+            "candidateId": "candidate-a",
+            "environmentId": "wide",
+            "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+            "rank": 4,
+            "residualLu6": 0,
+            "runtimeStatus": "unavailable",
+            "scopeNodes": [],
+            "stage": "runtime",
+            "terminal": null,
+            "violationCount": 1
+          }
+        ],
+        "gate": "baseline-unavailable",
+        "initialArtifactDigests": {
+          "narrow": "sha256:ccfbdec33d3c0cd5f406f7fccbd2b3d9f526114b58d28e7a9756db69da2c85cf",
+          "wide": "sha256:e34c00de9d3da38f36cc19dd8dff79971748442638454af128b61193ca10ebc3"
+        },
+        "initialFingerprint": "sha256:407eb0cac7d11f9716f2f86abdb0e09ed1f4da71c5a38929a41f02786a449998",
+        "initialJointPhi": null,
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "partialRun": null,
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "proposals": [],
+        "proposerCalls": 0,
+        "replay": null,
+        "status": "blocked",
+        "stopReason": "non-patchable:evidence-unavailable",
+        "viewportEvaluations": 2
+      },
+      "scriptedProposerCalls": []
+    }
+  ],
+  "orderInvariance": {
+    "caseId": "2B/C-L2a-swap",
+    "finalFingerprintEqual": true,
+    "initialArtifactDigestsEqual": true,
+    "initialFingerprintEqual": true,
+    "initialJointPhiEqual": true,
+    "orders": [
+      "narrow>wide",
+      "wide>narrow"
+    ],
+    "planDigestsDiffer": true,
+    "proposalDigestEqual": true,
+    "regressionsEqual": true
+  },
+  "packageVersions": {
+    "playwright": "1.63.0"
+  },
+  "partB": {
+    "attachments": {},
+    "hookCalls": [
+      {
+        "environmentId": "narrow",
+        "geometryFrozen": true,
+        "probe": "dual-viewport",
+        "returned": null
+      },
+      {
+        "environmentId": "wide",
+        "geometryFrozen": true,
+        "probe": "dual-viewport",
+        "returned": null
+      },
+      {
+        "environmentId": "wide",
+        "geometryFrozen": true,
+        "probe": "single-viewport",
+        "returned": null
+      }
+    ],
+    "oracleCalls": 3,
+    "probes": [
+      {
+        "code": null,
+        "ok": true,
+        "oracleCalls": 2,
+        "order": [
+          "narrow",
+          "wide"
+        ],
+        "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+        "probe": "dual-viewport"
+      },
+      {
+        "code": null,
+        "ok": true,
+        "oracleCalls": 1,
+        "order": [
+          "wide"
+        ],
+        "planDigest": "sha256:d6984fba45309196b27f00a70e668260fe813303ecb2c8891e81db6e5ddb2a42",
+        "probe": "single-viewport"
+      }
+    ],
+    "slots": [
+      {
+        "caseId": "2B/P-dual-fit",
+        "environmentId": "narrow",
+        "instanceVisual": null,
+        "probe": "dual-viewport",
+        "stage": "pass",
+        "visual": null
+      },
+      {
+        "caseId": "2B/P-dual-fit",
+        "environmentId": "wide",
+        "instanceVisual": null,
+        "probe": "dual-viewport",
+        "stage": "runtime",
+        "visual": null
+      },
+      {
+        "caseId": "2B/P-dual-fit",
+        "environmentId": "wide",
+        "instanceVisual": null,
+        "probe": "single-viewport",
+        "stage": "runtime",
+        "visual": null
+      }
+    ]
+  },
+  "schema": "ui-ir-phase2b-cp4-experiment/v1"
+}
