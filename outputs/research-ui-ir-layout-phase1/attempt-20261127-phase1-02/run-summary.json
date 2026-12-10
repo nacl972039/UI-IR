@@ -1,0 +1,810 @@
+{
+  "version": "uiir.layout.phase1.run-summary.v1",
+  "counts": {
+    "primary": 26,
+    "matched": 26,
+    "positive": 10,
+    "positivePass": 10,
+    "negative": 16,
+    "negativeMatched": 16,
+    "nativeStatic": 15,
+    "nativeArtifactPass": 15,
+    "nativeRuntimeUnavailable": 15
+  },
+  "primary": [
+    {
+      "caseId": "P1",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:ed745c16c20da7fe8328d1fe1f810eeadbb64a060126739e97121070014c62c4",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P2",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:96d2e1518e1ff2139f6a4c843fadcaf20a5d76d01c1506b9623cba99121a6c7d",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P3a",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:38480c9d23dd61fa35aafa957b3137dcd7bcef36152df3fb1b5d21490cf531da",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P3b",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:96f4f47cb1ae994e4537a383c7238d0ab493ca126f3f267479ac2a3568e73c9b",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P4",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:77d383230cb35d20636c1e269e7afbc3578dd41b651f6355a16113aa4b090ea3",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P5",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:5cd77959f72e9360503612d57f0d41f66c136f123999f64dc3253b986191520b",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P6",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:0e8860656f042dc737b96d78ad5e54062a66cbfde752ecc988a015eb4decef14",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P7",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320",
+        "web-400",
+        "web-800"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:d6c9b0fa39e0e3c32e308c2bd39043c194e38d53a55412218932448954876176",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320",
+          "web-400",
+          "web-800"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P8",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:609d6ea034fc5cfd5fd8e83f65d94ae511b43bc6b4a9c45b128dab20e858964d",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "P9",
+      "expected": "pass",
+      "actual": "pass",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320",
+        "web-480"
+      ],
+      "runtime": "pass",
+      "inputSha256": "sha256:c1e27caae27a814307d573f77679772b3635a7446f273983a2010ffac3ed971f",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320",
+          "web-480"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N1",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "expectedStage": "preflight",
+      "stage": "preflight",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:2446bf0f9d0097536f36db6c08c4add4b632c85453d3a180d71c01b38fc23eab",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N2",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "expectedStage": "preflight",
+      "stage": "preflight",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:47bf4b89d884fe1b93cf94e8318cc955ffd9c6784088672962ed92f23d63a246",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N3",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "expectedStage": "preflight",
+      "stage": "preflight",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:e4ac506d56c3de75e1db4ba37dde69f147e3c55505f8495a0b7a5be024fb2032",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N4",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "expectedStage": "grounded",
+      "stage": "grounded",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:79971404bd07854b715341899e177ec20799e18d0fb40efc2fb0cb6e39004c26",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N5a",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "expectedStage": "preflight",
+      "stage": "preflight",
+      "environmentIds": [
+        "web-400"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:ec245394822cae1d902378514ff323ab8db13db66c1f6d3185ca2fb063694356",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N5b",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "expectedStage": "preflight",
+      "stage": "preflight",
+      "environmentIds": [
+        "web-400"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N6",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "expectedStage": "declaration",
+      "stage": "declaration",
+      "environmentIds": [
+        "swiftui-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:723b38bb3df2a891aff4567757b29e47e36da8cdec2e6f8ab62ad990ae938f97",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N7a",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "expectedStage": "declaration",
+      "stage": "declaration",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:11079f7b3be3872242e023b582c6c4547f20d33fe4f8ffa9cfa71e0c3dfc95fe",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N7b",
+      "expected": "violated",
+      "actual": "violated",
+      "expectedStage": "artifact",
+      "stage": "artifact",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:0b10fe52e9bddaffbdb827ad94408a49d8e75523b6392f0a9f960ae7c1c38726",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N7c",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "expectedStage": "declaration",
+      "stage": "declaration",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:40ec2fff1027533621649d7ccef81379ada7d70fe7495b28f998268197d9cafd",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N8",
+      "expected": "violated",
+      "actual": "violated",
+      "expectedStage": "artifact",
+      "stage": "artifact",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:28e56f58c0bde2088fd4610df4701e46e3981598a1f4b15eb4c686fa99054818",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N9a",
+      "expected": "degraded-verified",
+      "actual": "degraded-verified",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "degraded-verified",
+      "inputSha256": "sha256:365d02ae383d05b73bfa1b2c0e3cbda2ff957d22d8fe7275c7df3a9339748d5a",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N9b",
+      "expected": "violated",
+      "actual": "violated",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "violated",
+      "inputSha256": "sha256:0ddea9c95d219c1bfcfe9fea1ea110d351746a85bea0f352c45cc2ebe301b26e",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0,
+        "injectedFault": {
+          "kind": "controlled-runtime-dom-drift",
+          "nodeId": "a",
+          "field": "size.inline",
+          "css": "flex:0 0 57px"
+        }
+      }
+    },
+    {
+      "caseId": "N9c",
+      "expected": "violated",
+      "actual": "violated",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "violated",
+      "inputSha256": "sha256:c110861cf3f0b903dbcde5059b2ec703427f2318d5a0b5d3a2e9e51cd95919c6",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0,
+        "injectedFault": {
+          "kind": "controlled-runtime-dom-drift",
+          "nodeId": "a",
+          "field": "size.inline",
+          "css": "flex:0 0 57px"
+        }
+      }
+    },
+    {
+      "caseId": "N10a",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "expectedStage": "grounded",
+      "stage": "grounded",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:99e5d8c765ea20bd71af4c934356a3f5fd394213fd826aaf05cac12a0080fa46",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "N10b",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "expectedStage": "runtime",
+      "stage": "runtime",
+      "environmentIds": [
+        "web-320"
+      ],
+      "runtime": "unavailable",
+      "inputSha256": "sha256:c93a3ba9d00cfdd2944d9588c2d9a7219672cbed9b5d283d108910faa21c4dc2",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    }
+  ],
+  "nativeSupplement": [
+    {
+      "caseId": "compose-linear",
+      "target": "compose",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-overlay",
+      "target": "compose",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-uniformgrid",
+      "target": "compose",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-box",
+      "target": "compose",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-degraded",
+      "target": "compose",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-linear",
+      "target": "swiftui",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-overlay",
+      "target": "swiftui",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-uniformgrid",
+      "target": "swiftui",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-box",
+      "target": "swiftui",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-degraded",
+      "target": "swiftui",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-linear",
+      "target": "flutter",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-overlay",
+      "target": "flutter",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-uniformgrid",
+      "target": "flutter",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-box",
+      "target": "flutter",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-degraded",
+      "target": "flutter",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    }
+  ],
+  "hostedRequests": 0,
+  "nativeRuntimeEvidence": "unavailable",
+  "evidenceScope": "Controlled synthetic layouts, certified source subset, Chromium Web geometry only."
+}

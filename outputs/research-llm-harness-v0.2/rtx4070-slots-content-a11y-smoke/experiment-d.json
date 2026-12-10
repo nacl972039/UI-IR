@@ -1,0 +1,1713 @@
+{
+  "version": "0.2",
+  "kind": "ui-ir-llm-harness-experiment",
+  "experimentManifest": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-batch-manifest",
+    "experimentId": "llm-uiir-harness-v0.2",
+    "caseId": null,
+    "group": "D",
+    "model": {
+      "name": "qwen2.5-coder:7b",
+      "quantization": "Q4_K_M",
+      "backend": "ollama-cuda",
+      "contextLength": 8192,
+      "temperature": 0,
+      "seed": 7
+    },
+    "provider": {
+      "name": "ollama",
+      "baseURL": "http://127.0.0.1:11434/v1"
+    },
+    "promptDigest": null,
+    "inputDigest": null,
+    "proposalDigest": null,
+    "finalProposalDigest": null,
+    "target": "web",
+    "projectorVersion": "existing-ui-ir-projector",
+    "validatorVersion": "existing-ui-ir-validator",
+    "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+    "environment": {
+      "hostRole": "controller-and-inference",
+      "hostId": "rtx-4070-local-smoke",
+      "os": "win32",
+      "arch": "x64",
+      "nodeVersion": "v24.21.0",
+      "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+      "inferenceBackend": "ollama-cuda",
+      "hardwareProfile": {
+        "cpu": "AMD Ryzen 5 5600XT",
+        "ramGb": 32,
+        "gpu": "RTX 4070",
+        "vramGb": 12
+      }
+    },
+    "seed": 7,
+    "temperature": 0,
+    "contextLength": 8192,
+    "caseIds": [
+      "interactive-form.web.baseline"
+    ],
+    "caseCount": 1,
+    "fixedVariables": {
+      "target": "web",
+      "projector": "existing-ui-ir-projector",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+    }
+  },
+  "protocol": {
+    "version": "0.2",
+    "group": "D",
+    "fixedVariables": {
+      "target": "web",
+      "projector": "existing-ui-ir-projector",
+      "runtimeWorkflow": "existing-ui-ir-runtime-evidence",
+      "promptPolicy": "fixed-ui-ir-harness-v0.2-slots-content-a11y"
+    },
+    "repairLoop": true,
+    "benchmark": "ui-ir-web-research-v1",
+    "caseCount": 1
+  },
+  "runs": [
+    {
+      "version": "0.2",
+      "kind": "ui-ir-llm-harness-run",
+      "status": "rejected",
+      "input": {
+        "prompt": "Reconstruct the interactive-form interface (baseline). Preserve the requested UI structure, content, assets, reusable slots, state, events, transitions, bindings, and accessibility semantics. Return a UI-IR JSON proposal rather than platform-specific code.",
+        "expectedChannels": [
+          "structure",
+          "content",
+          "state",
+          "events",
+          "transitions",
+          "bindings"
+        ],
+        "benchmarkCaseId": "interactive-form.web.baseline",
+        "provenance": {
+          "sourceTool": "ui-ir-harness-runner",
+          "sourceFormat": "ui-ir-dataset-manifest",
+          "sourceId": "synthetic:web:interactive-form:baseline"
+        }
+      },
+      "model": {
+        "name": "qwen2.5-coder:7b",
+        "quantization": "Q4_K_M",
+        "backend": "ollama-cuda",
+        "contextLength": 8192,
+        "temperature": 0,
+        "seed": 7
+      },
+      "proposal": {
+        "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"input-focused\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+        "parsed": {
+          "screen": {
+            "id": "root",
+            "children": [
+              {
+                "id": "form-container",
+                "type": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "type": "text",
+                    "text": "Interactive Form"
+                  },
+                  {
+                    "id": "input-field",
+                    "type": "input",
+                    "props": {
+                      "placeholder": "Enter your name"
+                    },
+                    "accessibility": {
+                      "aria-label": "Name input field"
+                    }
+                  },
+                  {
+                    "id": "submit-button",
+                    "type": "button",
+                    "text": "Submit",
+                    "accessibility": {
+                      "aria-label": "Submit button"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "states": [
+            {
+              "id": "default",
+              "initial": true,
+              "children": [
+                {
+                  "id": "input-focused",
+                  "children": [
+                    {
+                      "id": "input-focused-state",
+                      "props": {
+                        "border": "1px solid blue"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "events": [
+            {
+              "id": "input-focus",
+              "type": "focus",
+              "target": "input-field"
+            },
+            {
+              "id": "input-blur",
+              "type": "blur",
+              "target": "input-field"
+            },
+            {
+              "id": "submit-click",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "input-focus-transition",
+              "from": "default",
+              "to": "input-focused",
+              "on": "input-focus"
+            },
+            {
+              "id": "input-blur-transition",
+              "from": "input-focused",
+              "to": "default",
+              "on": "input-blur"
+            },
+            {
+              "id": "submit-click-transition",
+              "from": "default",
+              "to": "default",
+              "on": "submit-click",
+              "actions": [
+                {
+                  "type": "log",
+                  "message": "Form submitted"
+                }
+              ]
+            }
+          ],
+          "bindings": [
+            {
+              "id": "input-value-binding",
+              "source": "input-field",
+              "target": "input-value"
+            }
+          ],
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.png"
+            }
+          ]
+        },
+        "normalized": {
+          "version": "0.1",
+          "kind": "ui-ir",
+          "name": "root",
+          "sourceUiMdPath": "UI.md",
+          "primitives": [
+            "Screen",
+            "Container",
+            "Component",
+            "Token",
+            "Asset",
+            "Content",
+            "State",
+            "Event",
+            "Transition",
+            "Binding"
+          ],
+          "tokens": {},
+          "screen": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "layout": {
+              "gap": "md"
+            },
+            "props": {},
+            "children": [
+              {
+                "id": "form-container",
+                "kind": "Component",
+                "legacyType": "container",
+                "component": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "kind": "Component",
+                    "legacyType": "text",
+                    "component": "text",
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "id": "input-field",
+                    "kind": "Component",
+                    "legacyType": "input",
+                    "component": "input",
+                    "props": {
+                      "placeholder": "Enter your name"
+                    },
+                    "children": [],
+                    "accessibility": {
+                      "aria-label": "Name input field"
+                    }
+                  },
+                  {
+                    "id": "submit-button",
+                    "kind": "Component",
+                    "legacyType": "button",
+                    "component": "button",
+                    "props": {},
+                    "children": [],
+                    "accessibility": {
+                      "aria-label": "Submit button"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.png"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "initial": true,
+              "children": [
+                {
+                  "id": "input-focused",
+                  "children": [
+                    {
+                      "id": "input-focused-state",
+                      "props": {
+                        "border": "1px solid blue"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "events": [
+            {
+              "id": "input-focus",
+              "type": "focus",
+              "target": "input-field"
+            },
+            {
+              "id": "input-blur",
+              "type": "blur",
+              "target": "input-field"
+            },
+            {
+              "id": "submit-click",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "input-focus-transition",
+              "from": "default",
+              "to": "input-focused",
+              "on": "input-focus"
+            },
+            {
+              "id": "input-blur-transition",
+              "from": "input-focused",
+              "to": "default",
+              "on": "input-blur"
+            },
+            {
+              "id": "submit-click-transition",
+              "from": "default",
+              "to": "default",
+              "on": "submit-click",
+              "actions": [
+                {
+                  "type": "log",
+                  "message": "Form submitted"
+                }
+              ]
+            }
+          ],
+          "bindings": [
+            {
+              "id": "input-value-binding",
+              "source": "input-field",
+              "target": "input-value"
+            }
+          ],
+          "provenance": {
+            "sourceTool": "importer",
+            "sourceFormat": "UI.md",
+            "normalizedBy": "importUiIrDocument"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": []
+          },
+          "capabilities": {},
+          "extensions": {
+            "importedFrom": {
+              "source": "ui-json",
+              "format": "ui-json"
+            }
+          }
+        },
+        "structural": {
+          "valid": true,
+          "issues": [],
+          "ignoredPaths": [],
+          "inputKind": "source-document",
+          "promotedChannels": [],
+          "promotedRecords": []
+        },
+        "semantic": {
+          "valid": false,
+          "expectedChannels": [
+            "structure",
+            "content",
+            "state",
+            "events",
+            "transitions",
+            "bindings"
+          ],
+          "presentChannels": [
+            "structure",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "declaredChannels": [
+            "structure",
+            "content",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "derivedChannels": [],
+          "missingChannels": [],
+          "semanticChannelCompleteness": 1,
+          "semanticValidity": 0,
+          "semanticConflictCount": 2,
+          "conflicts": [
+            {
+              "kind": "transition-reference",
+              "path": "transitions.input-focus-transition.to",
+              "reason": "transition references a missing state: input-focused"
+            },
+            {
+              "kind": "transition-reference",
+              "path": "transitions.input-blur-transition.from",
+              "reason": "transition references a missing state: input-focused"
+            }
+          ],
+          "clarificationRecords": [],
+          "issues": [
+            {
+              "path": "transitions.input-focus-transition.to",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            },
+            {
+              "path": "transitions.input-blur-transition.from",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            }
+          ]
+        }
+      },
+      "finalProposal": {
+        "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+        "parsed": {
+          "screen": {
+            "id": "root",
+            "children": [
+              {
+                "id": "form-container",
+                "type": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "type": "text",
+                    "text": "Interactive Form"
+                  },
+                  {
+                    "id": "input-field",
+                    "type": "input",
+                    "props": {
+                      "placeholder": "Enter your name"
+                    },
+                    "accessibility": {
+                      "aria-label": "Name input field"
+                    }
+                  },
+                  {
+                    "id": "submit-button",
+                    "type": "button",
+                    "text": "Submit",
+                    "accessibility": {
+                      "aria-label": "Submit button"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "states": [
+            {
+              "id": "default",
+              "initial": true,
+              "children": [
+                {
+                  "id": "input-focused",
+                  "children": [
+                    {
+                      "id": "input-focused-state",
+                      "props": {
+                        "border": "1px solid blue"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "events": [
+            {
+              "id": "input-focus",
+              "type": "focus",
+              "target": "input-field"
+            },
+            {
+              "id": "input-blur",
+              "type": "blur",
+              "target": "input-field"
+            },
+            {
+              "id": "submit-click",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "input-focus-transition",
+              "from": "default",
+              "to": "input-focused",
+              "on": "input-focus"
+            },
+            {
+              "id": "input-blur-transition",
+              "from": "default",
+              "to": "default",
+              "on": "input-blur"
+            },
+            {
+              "id": "submit-click-transition",
+              "from": "default",
+              "to": "default",
+              "on": "submit-click",
+              "actions": [
+                {
+                  "type": "log",
+                  "message": "Form submitted"
+                }
+              ]
+            }
+          ],
+          "bindings": [
+            {
+              "id": "input-value-binding",
+              "source": "input-field",
+              "target": "input-value"
+            }
+          ],
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.png"
+            }
+          ]
+        },
+        "normalized": {
+          "version": "0.1",
+          "kind": "ui-ir",
+          "name": "root",
+          "sourceUiMdPath": "UI.md",
+          "primitives": [
+            "Screen",
+            "Container",
+            "Component",
+            "Token",
+            "Asset",
+            "Content",
+            "State",
+            "Event",
+            "Transition",
+            "Binding"
+          ],
+          "tokens": {},
+          "screen": {
+            "id": "root",
+            "kind": "Screen",
+            "legacyType": "List",
+            "layout": {
+              "gap": "md"
+            },
+            "props": {},
+            "children": [
+              {
+                "id": "form-container",
+                "kind": "Component",
+                "legacyType": "container",
+                "component": "container",
+                "props": {
+                  "layout": "vertical"
+                },
+                "children": [
+                  {
+                    "id": "form-title",
+                    "kind": "Component",
+                    "legacyType": "text",
+                    "component": "text",
+                    "props": {},
+                    "children": []
+                  },
+                  {
+                    "id": "input-field",
+                    "kind": "Component",
+                    "legacyType": "input",
+                    "component": "input",
+                    "props": {
+                      "placeholder": "Enter your name"
+                    },
+                    "children": [],
+                    "accessibility": {
+                      "aria-label": "Name input field"
+                    }
+                  },
+                  {
+                    "id": "submit-button",
+                    "kind": "Component",
+                    "legacyType": "button",
+                    "component": "button",
+                    "props": {},
+                    "children": [],
+                    "accessibility": {
+                      "aria-label": "Submit button"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "intent": {
+            "goal": null,
+            "constraints": []
+          },
+          "assets": [
+            {
+              "id": "form-background",
+              "type": "image",
+              "src": "form-background.png"
+            }
+          ],
+          "states": [
+            {
+              "id": "default",
+              "initial": true,
+              "children": [
+                {
+                  "id": "input-focused",
+                  "children": [
+                    {
+                      "id": "input-focused-state",
+                      "props": {
+                        "border": "1px solid blue"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "events": [
+            {
+              "id": "input-focus",
+              "type": "focus",
+              "target": "input-field"
+            },
+            {
+              "id": "input-blur",
+              "type": "blur",
+              "target": "input-field"
+            },
+            {
+              "id": "submit-click",
+              "type": "click",
+              "target": "submit-button"
+            }
+          ],
+          "transitions": [
+            {
+              "id": "input-focus-transition",
+              "from": "default",
+              "to": "input-focused",
+              "on": "input-focus"
+            },
+            {
+              "id": "input-blur-transition",
+              "from": "default",
+              "to": "default",
+              "on": "input-blur"
+            },
+            {
+              "id": "submit-click-transition",
+              "from": "default",
+              "to": "default",
+              "on": "submit-click",
+              "actions": [
+                {
+                  "type": "log",
+                  "message": "Form submitted"
+                }
+              ]
+            }
+          ],
+          "bindings": [
+            {
+              "id": "input-value-binding",
+              "source": "input-field",
+              "target": "input-value"
+            }
+          ],
+          "provenance": {
+            "sourceTool": "importer",
+            "sourceFormat": "UI.md",
+            "normalizedBy": "importUiIrDocument"
+          },
+          "lossBudget": {
+            "allowed": [],
+            "records": []
+          },
+          "capabilities": {},
+          "extensions": {
+            "importedFrom": {
+              "source": "ui-json",
+              "format": "ui-json"
+            }
+          }
+        },
+        "structural": {
+          "valid": true,
+          "issues": [],
+          "ignoredPaths": [],
+          "inputKind": "source-document",
+          "promotedChannels": [],
+          "promotedRecords": []
+        },
+        "semantic": {
+          "valid": false,
+          "expectedChannels": [
+            "structure",
+            "content",
+            "state",
+            "events",
+            "transitions",
+            "bindings"
+          ],
+          "presentChannels": [
+            "structure",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "declaredChannels": [
+            "structure",
+            "content",
+            "assets",
+            "state",
+            "events",
+            "transitions",
+            "bindings",
+            "accessibility"
+          ],
+          "derivedChannels": [],
+          "missingChannels": [],
+          "semanticChannelCompleteness": 1,
+          "semanticValidity": 0,
+          "semanticConflictCount": 1,
+          "conflicts": [
+            {
+              "kind": "transition-reference",
+              "path": "transitions.input-focus-transition.to",
+              "reason": "transition references a missing state: input-focused"
+            }
+          ],
+          "clarificationRecords": [],
+          "issues": [
+            {
+              "path": "transitions.input-focus-transition.to",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            }
+          ]
+        }
+      },
+      "clarificationRecords": [],
+      "repairAttempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+          "validation": {
+            "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+            "parsed": {
+              "screen": {
+                "id": "root",
+                "children": [
+                  {
+                    "id": "form-container",
+                    "type": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "type": "text",
+                        "text": "Interactive Form"
+                      },
+                      {
+                        "id": "input-field",
+                        "type": "input",
+                        "props": {
+                          "placeholder": "Enter your name"
+                        },
+                        "accessibility": {
+                          "aria-label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "type": "button",
+                        "text": "Submit",
+                        "accessibility": {
+                          "aria-label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "states": [
+                {
+                  "id": "default",
+                  "initial": true,
+                  "children": [
+                    {
+                      "id": "input-focused",
+                      "children": [
+                        {
+                          "id": "input-focused-state",
+                          "props": {
+                            "border": "1px solid blue"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "id": "input-focus",
+                  "type": "focus",
+                  "target": "input-field"
+                },
+                {
+                  "id": "input-blur",
+                  "type": "blur",
+                  "target": "input-field"
+                },
+                {
+                  "id": "submit-click",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "input-focus-transition",
+                  "from": "default",
+                  "to": "input-focused",
+                  "on": "input-focus"
+                },
+                {
+                  "id": "input-blur-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "input-blur"
+                },
+                {
+                  "id": "submit-click-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "submit-click",
+                  "actions": [
+                    {
+                      "type": "log",
+                      "message": "Form submitted"
+                    }
+                  ]
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "input-value-binding",
+                  "source": "input-field",
+                  "target": "input-value"
+                }
+              ],
+              "assets": [
+                {
+                  "id": "form-background",
+                  "type": "image",
+                  "src": "form-background.png"
+                }
+              ]
+            },
+            "normalized": {
+              "version": "0.1",
+              "kind": "ui-ir",
+              "name": "root",
+              "sourceUiMdPath": "UI.md",
+              "primitives": [
+                "Screen",
+                "Container",
+                "Component",
+                "Token",
+                "Asset",
+                "Content",
+                "State",
+                "Event",
+                "Transition",
+                "Binding"
+              ],
+              "tokens": {},
+              "screen": {
+                "id": "root",
+                "kind": "Screen",
+                "legacyType": "List",
+                "layout": {
+                  "gap": "md"
+                },
+                "props": {},
+                "children": [
+                  {
+                    "id": "form-container",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "component": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "kind": "Component",
+                        "legacyType": "text",
+                        "component": "text",
+                        "props": {},
+                        "children": []
+                      },
+                      {
+                        "id": "input-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "placeholder": "Enter your name"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "aria-label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "kind": "Component",
+                        "legacyType": "button",
+                        "component": "button",
+                        "props": {},
+                        "children": [],
+                        "accessibility": {
+                          "aria-label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "intent": {
+                "goal": null,
+                "constraints": []
+              },
+              "assets": [
+                {
+                  "id": "form-background",
+                  "type": "image",
+                  "src": "form-background.png"
+                }
+              ],
+              "states": [
+                {
+                  "id": "default",
+                  "initial": true,
+                  "children": [
+                    {
+                      "id": "input-focused",
+                      "children": [
+                        {
+                          "id": "input-focused-state",
+                          "props": {
+                            "border": "1px solid blue"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "id": "input-focus",
+                  "type": "focus",
+                  "target": "input-field"
+                },
+                {
+                  "id": "input-blur",
+                  "type": "blur",
+                  "target": "input-field"
+                },
+                {
+                  "id": "submit-click",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "input-focus-transition",
+                  "from": "default",
+                  "to": "input-focused",
+                  "on": "input-focus"
+                },
+                {
+                  "id": "input-blur-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "input-blur"
+                },
+                {
+                  "id": "submit-click-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "submit-click",
+                  "actions": [
+                    {
+                      "type": "log",
+                      "message": "Form submitted"
+                    }
+                  ]
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "input-value-binding",
+                  "source": "input-field",
+                  "target": "input-value"
+                }
+              ],
+              "provenance": {
+                "sourceTool": "importer",
+                "sourceFormat": "UI.md",
+                "normalizedBy": "importUiIrDocument"
+              },
+              "lossBudget": {
+                "allowed": [],
+                "records": []
+              },
+              "capabilities": {},
+              "extensions": {
+                "importedFrom": {
+                  "source": "ui-json",
+                  "format": "ui-json"
+                }
+              }
+            },
+            "structural": {
+              "valid": true,
+              "issues": [],
+              "ignoredPaths": [],
+              "inputKind": "source-document",
+              "promotedChannels": [],
+              "promotedRecords": []
+            },
+            "semantic": {
+              "valid": false,
+              "expectedChannels": [
+                "structure",
+                "content",
+                "state",
+                "events",
+                "transitions",
+                "bindings"
+              ],
+              "presentChannels": [
+                "structure",
+                "assets",
+                "state",
+                "events",
+                "transitions",
+                "bindings",
+                "accessibility"
+              ],
+              "declaredChannels": [
+                "structure",
+                "content",
+                "assets",
+                "state",
+                "events",
+                "transitions",
+                "bindings",
+                "accessibility"
+              ],
+              "derivedChannels": [],
+              "missingChannels": [],
+              "semanticChannelCompleteness": 1,
+              "semanticValidity": 0,
+              "semanticConflictCount": 1,
+              "conflicts": [
+                {
+                  "kind": "transition-reference",
+                  "path": "transitions.input-focus-transition.to",
+                  "reason": "transition references a missing state: input-focused"
+                }
+              ],
+              "clarificationRecords": [],
+              "issues": [
+                {
+                  "path": "transitions.input-focus-transition.to",
+                  "field": "transition-reference",
+                  "reason": "transition references a missing state: input-focused",
+                  "severity": "critical"
+                }
+              ]
+            }
+          },
+          "success": false,
+          "selected": true
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+          "validation": {
+            "raw": "{\n  \"screen\": {\n    \"id\": \"root\",\n    \"children\": [\n      {\n        \"id\": \"form-container\",\n        \"type\": \"container\",\n        \"props\": {\n          \"layout\": \"vertical\"\n        },\n        \"children\": [\n          {\n            \"id\": \"form-title\",\n            \"type\": \"text\",\n            \"text\": \"Interactive Form\"\n          },\n          {\n            \"id\": \"input-field\",\n            \"type\": \"input\",\n            \"props\": {\n              \"placeholder\": \"Enter your name\"\n            },\n            \"accessibility\": {\n              \"aria-label\": \"Name input field\"\n            }\n          },\n          {\n            \"id\": \"submit-button\",\n            \"type\": \"button\",\n            \"text\": \"Submit\",\n            \"accessibility\": {\n              \"aria-label\": \"Submit button\"\n            }\n          }\n        ]\n      }\n    ]\n  },\n  \"states\": [\n    {\n      \"id\": \"default\",\n      \"initial\": true,\n      \"children\": [\n        {\n          \"id\": \"input-focused\",\n          \"children\": [\n            {\n              \"id\": \"input-focused-state\",\n              \"props\": {\n                \"border\": \"1px solid blue\"\n              }\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"events\": [\n    {\n      \"id\": \"input-focus\",\n      \"type\": \"focus\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"input-blur\",\n      \"type\": \"blur\",\n      \"target\": \"input-field\"\n    },\n    {\n      \"id\": \"submit-click\",\n      \"type\": \"click\",\n      \"target\": \"submit-button\"\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"input-focus-transition\",\n      \"from\": \"default\",\n      \"to\": \"input-focused\",\n      \"on\": \"input-focus\"\n    },\n    {\n      \"id\": \"input-blur-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"input-blur\"\n    },\n    {\n      \"id\": \"submit-click-transition\",\n      \"from\": \"default\",\n      \"to\": \"default\",\n      \"on\": \"submit-click\",\n      \"actions\": [\n        {\n          \"type\": \"log\",\n          \"message\": \"Form submitted\"\n        }\n      ]\n    }\n  ],\n  \"bindings\": [\n    {\n      \"id\": \"input-value-binding\",\n      \"source\": \"input-field\",\n      \"target\": \"input-value\"\n    }\n  ],\n  \"assets\": [\n    {\n      \"id\": \"form-background\",\n      \"type\": \"image\",\n      \"src\": \"form-background.png\"\n    }\n  ]\n}",
+            "parsed": {
+              "screen": {
+                "id": "root",
+                "children": [
+                  {
+                    "id": "form-container",
+                    "type": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "type": "text",
+                        "text": "Interactive Form"
+                      },
+                      {
+                        "id": "input-field",
+                        "type": "input",
+                        "props": {
+                          "placeholder": "Enter your name"
+                        },
+                        "accessibility": {
+                          "aria-label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "type": "button",
+                        "text": "Submit",
+                        "accessibility": {
+                          "aria-label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "states": [
+                {
+                  "id": "default",
+                  "initial": true,
+                  "children": [
+                    {
+                      "id": "input-focused",
+                      "children": [
+                        {
+                          "id": "input-focused-state",
+                          "props": {
+                            "border": "1px solid blue"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "id": "input-focus",
+                  "type": "focus",
+                  "target": "input-field"
+                },
+                {
+                  "id": "input-blur",
+                  "type": "blur",
+                  "target": "input-field"
+                },
+                {
+                  "id": "submit-click",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "input-focus-transition",
+                  "from": "default",
+                  "to": "input-focused",
+                  "on": "input-focus"
+                },
+                {
+                  "id": "input-blur-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "input-blur"
+                },
+                {
+                  "id": "submit-click-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "submit-click",
+                  "actions": [
+                    {
+                      "type": "log",
+                      "message": "Form submitted"
+                    }
+                  ]
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "input-value-binding",
+                  "source": "input-field",
+                  "target": "input-value"
+                }
+              ],
+              "assets": [
+                {
+                  "id": "form-background",
+                  "type": "image",
+                  "src": "form-background.png"
+                }
+              ]
+            },
+            "normalized": {
+              "version": "0.1",
+              "kind": "ui-ir",
+              "name": "root",
+              "sourceUiMdPath": "UI.md",
+              "primitives": [
+                "Screen",
+                "Container",
+                "Component",
+                "Token",
+                "Asset",
+                "Content",
+                "State",
+                "Event",
+                "Transition",
+                "Binding"
+              ],
+              "tokens": {},
+              "screen": {
+                "id": "root",
+                "kind": "Screen",
+                "legacyType": "List",
+                "layout": {
+                  "gap": "md"
+                },
+                "props": {},
+                "children": [
+                  {
+                    "id": "form-container",
+                    "kind": "Component",
+                    "legacyType": "container",
+                    "component": "container",
+                    "props": {
+                      "layout": "vertical"
+                    },
+                    "children": [
+                      {
+                        "id": "form-title",
+                        "kind": "Component",
+                        "legacyType": "text",
+                        "component": "text",
+                        "props": {},
+                        "children": []
+                      },
+                      {
+                        "id": "input-field",
+                        "kind": "Component",
+                        "legacyType": "input",
+                        "component": "input",
+                        "props": {
+                          "placeholder": "Enter your name"
+                        },
+                        "children": [],
+                        "accessibility": {
+                          "aria-label": "Name input field"
+                        }
+                      },
+                      {
+                        "id": "submit-button",
+                        "kind": "Component",
+                        "legacyType": "button",
+                        "component": "button",
+                        "props": {},
+                        "children": [],
+                        "accessibility": {
+                          "aria-label": "Submit button"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "intent": {
+                "goal": null,
+                "constraints": []
+              },
+              "assets": [
+                {
+                  "id": "form-background",
+                  "type": "image",
+                  "src": "form-background.png"
+                }
+              ],
+              "states": [
+                {
+                  "id": "default",
+                  "initial": true,
+                  "children": [
+                    {
+                      "id": "input-focused",
+                      "children": [
+                        {
+                          "id": "input-focused-state",
+                          "props": {
+                            "border": "1px solid blue"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "id": "input-focus",
+                  "type": "focus",
+                  "target": "input-field"
+                },
+                {
+                  "id": "input-blur",
+                  "type": "blur",
+                  "target": "input-field"
+                },
+                {
+                  "id": "submit-click",
+                  "type": "click",
+                  "target": "submit-button"
+                }
+              ],
+              "transitions": [
+                {
+                  "id": "input-focus-transition",
+                  "from": "default",
+                  "to": "input-focused",
+                  "on": "input-focus"
+                },
+                {
+                  "id": "input-blur-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "input-blur"
+                },
+                {
+                  "id": "submit-click-transition",
+                  "from": "default",
+                  "to": "default",
+                  "on": "submit-click",
+                  "actions": [
+                    {
+                      "type": "log",
+                      "message": "Form submitted"
+                    }
+                  ]
+                }
+              ],
+              "bindings": [
+                {
+                  "id": "input-value-binding",
+                  "source": "input-field",
+                  "target": "input-value"
+                }
+              ],
+              "provenance": {
+                "sourceTool": "importer",
+                "sourceFormat": "UI.md",
+                "normalizedBy": "importUiIrDocument"
+              },
+              "lossBudget": {
+                "allowed": [],
+                "records": []
+              },
+              "capabilities": {},
+              "extensions": {
+                "importedFrom": {
+                  "source": "ui-json",
+                  "format": "ui-json"
+                }
+              }
+            },
+            "structural": {
+              "valid": true,
+              "issues": [],
+              "ignoredPaths": [],
+              "inputKind": "source-document",
+              "promotedChannels": [],
+              "promotedRecords": []
+            },
+            "semantic": {
+              "valid": false,
+              "expectedChannels": [
+                "structure",
+                "content",
+                "state",
+                "events",
+                "transitions",
+                "bindings"
+              ],
+              "presentChannels": [
+                "structure",
+                "assets",
+                "state",
+                "events",
+                "transitions",
+                "bindings",
+                "accessibility"
+              ],
+              "declaredChannels": [
+                "structure",
+                "content",
+                "assets",
+                "state",
+                "events",
+                "transitions",
+                "bindings",
+                "accessibility"
+              ],
+              "derivedChannels": [],
+              "missingChannels": [],
+              "semanticChannelCompleteness": 1,
+              "semanticValidity": 0,
+              "semanticConflictCount": 1,
+              "conflicts": [
+                {
+                  "kind": "transition-reference",
+                  "path": "transitions.input-focus-transition.to",
+                  "reason": "transition references a missing state: input-focused"
+                }
+              ],
+              "clarificationRecords": [],
+              "issues": [
+                {
+                  "path": "transitions.input-focus-transition.to",
+                  "field": "transition-reference",
+                  "reason": "transition references a missing state: input-focused",
+                  "severity": "critical"
+                }
+              ]
+            }
+          },
+          "success": false,
+          "selected": false
+        }
+      ],
+      "acceptedUiIr": null,
+      "pipeline": null,
+      "lossReport": {
+        "generation": [],
+        "irCompleteness": [
+          {
+            "stage": "irCompleteness",
+            "path": "transitions.input-focus-transition.to",
+            "field": "transition-reference",
+            "reason": "transition references a missing state: input-focused",
+            "severity": "critical"
+          }
+        ],
+        "projection": [],
+        "runtime": [],
+        "verifier": [],
+        "initial": {
+          "generation": [],
+          "irCompleteness": [
+            {
+              "stage": "irCompleteness",
+              "path": "transitions.input-focus-transition.to",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            },
+            {
+              "stage": "irCompleteness",
+              "path": "transitions.input-blur-transition.from",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            }
+          ],
+          "projection": [],
+          "runtime": [],
+          "verifier": []
+        },
+        "repairs": [
+          {
+            "generation": [],
+            "irCompleteness": [
+              {
+                "stage": "irCompleteness",
+                "path": "transitions.input-focus-transition.to",
+                "field": "transition-reference",
+                "reason": "transition references a missing state: input-focused",
+                "severity": "critical"
+              }
+            ],
+            "projection": [],
+            "runtime": [],
+            "verifier": []
+          },
+          {
+            "generation": [],
+            "irCompleteness": [
+              {
+                "stage": "irCompleteness",
+                "path": "transitions.input-focus-transition.to",
+                "field": "transition-reference",
+                "reason": "transition references a missing state: input-focused",
+                "severity": "critical"
+              }
+            ],
+            "projection": [],
+            "runtime": [],
+            "verifier": []
+          }
+        ],
+        "final": {
+          "generation": [],
+          "irCompleteness": [
+            {
+              "stage": "irCompleteness",
+              "path": "transitions.input-focus-transition.to",
+              "field": "transition-reference",
+              "reason": "transition references a missing state: input-focused",
+              "severity": "critical"
+            }
+          ],
+          "projection": [],
+          "runtime": [],
+          "verifier": []
+        }
+      },
+      "metrics": {
+        "schemaValidity": 1,
+        "semanticCompleteness": 1,
+        "semanticChannelCompleteness": 1,
+        "semanticValidity": 0,
+        "semanticConflictCount": 1,
+        "clarificationRate": 0,
+        "repairSuccess": 0,
+        "acceptedProposal": 0,
+        "acceptedUiIrProposal": 0,
+        "projectorChannelRetention": null,
+        "runtimeWorkflowPassRate": null,
+        "criticalLossCount": 1,
+        "falsePassRate": null,
+        "falseFailRate": null,
+        "tokenCost": null,
+        "latencyMs": 14581,
+        "retryCount": 2
+      },
+      "caseId": "interactive-form.web.baseline",
+      "baseCaseId": "interactive-form.web.baseline",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "group": "D",
+      "projector": "existing-ui-ir-projector",
+      "verifier": "existing-ui-ir-verifier",
+      "experimentManifest": {
+        "version": "0.2",
+        "kind": "ui-ir-llm-harness-experiment-manifest",
+        "experimentId": "llm-uiir-harness-v0.2",
+        "caseId": "interactive-form.web.baseline",
+        "group": "D",
+        "model": {
+          "name": "qwen2.5-coder:7b",
+          "quantization": "Q4_K_M",
+          "backend": "ollama-cuda",
+          "contextLength": 8192,
+          "temperature": 0,
+          "seed": 7
+        },
+        "provider": {
+          "name": "ollama",
+          "baseURL": "http://127.0.0.1:11434/v1"
+        },
+        "promptDigest": "fnv1a32-a739e60b",
+        "inputDigest": "fnv1a32-2cf3d557",
+        "proposalDigest": "fnv1a32-627a7332",
+        "finalProposalDigest": "fnv1a32-f7fa9f3b",
+        "target": "web",
+        "projectorVersion": "existing-ui-ir-projector",
+        "validatorVersion": "existing-ui-ir-validator",
+        "runtimeWorkflowVersion": "existing-ui-ir-runtime-evidence",
+        "environment": {
+          "hostRole": "controller-and-inference",
+          "hostId": "rtx-4070-local-smoke",
+          "os": "win32",
+          "arch": "x64",
+          "nodeVersion": "v24.21.0",
+          "inferenceEndpoint": "http://127.0.0.1:11434/v1",
+          "inferenceBackend": "ollama-cuda",
+          "hardwareProfile": {
+            "cpu": "AMD Ryzen 5 5600XT",
+            "ramGb": 32,
+            "gpu": "RTX 4070",
+            "vramGb": 12
+          }
+        },
+        "seed": 7,
+        "temperature": 0,
+        "contextLength": 8192
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "status": "rejected",
+      "missingChannels": [],
+      "clarificationRequired": false,
+      "repairAttemptCount": 2,
+      "projectionLosses": [],
+      "runtimeEvidenceStatus": "unavailable"
+    }
+  ],
+  "summary": {
+    "version": "0.2",
+    "kind": "ui-ir-llm-harness-summary",
+    "runCount": 1,
+    "statuses": {
+      "accepted": 0,
+      "needs-clarification": 0,
+      "rejected": 1,
+      "inconclusive": 0
+    },
+    "schemaValidityRate": 1,
+    "semanticCompletenessRate": 1,
+    "clarificationRate": 0,
+    "repairSuccessRate": 0,
+    "acceptedProposalRate": 0,
+    "projectorChannelRetentionRate": null,
+    "runtimeWorkflowPassRate": null,
+    "criticalLossRate": 1,
+    "falsePassRate": null,
+    "falseFailRate": null,
+    "tokenCost": null,
+    "latencyMs": 14581,
+    "retryCount": 2,
+    "lossRates": {
+      "generation": 0,
+      "irCompleteness": 1,
+      "projection": 0,
+      "runtime": 0,
+      "verifier": 0
+    }
+  }
+}

@@ -1,0 +1,211 @@
+import {
+  createResearchBundleFromBenchmark,
+  renderResearchBundleMarkdown,
+  renderResearchNoteMarkdown,
+  toLegacyScreen,
+  validateUiIrCase,
+  createUiIrDocument,
+  renderComposeKt,
+  renderFlutterDart,
+  renderSwiftUi,
+} from "./index.js"
+
+export const UI_IR_RESEARCH_EXPORT_VERSION = "0.1"
+
+function clone(value) {
+  if (value == null || typeof value !== "object") return value
+  if (typeof structuredClone === "function") return structuredClone(value)
+  return JSON.parse(JSON.stringify(value))
+}
+
+function resolve(tokens, ref) {
+  const parts = String(ref || "").split(".")
+  let current = tokens
+  for (const part of parts) {
+    if (current && Object.prototype.hasOwnProperty.call(current, part)) current = current[part]
+    else return ""
+  }
+  if (current && typeof current === "object") {
+    if (Object.prototype.hasOwnProperty.call(current, "$value")) return String(current.$value ?? "")
+    if (Object.prototype.hasOwnProperty.call(current, "value")) return String(current.value ?? "")
+  }
+  return String(current ?? "")
+}
+
+function dpToPx(value) {
+  const match = String(value || "").match(/-?\d+(\.\d+)?/)
+  return match ? parseFloat(match[0]) : 0
+}
+
+function shadowCss(tokens, variant) {
+  const up = resolve(tokens, "shadow.up")
+  const dn = resolve(tokens, "shadow.dn")
+  if (variant === "convex") return "inset 2px 2px 4px " + up + ", inset -2px -2px 4px " + dn
+  if (variant === "concave") return "inset 3px 3px 6px " + dn + ", inset -3px -3px 6px " + up
+  if (variant === "flat") return "3px 3px 8px " + up + ", -3px -3px 8px " + dn
+  return "none"
+}
+
+function childrenHtml(node, tokens, indent) {
+  if (!Array.isArray(node.children) || node.children.length === 0) return ""
+  return node.children.map((child) => nodeToHtml(child, tokens, indent)).join("\n") + "\n"
+}
+
+function nodeToHtml(node, tokens, indent) {
+  const props = node.props || {}
+  const bg = resolve(tokens, "color.bg")
+  const radius = dpToPx(resolve(tokens, "radius." + (props.radius || "sm")))
+  const shadow = shadowCss(tokens, props.variant || "flat")
+
+  switch (node.type) {
+    case "Button":
+      return indent + '<button class="btn" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">' + (props.label || "按钮") + "</button>"
+    case "Card":
+      return indent + '<div class="card" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ") + indent + "</div>"
+    case "Input":
+      return indent + '<input class="input" placeholder="' + (props.placeholder || "") + '" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '" />'
+    case "Text": {
+      const sizes = { sm: 13, base: 15, lg: 18, title: 26 }
+      const weights = { regular: 400, medium: 500, bold: 700 }
+      return indent + '<div class="txt" style="font-size:' + (sizes[props.size || "base"]) + 'px;font-weight:' + (weights[props.weight || "regular"]) + ';color:' + resolve(tokens, "color.text-primary") + '">' + (props.content || "") + "</div>"
+    }
+    case "List":
+      return indent + '<div class="list" style="display:flex;flex-direction:column;gap:' + dpToPx(resolve(tokens, "space." + (props.gap || "md"))) + 'px">\n' + childrenHtml(node, tokens, indent + "  ") + indent + "</div>"
+    case "Sheet":
+      return indent + '<div class="sheet" style="border-radius:24px;background:' + bg + ';box-shadow:' + shadow + '">\n' + childrenHtml(node, tokens, indent + "  ") + indent + "</div>"
+    case "Slider":
+      return indent + '<div class="slider" style="background:' + bg + ';box-shadow:' + shadowCss(tokens, "concave") + '"><div style="width:' + (props.value || 0) + '%;background:' + resolve(tokens, "color.status-normal") + '"></div></div>'
+    case "ProgressBar":
+      return indent + '<div class="progress" style="background:' + bg + ';box-shadow:' + shadowCss(tokens, "concave") + '"><div style="width:' + (props.value || 0) + '%;background:' + resolve(tokens, "color.status-normal") + '"></div></div>'
+    case "Switch":
+      return indent + '<div class="switch" style="background:' + (props.checked ? resolve(tokens, "color.status-normal") : bg) + ';box-shadow:' + shadowCss(tokens, "concave") + '"></div>'
+    case "Icon":
+      return indent + '<div class="icon" style="background:' + bg + ';box-shadow:' + shadow + ';color:' + resolve(tokens, "color.text-primary") + '">' + (props.glyph || "+") + "</div>"
+    case "Image":
+      return indent + '<div class="image" style="border-radius:' + radius + 'px;background:' + bg + ';box-shadow:' + shadow + '">' + (props.src ? '<img src="' + props.src + '"/>' : "图片占位") + "</div>"
+    default:
+      return indent + "<!-- 未知组件 " + node.type + " -->"
+  }
+}
+
+export function renderWebHtml(doc) {
+  const legacyScreen = toLegacyScreen(doc && doc.screen ? doc.screen : { kind: "Screen", id: "root", children: [] })
+  const tokens = (doc && doc.tokens) || {}
+  const body = nodeToHtml(legacyScreen, tokens, "    ")
+
+  return '<!DOCTYPE html>\n' +
+    '<html lang="zh-CN">\n' +
+    '<head>\n' +
+    '<meta charset="UTF-8" />\n' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1.0" />\n' +
+    '<title>UI-IR 导出</title>\n' +
+    '<style>\n' +
+    '  body { margin:0; background:' + (resolve(tokens, "color.bg-sunken") || "#e0e4ea") + '; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; padding:40px; }\n' +
+    '  .phone { width:390px; background:' + resolve(tokens, "color.bg") + '; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n' +
+    '</style>\n' +
+    '</head>\n' +
+    '<body>\n' +
+    '  <div class="phone">\n' +
+    body +
+    '  </div>\n' +
+    '</body>\n' +
+    '</html>'
+}
+
+function renderPlatformCode(doc, platform) {
+  if (platform === "swiftui") return renderSwiftUi(doc)
+  if (platform === "flutter") return renderFlutterDart(doc)
+  if (platform === "web") return renderWebHtml(doc)
+  return renderComposeKt(doc)
+}
+
+function buildBaseCaseId(caseId, platform, screen) {
+  const source = String(caseId || (screen && screen.id) || "screen").replace(/[^a-zA-Z0-9._-]+/g, "-")
+  return source
+}
+
+function publicationFiles(bundle) {
+  const publication = bundle?.publication || {}
+  return [publication.paper, publication.patent, publication.copyright]
+    .filter(Boolean)
+    .map((draft) => ({
+      kind: draft.kind,
+      filename: draft.filename,
+      mime: 'text/markdown',
+      text: draft.markdown,
+    }))
+}
+
+export async function buildResearchExportPack(screen, tokens, options = {}) {
+  const platform = String(options.platform || "compose")
+  const caseId = buildBaseCaseId(options.caseId, platform, screen)
+  const doc = createUiIrDocument({
+    name: screen && screen.id ? screen.id : "screen",
+    screen,
+    tokens,
+    sourceUiMdPath: options.sourceUiMdPath || "UI.md",
+    provenance: options.provenance,
+    lossBudget: options.lossBudget,
+    capabilities: options.capabilityMatrix,
+    states: options.states,
+    events: options.events,
+    transitions: options.transitions,
+    bindings: options.bindings,
+    extensions: options.extensions,
+  })
+
+  const projectedCode = options.projectedCode || renderPlatformCode(doc, platform)
+  const report = await validateUiIrCase(
+    {
+      caseId,
+      platform,
+      sourceDoc: doc,
+      projectedCode,
+      capabilityMatrix: options.capabilityMatrix,
+    },
+    {
+      capabilityMatrix: options.capabilityMatrix,
+      semanticScorer: options.semanticScorer,
+    },
+  )
+
+  const reports = [report]
+  const theoryDeltas = report.theoryDelta ? [report.theoryDelta] : []
+  const bundle = createResearchBundleFromBenchmark({ reports, theoryDeltas }, options)
+  const researchNote = report.researchNote || null
+
+  return {
+    version: UI_IR_RESEARCH_EXPORT_VERSION,
+    caseId,
+    platform,
+    projectedCode,
+    report,
+    researchNote,
+    researchBundle: bundle,
+    files: [
+      {
+        kind: "validation-report",
+        filename: caseId + ".validation-report.json",
+        mime: "application/json",
+        text: JSON.stringify(report, null, 2),
+      },
+      {
+        kind: "research-note",
+        filename: caseId + ".research-note.md",
+        mime: "text/markdown",
+        text: researchNote ? renderResearchNoteMarkdown(researchNote) : "# Research Note\n\n- Case: " + caseId + "\n- Platform: " + platform + "\n- Verdict: " + report.verdict + "\n\nNo research note was generated because this case passed validation.",
+      },
+      {
+        kind: "research-bundle",
+        filename: caseId + ".research-bundle.md",
+        mime: "text/markdown",
+        text: renderResearchBundleMarkdown(bundle),
+      },
+      ...publicationFiles(bundle),
+    ],
+  }
+}
+
+export function cloneResearchExportPack(pack) {
+  return clone(pack)
+}

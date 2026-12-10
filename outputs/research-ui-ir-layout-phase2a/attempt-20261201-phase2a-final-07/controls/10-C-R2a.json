@@ -1,0 +1,14 @@
+{
+  "row": {
+    "caseId": "C-R2a",
+    "requiredRule": "R2a",
+    "rule": "R2a",
+    "code": "authoritative-obligations-changed",
+    "initialOracle": 0,
+    "candidateOracle": 0,
+    "mode": "static-guard-control",
+    "initialFingerprint": "sha256:51e2c79f8624e6e541f862dbf064858303cd22a62b5ee8dc69fd3a74e678c133",
+    "finalFingerprint": "sha256:51e2c79f8624e6e541f862dbf064858303cd22a62b5ee8dc69fd3a74e678c133"
+  },
+  "execution": null
+}

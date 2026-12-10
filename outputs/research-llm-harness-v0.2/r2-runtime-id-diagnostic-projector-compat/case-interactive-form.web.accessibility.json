@@ -1,0 +1,1513 @@
+{
+  "caseId": "interactive-form.web.accessibility",
+  "baseCaseId": "interactive-form.web.accessibility",
+  "family": "interactive-form",
+  "sourceGroup": "D",
+  "sourcePath": "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-d.json",
+  "sourceExperimentId": "llm-uiir-harness-v0.2",
+  "acceptedUiIr": {
+    "version": "0.1",
+    "kind": "ui-ir",
+    "name": "root",
+    "sourceUiMdPath": "UI.md",
+    "primitives": [
+      "Screen",
+      "Container",
+      "Component",
+      "Token",
+      "Asset",
+      "Content",
+      "State",
+      "Event",
+      "Transition",
+      "Binding"
+    ],
+    "tokens": {},
+    "screen": {
+      "id": "root",
+      "kind": "Screen",
+      "legacyType": "List",
+      "layout": {
+        "gap": "md"
+      },
+      "props": {},
+      "children": [
+        {
+          "id": "form-container",
+          "kind": "Component",
+          "legacyType": "container",
+          "component": "container",
+          "props": {
+            "content": "Interactive Form"
+          },
+          "children": [
+            {
+              "id": "input-field",
+              "kind": "Component",
+              "legacyType": "input",
+              "component": "input",
+              "props": {
+                "placeholder": "Enter text"
+              },
+              "children": [],
+              "accessibility": {
+                "aria-label": "Input Field"
+              },
+              "bindings": [
+                {
+                  "type": "input",
+                  "target": "input-value"
+                }
+              ]
+            },
+            {
+              "id": "submit-button",
+              "kind": "Component",
+              "legacyType": "button",
+              "component": "button",
+              "props": {
+                "content": "Submit"
+              },
+              "children": [],
+              "accessibility": {
+                "aria-label": "Submit Button"
+              },
+              "events": [
+                {
+                  "type": "click",
+                  "target": "submit-form"
+                }
+              ]
+            }
+          ],
+          "accessibility": {
+            "aria-label": "Interactive Form"
+          }
+        }
+      ],
+      "states": [
+        {
+          "id": "input-value",
+          "initial": "",
+          "transitions": [
+            {
+              "event": "input",
+              "target": "input-value",
+              "action": "set"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "submit-form",
+          "transitions": [
+            {
+              "target": "form-container",
+              "action": "alert",
+              "content": "Form submitted with value: {{input-value}}"
+            }
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "id": "submit-form",
+          "target": "form-container",
+          "action": "alert",
+          "content": "Form submitted with value: {{input-value}}"
+        }
+      ],
+      "bindings": [
+        {
+          "id": "input-value",
+          "type": "input",
+          "target": "input-value"
+        }
+      ]
+    },
+    "intent": {
+      "goal": null,
+      "constraints": []
+    },
+    "assets": [],
+    "states": [
+      {
+        "id": "input-value",
+        "initial": "",
+        "transitions": [
+          {
+            "event": "input",
+            "target": "input-value",
+            "action": "set"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "submit-form",
+        "transitions": [
+          {
+            "target": "form-container",
+            "action": "alert",
+            "content": "Form submitted with value: {{input-value}}"
+          }
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "submit-form",
+        "target": "form-container",
+        "action": "alert",
+        "content": "Form submitted with value: {{input-value}}"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "input-value",
+        "type": "input",
+        "target": "input-value"
+      }
+    ],
+    "provenance": {
+      "sourceTool": "importer",
+      "sourceFormat": "UI.md",
+      "normalizedBy": "importUiIrDocument"
+    },
+    "lossBudget": {
+      "allowed": [],
+      "records": []
+    },
+    "capabilities": {},
+    "extensions": {
+      "importedFrom": {
+        "source": "ui-json",
+        "format": "ui-json"
+      }
+    }
+  },
+  "referenceUiIr": {
+    "version": "0.1",
+    "kind": "ui-ir",
+    "name": "interactive-form-web-accessibility",
+    "sourceUiMdPath": "benchmarks/interactive-form/UI.md",
+    "primitives": [
+      "Screen",
+      "Container",
+      "Component",
+      "Token",
+      "Asset",
+      "Content",
+      "State",
+      "Event",
+      "Transition",
+      "Binding"
+    ],
+    "tokens": {},
+    "screen": {
+      "id": "root",
+      "kind": "Screen",
+      "legacyType": "List",
+      "layout": {
+        "flow": "column",
+        "gap": "md"
+      },
+      "props": {
+        "gap": "md"
+      },
+      "children": [
+        {
+          "id": "form-title",
+          "kind": "Content",
+          "legacyType": "Text",
+          "contentKind": "text",
+          "text": "Account form",
+          "typography": {
+            "size": "title",
+            "weight": "bold"
+          },
+          "props": {
+            "content": "Account form",
+            "size": "title",
+            "weight": "bold"
+          },
+          "accessibility": {
+            "label": "Account form"
+          }
+        },
+        {
+          "id": "form-email",
+          "kind": "Component",
+          "legacyType": "Input",
+          "component": "Input",
+          "props": {
+            "placeholder": "Email",
+            "disabled": false
+          },
+          "children": [],
+          "accessibility": {
+            "label": "form-email"
+          }
+        },
+        {
+          "id": "form-error",
+          "kind": "Content",
+          "legacyType": "Text",
+          "contentKind": "text",
+          "text": "Email is invalid",
+          "typography": {
+            "size": "sm",
+            "weight": "regular"
+          },
+          "props": {
+            "content": "Email is invalid",
+            "size": "sm",
+            "weight": "regular"
+          },
+          "accessibility": {
+            "label": "Email is invalid"
+          }
+        },
+        {
+          "id": "form-submit",
+          "kind": "Component",
+          "legacyType": "Button",
+          "component": "Button",
+          "props": {
+            "label": "Submit",
+            "variant": "convex",
+            "radius": "btn",
+            "disabled": true
+          },
+          "children": [],
+          "accessibility": {
+            "label": "Submit"
+          }
+        }
+      ],
+      "accessibility": {
+        "label": "root"
+      }
+    },
+    "intent": {
+      "goal": null,
+      "constraints": []
+    },
+    "assets": [],
+    "states": [
+      {
+        "id": "state:form:loading",
+        "kind": "State",
+        "nodeId": "form",
+        "name": "loading",
+        "type": "boolean",
+        "value": true,
+        "default": false
+      },
+      {
+        "id": "state:form:error",
+        "kind": "State",
+        "nodeId": "form",
+        "name": "error",
+        "type": "string",
+        "value": "email-invalid",
+        "default": ""
+      },
+      {
+        "id": "state:form:disabled",
+        "kind": "State",
+        "nodeId": "form",
+        "name": "disabled",
+        "type": "boolean",
+        "value": true,
+        "default": false
+      }
+    ],
+    "events": [
+      {
+        "id": "event:form:email-change",
+        "kind": "Event",
+        "nodeId": "form-email",
+        "name": "email-change",
+        "trigger": "change"
+      },
+      {
+        "id": "event:form:submit",
+        "kind": "Event",
+        "nodeId": "form-submit",
+        "name": "submit",
+        "trigger": "tap"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "transition:form:submit",
+        "kind": "Transition",
+        "nodeId": "form",
+        "event": "event:form:submit",
+        "from": "state:form:loading",
+        "to": "state:form:error"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "binding:form:email",
+        "kind": "Binding",
+        "nodeId": "form-email",
+        "target": "props.value",
+        "source": "state:form:loading",
+        "mode": "state"
+      },
+      {
+        "id": "binding:form:submit",
+        "kind": "Binding",
+        "nodeId": "form-submit",
+        "target": "props.disabled",
+        "source": "state:form:loading",
+        "mode": "state"
+      }
+    ],
+    "provenance": {
+      "sourceTool": "ui-ir-standard-benchmark",
+      "sourceFormat": "ui-json",
+      "benchmark": "interactive-form",
+      "sourceId": "synthetic:web:interactive-form:accessibility",
+      "importedAt": "2026-09-19",
+      "researchVariant": "accessibility"
+    },
+    "lossBudget": {
+      "allowed": [],
+      "records": []
+    },
+    "capabilities": {
+      "compose": [
+        "structure",
+        "tokens",
+        "assets",
+        "content"
+      ],
+      "swiftui": [
+        "structure",
+        "tokens",
+        "assets",
+        "content"
+      ],
+      "flutter": [
+        "structure",
+        "tokens",
+        "assets",
+        "content"
+      ],
+      "web": [
+        "structure",
+        "tokens",
+        "assets",
+        "content",
+        "provenance"
+      ]
+    },
+    "extensions": {}
+  },
+  "projectedArtifact": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>UI-IR 导出</title>\n<style>\n  body { margin:0; background:#e0e4ea; font-family:-apple-system,\"PingFang SC\",\"Microsoft YaHei\",sans-serif; display:flex; justify-content:center; padding:40px; }\n  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n</style>\n  <script type=\"application/ui-ir+json\" data-ui-ir-manifest=\"0.1\">{\"version\":\"0.1\",\"kind\":\"ui-ir-trace-manifest\",\"target\":\"web\",\"document\":{\"version\":\"0.1\",\"kind\":\"ui-ir\",\"name\":\"root\",\"sourceUiMdPath\":\"UI.md\",\"primitives\":[\"Screen\",\"Container\",\"Component\",\"Token\",\"Asset\",\"Content\",\"State\",\"Event\",\"Transition\",\"Binding\"],\"tokens\":{},\"screen\":{\"id\":\"root\",\"kind\":\"Screen\",\"legacyType\":\"List\",\"layout\":{\"gap\":\"md\"},\"props\":{},\"children\":[{\"id\":\"form-container\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"content\":\"Interactive Form\"},\"children\":[{\"id\":\"input-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"placeholder\":\"Enter text\"},\"children\":[],\"accessibility\":{\"aria-label\":\"Input Field\"},\"bindings\":[{\"type\":\"input\",\"target\":\"input-value\"}]},{\"id\":\"submit-button\",\"kind\":\"Component\",\"legacyType\":\"button\",\"component\":\"button\",\"props\":{\"content\":\"Submit\"},\"children\":[],\"accessibility\":{\"aria-label\":\"Submit Button\"},\"events\":[{\"type\":\"click\",\"target\":\"submit-form\"}]}],\"accessibility\":{\"aria-label\":\"Interactive Form\"}}],\"states\":[{\"id\":\"input-value\",\"initial\":\"\",\"transitions\":[{\"event\":\"input\",\"target\":\"input-value\",\"action\":\"set\"}]}],\"events\":[{\"id\":\"submit-form\",\"transitions\":[{\"target\":\"form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}]}],\"transitions\":[{\"id\":\"submit-form\",\"target\":\"form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}],\"bindings\":[{\"id\":\"input-value\",\"type\":\"input\",\"target\":\"input-value\"}]},\"intent\":{\"goal\":null,\"constraints\":[]},\"assets\":[],\"states\":[{\"id\":\"input-value\",\"initial\":\"\",\"transitions\":[{\"event\":\"input\",\"target\":\"input-value\",\"action\":\"set\"}]}],\"events\":[{\"id\":\"submit-form\",\"transitions\":[{\"target\":\"form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}]}],\"transitions\":[{\"id\":\"submit-form\",\"target\":\"form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}],\"bindings\":[{\"id\":\"input-value\",\"type\":\"input\",\"target\":\"input-value\"}],\"provenance\":{\"sourceTool\":\"importer\",\"sourceFormat\":\"UI.md\",\"normalizedBy\":\"importUiIrDocument\"},\"lossBudget\":{\"allowed\":[],\"records\":[]},\"capabilities\":{},\"extensions\":{\"importedFrom\":{\"source\":\"ui-json\",\"format\":\"ui-json\"}}}}</script>\n  <script type=\"application/ui-ir+json\" data-ui-ir-runtime=\"workflow\">{\"version\":\"1\",\"target\":\"web\",\"supportedActions\":[\"click\",\"fill\",\"select\",\"focus\",\"blur\"],\"behaviorChannels\":[\"state\",\"events\",\"transitions\",\"bindings\"],\"behaviorDigest\":\"{\\\"states\\\":[{\\\"id\\\":\\\"input-value\\\",\\\"initial\\\":\\\"\\\",\\\"transitions\\\":[{\\\"event\\\":\\\"input\\\",\\\"target\\\":\\\"input-value\\\",\\\"action\\\":\\\"set\\\"}]}],\\\"events\\\":[{\\\"id\\\":\\\"submit-form\\\",\\\"transitions\\\":[{\\\"target\\\":\\\"form-container\\\",\\\"action\\\":\\\"alert\\\",\\\"content\\\":\\\"Form submitted with value: {{input-value}}\\\"}]}],\\\"transitions\\\":[{\\\"id\\\":\\\"submit-form\\\",\\\"target\\\":\\\"form-container\\\",\\\"action\\\":\\\"alert\\\",\\\"content\\\":\\\"Form submitted with value: {{input-value}}\\\"}],\\\"bindings\\\":[{\\\"id\\\":\\\"input-value\\\",\\\"type\\\":\\\"input\\\",\\\"target\\\":\\\"input-value\\\"}]}\"}</script>\n  <script>(function() {\n    const __uiIrState = {}\n    const __uiIrStateRecords = [{\"id\":\"input-value\",\"nodeId\":null,\"name\":\"\"}]\n    const __uiIrEvents = [{\"id\":\"submit-form\",\"trigger\":\"tap\",\"nodeId\":null}]\n    const __uiIrTransitions = [{\"id\":\"submit-form\",\"eventId\":\"\",\"from\":null,\"to\":null,\"nodeId\":null,\"status\":\"applied\"}]\n    const __uiIrBindings = [{\"id\":\"input-value\",\"nodeId\":null,\"source\":\"\",\"target\":\"input-value\",\"mode\":\"state\",\"supported\":true}]\n    const __uiIrLog = []\n    const __uiIrEventNodes = new Set([])\n\n    function __uiIrEvidenceAttribute(prefix, id) {\n      return prefix + String(id || \"\").replace(/\\s+/g, \"-\")\n    }\n\n    function __uiIrSetEvidence(prefix, id, value) {\n      if (typeof document === \"undefined\" || !document.documentElement) return\n      document.documentElement.setAttribute(__uiIrEvidenceAttribute(prefix, id), String(value))\n    }\n\n    function __uiIrResolveNode(nodeId) {\n      if (typeof document === \"undefined\") return null\n      if (nodeId) {\n        const direct = document.querySelector('[data-ui-ir-id=\"' + String(nodeId).replace(/\"/g, '\\\"') + '\"]')\n        if (direct) return direct\n      }\n      return document.querySelector('[data-ui-ir-id=\"root\"]') || null\n    }\n\n    function __uiIrBoolean(value) {\n      return value === true || value === \"true\" || value === \"active\"\n    }\n\n    function __uiIrApplyVisibleState(record, value) {\n      const node = __uiIrResolveNode(record.nodeId)\n      if (!node) return\n      const name = String(record.name || record.id || \"\").toLowerCase()\n      const active = __uiIrBoolean(value)\n      if (name.includes(\"loading\")) node.setAttribute(\"aria-busy\", String(active))\n      if (name.includes(\"error\")) node.setAttribute(\"aria-invalid\", String(active || (value != null && value !== \"\" && value !== false)))\n      if (name.includes(\"disabled\")) {\n        const label = node.textContent ? node.textContent.trim() : \"UI\"\n        node.setAttribute(\"aria-label\", label + (active ? \" disabled\" : \" enabled\"))\n      }\n    }\n\n    function __uiIrSyncStateEvidence() {\n      for (const [key, value] of Object.entries(__uiIrState)) {\n        __uiIrSetEvidence(\"data-ui-ir-state-\", key, value === undefined ? \"null\" : value)\n        const record = __uiIrStateRecords.find((item) => item.id === key)\n        if (record) __uiIrApplyVisibleState(record, value)\n      }\n    }\n\n    function __uiIrApplyBinding(sourceKey) {\n      const after = __uiIrState[sourceKey]\n      for (const binding of __uiIrBindings) {\n        if (!binding.supported) continue\n        const source = binding.source || \"\"\n        const target = binding.target || \"\"\n        const normalizedSource = source.startsWith(\"state:\") ? source.slice(\"state:\".length) : source\n        const normalizedSourceKey = sourceKey.startsWith(\"state:\") ? sourceKey.slice(\"state:\".length) : sourceKey\n        if (normalizedSource !== normalizedSourceKey) continue\n        const node = __uiIrResolveNode(binding.nodeId)\n        if (target === \"props.disabled\" && node) {\n          const label = node.textContent ? node.textContent.trim() : binding.nodeId\n          node.setAttribute(\"aria-label\", label + (__uiIrBoolean(after) ? \" disabled\" : \" enabled\"))\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        if (target === \"props.value\" && node && \"value\" in node) {\n          node.value = after == null ? \"\" : String(after)\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        const targetKey = target.startsWith(\"state:\") ? target.slice(\"state:\".length) : target\n        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) {\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"unresolved\")\n          continue\n        }\n        __uiIrState[targetKey] = after\n        __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n      }\n    }\n\n    function __uiIrApplyTransition(eventId) {\n      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)\n      if (!transition) return\n      if (transition.from) {\n        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === \"active\")\n      if (!currentState || currentState !== transition.from) {\n        transition.status = \"unresolved\"\n          const node = __uiIrResolveNode(transition.nodeId)\n          if (node) node.setAttribute(\"aria-pressed\", \"false\")\n          __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n          return\n        }\n      }\n      if (!transition.to) {\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n        return\n      }\n      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {\n        __uiIrState[transition.to] = true\n        transition.status = \"applied\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) {\n          node.setAttribute(\"aria-pressed\", \"true\")\n          node.setAttribute(\"aria-busy\", \"false\")\n        }\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"applied\")\n      } else {\n        transition.status = \"unresolved\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n      }\n    }\n\n    function __uiIrHandleEvent(nodeId, trigger) {\n      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))\n      if (!event) return\n      const last = __uiIrLog[__uiIrLog.length - 1]\n      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return\n      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })\n      __uiIrSyncStateEvidence()\n      __uiIrApplyTransition(event.id)\n      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))\n    }\n\n    if (typeof document !== \"undefined\" && document.addEventListener) {\n      document.addEventListener(\"click\", (event) => {\n        const node = event.target && event.target.closest && event.target.closest(\"[data-ui-ir-id]\")\n        const nodeId = node ? node.getAttribute(\"data-ui-ir-id\") : null\n        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return\n        event.preventDefault()\n        event.stopPropagation()\n        __uiIrHandleEvent(nodeId, \"tap\")\n      }, true)\n    }\n\n    window.__UI_IR_RUNTIME__ = {\n      version: \"1\",\n      target: \"web\",\n      reset(initialState) {\n        const payload = initialState && typeof initialState === \"object\" ? initialState : {}\n        for (const key of Object.keys(__uiIrState)) {\n          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]\n        }\n        __uiIrLog.length = 0\n        __uiIrSyncStateEvidence()\n      },\n      snapshot() {\n        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))\n      },\n      events() {\n        return __uiIrLog.slice()\n      },\n      transitions() {\n        return __uiIrTransitions.slice()\n      },\n      bindings() {\n        return __uiIrBindings.slice()\n      }\n    }\n    __uiIrSyncStateEvidence()\n  })();</script>\n</head>\n<body>\n  <div class=\"phone\">\n    <div class=\"list\" data-ui-ir-id=\"root\" data-ui-ir-kind=\"Screen\" style=\"display:flex;flex-direction:column;gap:0px\">\n      <div class=\"card\" data-ui-ir-id=\"form-container\" data-ui-ir-kind=\"Component\" aria-label=\"Interactive Form\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \">\n        <input class=\"input\" data-ui-ir-id=\"input-field\" data-ui-ir-kind=\"Component\" aria-label=\"Input Field\" placeholder=\"Enter text\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \" />\n        <button class=\"btn\" data-ui-ir-id=\"submit-button\" data-ui-ir-kind=\"Component\" aria-label=\"Submit Button\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \">Submit</button>\n      </div>\n    </div>  </div>\n</body>\n</html>",
+  "fixedIdWorkflow": {
+    "steps": [
+      {
+        "id": "submit-form",
+        "action": "click",
+        "target": {
+          "uiIrId": "form-submit"
+        }
+      }
+    ],
+    "assertions": [
+      {
+        "id": "structure",
+        "afterStep": "submit-form",
+        "channel": "structure",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "content",
+        "afterStep": "submit-form",
+        "channel": "content",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "assets",
+        "afterStep": "submit-form",
+        "channel": "assets",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "state",
+        "afterStep": "submit-form",
+        "channel": "state",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+        "expected": true
+      },
+      {
+        "id": "events",
+        "afterStep": "submit-form",
+        "channel": "events",
+        "path": "window.__UI_IR_RUNTIME__.events",
+        "expected": [
+          {
+            "id": "event:form:submit",
+            "nodeId": "form-submit",
+            "trigger": "tap"
+          }
+        ]
+      },
+      {
+        "id": "transitions",
+        "afterStep": "submit-form",
+        "channel": "transitions",
+        "path": "window.__UI_IR_RUNTIME__.transitions",
+        "expected": [
+          {
+            "id": "transition:form:submit",
+            "eventId": "event:form:submit",
+            "from": "state:form:loading",
+            "to": "state:form:error",
+            "status": "applied"
+          }
+        ]
+      },
+      {
+        "id": "bindings",
+        "afterStep": "submit-form",
+        "channel": "bindings",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+        "expected": true
+      }
+    ]
+  },
+  "semanticLocatorWorkflow": {
+    "steps": [
+      {
+        "id": "submit-form",
+        "action": "click",
+        "target": {
+          "selector": "[aria-label=\"Submit Button\"]",
+          "semantic": {
+            "referenceNodeId": "form-submit",
+            "candidateNodeId": "submit-button"
+          }
+        },
+        "semanticResolution": {
+          "status": "resolved",
+          "candidates": [
+            "submit-button"
+          ]
+        }
+      }
+    ],
+    "assertions": [
+      {
+        "id": "structure",
+        "afterStep": "submit-form",
+        "channel": "structure",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "content",
+        "afterStep": "submit-form",
+        "channel": "content",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "assets",
+        "afterStep": "submit-form",
+        "channel": "assets",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "state",
+        "afterStep": "submit-form",
+        "channel": "state",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+        "expected": true
+      },
+      {
+        "id": "events",
+        "afterStep": "submit-form",
+        "channel": "events",
+        "path": "window.__UI_IR_RUNTIME__.events",
+        "expected": [
+          {
+            "id": "event:form:submit",
+            "nodeId": "form-submit",
+            "trigger": "tap"
+          }
+        ]
+      },
+      {
+        "id": "transitions",
+        "afterStep": "submit-form",
+        "channel": "transitions",
+        "path": "window.__UI_IR_RUNTIME__.transitions",
+        "expected": [
+          {
+            "id": "transition:form:submit",
+            "eventId": "event:form:submit",
+            "from": "state:form:loading",
+            "to": "state:form:error",
+            "status": "applied"
+          }
+        ]
+      },
+      {
+        "id": "bindings",
+        "afterStep": "submit-form",
+        "channel": "bindings",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+        "expected": true
+      }
+    ],
+    "semanticResolutions": [
+      {
+        "stepId": "submit-form",
+        "status": "resolved",
+        "candidates": [
+          "submit-button"
+        ]
+      }
+    ]
+  },
+  "renamedUiIr": {
+    "version": "0.1",
+    "kind": "ui-ir",
+    "name": "root",
+    "sourceUiMdPath": "UI.md",
+    "primitives": [
+      "Screen",
+      "Container",
+      "Component",
+      "Token",
+      "Asset",
+      "Content",
+      "State",
+      "Event",
+      "Transition",
+      "Binding"
+    ],
+    "tokens": {},
+    "screen": {
+      "id": "root",
+      "kind": "Screen",
+      "legacyType": "List",
+      "layout": {
+        "gap": "md"
+      },
+      "props": {},
+      "children": [
+        {
+          "id": "r2-renamed-form-container",
+          "kind": "Component",
+          "legacyType": "container",
+          "component": "container",
+          "props": {
+            "content": "Interactive Form"
+          },
+          "children": [
+            {
+              "id": "r2-renamed-input-field",
+              "kind": "Component",
+              "legacyType": "input",
+              "component": "input",
+              "props": {
+                "placeholder": "Enter text"
+              },
+              "children": [],
+              "accessibility": {
+                "aria-label": "Input Field"
+              },
+              "bindings": [
+                {
+                  "type": "input",
+                  "target": "input-value"
+                }
+              ]
+            },
+            {
+              "id": "r2-renamed-submit-button",
+              "kind": "Component",
+              "legacyType": "button",
+              "component": "button",
+              "props": {
+                "content": "Submit"
+              },
+              "children": [],
+              "accessibility": {
+                "aria-label": "Submit Button"
+              },
+              "events": [
+                {
+                  "type": "click",
+                  "target": "submit-form"
+                }
+              ]
+            }
+          ],
+          "accessibility": {
+            "aria-label": "Interactive Form"
+          }
+        }
+      ],
+      "states": [
+        {
+          "id": "input-value",
+          "initial": "",
+          "transitions": [
+            {
+              "event": "input",
+              "target": "input-value",
+              "action": "set"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "id": "submit-form",
+          "transitions": [
+            {
+              "target": "r2-renamed-form-container",
+              "action": "alert",
+              "content": "Form submitted with value: {{input-value}}"
+            }
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "id": "submit-form",
+          "target": "r2-renamed-form-container",
+          "action": "alert",
+          "content": "Form submitted with value: {{input-value}}"
+        }
+      ],
+      "bindings": [
+        {
+          "id": "input-value",
+          "type": "input",
+          "target": "input-value"
+        }
+      ]
+    },
+    "intent": {
+      "goal": null,
+      "constraints": []
+    },
+    "assets": [],
+    "states": [
+      {
+        "id": "input-value",
+        "initial": "",
+        "transitions": [
+          {
+            "event": "input",
+            "target": "input-value",
+            "action": "set"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "submit-form",
+        "transitions": [
+          {
+            "target": "r2-renamed-form-container",
+            "action": "alert",
+            "content": "Form submitted with value: {{input-value}}"
+          }
+        ]
+      }
+    ],
+    "transitions": [
+      {
+        "id": "submit-form",
+        "target": "r2-renamed-form-container",
+        "action": "alert",
+        "content": "Form submitted with value: {{input-value}}"
+      }
+    ],
+    "bindings": [
+      {
+        "id": "input-value",
+        "type": "input",
+        "target": "input-value"
+      }
+    ],
+    "provenance": {
+      "sourceTool": "importer",
+      "sourceFormat": "UI.md",
+      "normalizedBy": "importUiIrDocument"
+    },
+    "lossBudget": {
+      "allowed": [],
+      "records": []
+    },
+    "capabilities": {},
+    "extensions": {
+      "importedFrom": {
+        "source": "ui-json",
+        "format": "ui-json"
+      }
+    }
+  },
+  "renamedProjectedArtifact": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<title>UI-IR 导出</title>\n<style>\n  body { margin:0; background:#e0e4ea; font-family:-apple-system,\"PingFang SC\",\"Microsoft YaHei\",sans-serif; display:flex; justify-content:center; padding:40px; }\n  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }\n</style>\n  <script type=\"application/ui-ir+json\" data-ui-ir-manifest=\"0.1\">{\"version\":\"0.1\",\"kind\":\"ui-ir-trace-manifest\",\"target\":\"web\",\"document\":{\"version\":\"0.1\",\"kind\":\"ui-ir\",\"name\":\"root\",\"sourceUiMdPath\":\"UI.md\",\"primitives\":[\"Screen\",\"Container\",\"Component\",\"Token\",\"Asset\",\"Content\",\"State\",\"Event\",\"Transition\",\"Binding\"],\"tokens\":{},\"screen\":{\"id\":\"root\",\"kind\":\"Screen\",\"legacyType\":\"List\",\"layout\":{\"gap\":\"md\"},\"props\":{},\"children\":[{\"id\":\"r2-renamed-form-container\",\"kind\":\"Component\",\"legacyType\":\"container\",\"component\":\"container\",\"props\":{\"content\":\"Interactive Form\"},\"children\":[{\"id\":\"r2-renamed-input-field\",\"kind\":\"Component\",\"legacyType\":\"input\",\"component\":\"input\",\"props\":{\"placeholder\":\"Enter text\"},\"children\":[],\"accessibility\":{\"aria-label\":\"Input Field\"},\"bindings\":[{\"type\":\"input\",\"target\":\"input-value\"}]},{\"id\":\"r2-renamed-submit-button\",\"kind\":\"Component\",\"legacyType\":\"button\",\"component\":\"button\",\"props\":{\"content\":\"Submit\"},\"children\":[],\"accessibility\":{\"aria-label\":\"Submit Button\"},\"events\":[{\"type\":\"click\",\"target\":\"submit-form\"}]}],\"accessibility\":{\"aria-label\":\"Interactive Form\"}}],\"states\":[{\"id\":\"input-value\",\"initial\":\"\",\"transitions\":[{\"event\":\"input\",\"target\":\"input-value\",\"action\":\"set\"}]}],\"events\":[{\"id\":\"submit-form\",\"transitions\":[{\"target\":\"r2-renamed-form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}]}],\"transitions\":[{\"id\":\"submit-form\",\"target\":\"r2-renamed-form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}],\"bindings\":[{\"id\":\"input-value\",\"type\":\"input\",\"target\":\"input-value\"}]},\"intent\":{\"goal\":null,\"constraints\":[]},\"assets\":[],\"states\":[{\"id\":\"input-value\",\"initial\":\"\",\"transitions\":[{\"event\":\"input\",\"target\":\"input-value\",\"action\":\"set\"}]}],\"events\":[{\"id\":\"submit-form\",\"transitions\":[{\"target\":\"r2-renamed-form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}]}],\"transitions\":[{\"id\":\"submit-form\",\"target\":\"r2-renamed-form-container\",\"action\":\"alert\",\"content\":\"Form submitted with value: {{input-value}}\"}],\"bindings\":[{\"id\":\"input-value\",\"type\":\"input\",\"target\":\"input-value\"}],\"provenance\":{\"sourceTool\":\"importer\",\"sourceFormat\":\"UI.md\",\"normalizedBy\":\"importUiIrDocument\"},\"lossBudget\":{\"allowed\":[],\"records\":[]},\"capabilities\":{},\"extensions\":{\"importedFrom\":{\"source\":\"ui-json\",\"format\":\"ui-json\"}}}}</script>\n  <script type=\"application/ui-ir+json\" data-ui-ir-runtime=\"workflow\">{\"version\":\"1\",\"target\":\"web\",\"supportedActions\":[\"click\",\"fill\",\"select\",\"focus\",\"blur\"],\"behaviorChannels\":[\"state\",\"events\",\"transitions\",\"bindings\"],\"behaviorDigest\":\"{\\\"states\\\":[{\\\"id\\\":\\\"input-value\\\",\\\"initial\\\":\\\"\\\",\\\"transitions\\\":[{\\\"event\\\":\\\"input\\\",\\\"target\\\":\\\"input-value\\\",\\\"action\\\":\\\"set\\\"}]}],\\\"events\\\":[{\\\"id\\\":\\\"submit-form\\\",\\\"transitions\\\":[{\\\"target\\\":\\\"r2-renamed-form-container\\\",\\\"action\\\":\\\"alert\\\",\\\"content\\\":\\\"Form submitted with value: {{input-value}}\\\"}]}],\\\"transitions\\\":[{\\\"id\\\":\\\"submit-form\\\",\\\"target\\\":\\\"r2-renamed-form-container\\\",\\\"action\\\":\\\"alert\\\",\\\"content\\\":\\\"Form submitted with value: {{input-value}}\\\"}],\\\"bindings\\\":[{\\\"id\\\":\\\"input-value\\\",\\\"type\\\":\\\"input\\\",\\\"target\\\":\\\"input-value\\\"}]}\"}</script>\n  <script>(function() {\n    const __uiIrState = {}\n    const __uiIrStateRecords = [{\"id\":\"input-value\",\"nodeId\":null,\"name\":\"\"}]\n    const __uiIrEvents = [{\"id\":\"submit-form\",\"trigger\":\"tap\",\"nodeId\":null}]\n    const __uiIrTransitions = [{\"id\":\"submit-form\",\"eventId\":\"\",\"from\":null,\"to\":null,\"nodeId\":null,\"status\":\"applied\"}]\n    const __uiIrBindings = [{\"id\":\"input-value\",\"nodeId\":null,\"source\":\"\",\"target\":\"input-value\",\"mode\":\"state\",\"supported\":true}]\n    const __uiIrLog = []\n    const __uiIrEventNodes = new Set([])\n\n    function __uiIrEvidenceAttribute(prefix, id) {\n      return prefix + String(id || \"\").replace(/\\s+/g, \"-\")\n    }\n\n    function __uiIrSetEvidence(prefix, id, value) {\n      if (typeof document === \"undefined\" || !document.documentElement) return\n      document.documentElement.setAttribute(__uiIrEvidenceAttribute(prefix, id), String(value))\n    }\n\n    function __uiIrResolveNode(nodeId) {\n      if (typeof document === \"undefined\") return null\n      if (nodeId) {\n        const direct = document.querySelector('[data-ui-ir-id=\"' + String(nodeId).replace(/\"/g, '\\\"') + '\"]')\n        if (direct) return direct\n      }\n      return document.querySelector('[data-ui-ir-id=\"root\"]') || null\n    }\n\n    function __uiIrBoolean(value) {\n      return value === true || value === \"true\" || value === \"active\"\n    }\n\n    function __uiIrApplyVisibleState(record, value) {\n      const node = __uiIrResolveNode(record.nodeId)\n      if (!node) return\n      const name = String(record.name || record.id || \"\").toLowerCase()\n      const active = __uiIrBoolean(value)\n      if (name.includes(\"loading\")) node.setAttribute(\"aria-busy\", String(active))\n      if (name.includes(\"error\")) node.setAttribute(\"aria-invalid\", String(active || (value != null && value !== \"\" && value !== false)))\n      if (name.includes(\"disabled\")) {\n        const label = node.textContent ? node.textContent.trim() : \"UI\"\n        node.setAttribute(\"aria-label\", label + (active ? \" disabled\" : \" enabled\"))\n      }\n    }\n\n    function __uiIrSyncStateEvidence() {\n      for (const [key, value] of Object.entries(__uiIrState)) {\n        __uiIrSetEvidence(\"data-ui-ir-state-\", key, value === undefined ? \"null\" : value)\n        const record = __uiIrStateRecords.find((item) => item.id === key)\n        if (record) __uiIrApplyVisibleState(record, value)\n      }\n    }\n\n    function __uiIrApplyBinding(sourceKey) {\n      const after = __uiIrState[sourceKey]\n      for (const binding of __uiIrBindings) {\n        if (!binding.supported) continue\n        const source = binding.source || \"\"\n        const target = binding.target || \"\"\n        const normalizedSource = source.startsWith(\"state:\") ? source.slice(\"state:\".length) : source\n        const normalizedSourceKey = sourceKey.startsWith(\"state:\") ? sourceKey.slice(\"state:\".length) : sourceKey\n        if (normalizedSource !== normalizedSourceKey) continue\n        const node = __uiIrResolveNode(binding.nodeId)\n        if (target === \"props.disabled\" && node) {\n          const label = node.textContent ? node.textContent.trim() : binding.nodeId\n          node.setAttribute(\"aria-label\", label + (__uiIrBoolean(after) ? \" disabled\" : \" enabled\"))\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        if (target === \"props.value\" && node && \"value\" in node) {\n          node.value = after == null ? \"\" : String(after)\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n          continue\n        }\n        const targetKey = target.startsWith(\"state:\") ? target.slice(\"state:\".length) : target\n        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) {\n          __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"unresolved\")\n          continue\n        }\n        __uiIrState[targetKey] = after\n        __uiIrSetEvidence(\"data-ui-ir-binding-\", binding.id, \"applied\")\n      }\n    }\n\n    function __uiIrApplyTransition(eventId) {\n      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)\n      if (!transition) return\n      if (transition.from) {\n        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === \"active\")\n      if (!currentState || currentState !== transition.from) {\n        transition.status = \"unresolved\"\n          const node = __uiIrResolveNode(transition.nodeId)\n          if (node) node.setAttribute(\"aria-pressed\", \"false\")\n          __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n          return\n        }\n      }\n      if (!transition.to) {\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n        return\n      }\n      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {\n        __uiIrState[transition.to] = true\n        transition.status = \"applied\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) {\n          node.setAttribute(\"aria-pressed\", \"true\")\n          node.setAttribute(\"aria-busy\", \"false\")\n        }\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"applied\")\n      } else {\n        transition.status = \"unresolved\"\n        const node = __uiIrResolveNode(transition.nodeId)\n        if (node) node.setAttribute(\"aria-pressed\", \"false\")\n        __uiIrSetEvidence(\"data-ui-ir-transition-\", transition.id, \"unresolved\")\n      }\n    }\n\n    function __uiIrHandleEvent(nodeId, trigger) {\n      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))\n      if (!event) return\n      const last = __uiIrLog[__uiIrLog.length - 1]\n      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return\n      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })\n      __uiIrSyncStateEvidence()\n      __uiIrApplyTransition(event.id)\n      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))\n    }\n\n    if (typeof document !== \"undefined\" && document.addEventListener) {\n      document.addEventListener(\"click\", (event) => {\n        const node = event.target && event.target.closest && event.target.closest(\"[data-ui-ir-id]\")\n        const nodeId = node ? node.getAttribute(\"data-ui-ir-id\") : null\n        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return\n        event.preventDefault()\n        event.stopPropagation()\n        __uiIrHandleEvent(nodeId, \"tap\")\n      }, true)\n    }\n\n    window.__UI_IR_RUNTIME__ = {\n      version: \"1\",\n      target: \"web\",\n      reset(initialState) {\n        const payload = initialState && typeof initialState === \"object\" ? initialState : {}\n        for (const key of Object.keys(__uiIrState)) {\n          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]\n        }\n        __uiIrLog.length = 0\n        __uiIrSyncStateEvidence()\n      },\n      snapshot() {\n        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))\n      },\n      events() {\n        return __uiIrLog.slice()\n      },\n      transitions() {\n        return __uiIrTransitions.slice()\n      },\n      bindings() {\n        return __uiIrBindings.slice()\n      }\n    }\n    __uiIrSyncStateEvidence()\n  })();</script>\n</head>\n<body>\n  <div class=\"phone\">\n    <div class=\"list\" data-ui-ir-id=\"root\" data-ui-ir-kind=\"Screen\" style=\"display:flex;flex-direction:column;gap:0px\">\n      <div class=\"card\" data-ui-ir-id=\"r2-renamed-form-container\" data-ui-ir-kind=\"Component\" aria-label=\"Interactive Form\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \">\n        <input class=\"input\" data-ui-ir-id=\"r2-renamed-input-field\" data-ui-ir-kind=\"Component\" aria-label=\"Input Field\" placeholder=\"Enter text\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \" />\n        <button class=\"btn\" data-ui-ir-id=\"r2-renamed-submit-button\" data-ui-ir-kind=\"Component\" aria-label=\"Submit Button\" style=\"border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px \">Submit</button>\n      </div>\n    </div>  </div>\n</body>\n</html>",
+  "renamedSemanticLocatorWorkflow": {
+    "steps": [
+      {
+        "id": "submit-form",
+        "action": "click",
+        "target": {
+          "selector": "[aria-label=\"Submit Button\"]",
+          "semantic": {
+            "referenceNodeId": "r2-renamed-form-submit",
+            "candidateNodeId": "r2-renamed-submit-button"
+          }
+        },
+        "semanticResolution": {
+          "status": "resolved",
+          "candidates": [
+            "r2-renamed-submit-button"
+          ]
+        }
+      }
+    ],
+    "assertions": [
+      {
+        "id": "structure",
+        "afterStep": "submit-form",
+        "channel": "structure",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "content",
+        "afterStep": "submit-form",
+        "channel": "content",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "assets",
+        "afterStep": "submit-form",
+        "channel": "assets",
+        "path": "window.__UI_IR_RUNTIME__.snapshot",
+        "expected": {}
+      },
+      {
+        "id": "state",
+        "afterStep": "submit-form",
+        "channel": "state",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+        "expected": true
+      },
+      {
+        "id": "events",
+        "afterStep": "submit-form",
+        "channel": "events",
+        "path": "window.__UI_IR_RUNTIME__.events",
+        "expected": [
+          {
+            "id": "event:form:submit",
+            "nodeId": "r2-renamed-form-submit",
+            "trigger": "tap"
+          }
+        ]
+      },
+      {
+        "id": "transitions",
+        "afterStep": "submit-form",
+        "channel": "transitions",
+        "path": "window.__UI_IR_RUNTIME__.transitions",
+        "expected": [
+          {
+            "id": "transition:form:submit",
+            "eventId": "event:form:submit",
+            "from": "state:form:loading",
+            "to": "state:form:error",
+            "status": "applied"
+          }
+        ]
+      },
+      {
+        "id": "bindings",
+        "afterStep": "submit-form",
+        "channel": "bindings",
+        "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+        "expected": true
+      }
+    ],
+    "semanticResolutions": [
+      {
+        "stepId": "submit-form",
+        "status": "resolved",
+        "candidates": [
+          "r2-renamed-submit-button"
+        ]
+      }
+    ]
+  },
+  "observations": {
+    "fixed": {
+      "mode": "fixed-id",
+      "status": "fail",
+      "channels": {
+        "structure": "pass",
+        "content": "pass",
+        "assets": "pass",
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "nodeResolution": {
+        "status": "missing",
+        "steps": [
+          {
+            "stepId": "submit-form",
+            "action": "click",
+            "nodeId": "form-submit",
+            "locator": "[data-ui-ir-id=\"form-submit\"]",
+            "status": "missing",
+            "runtimeStatus": "failed",
+            "error": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-ui-ir-id=\"form-submit\"]') to be visible\u001b[22m\n"
+          }
+        ]
+      },
+      "behavior": {
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "observation": {
+        "version": "1",
+        "target": "web",
+        "mode": "browser-workflow",
+        "scope": "traceable-runtime",
+        "status": "fail",
+        "channels": {
+          "structure": "pass",
+          "content": "pass",
+          "assets": "pass",
+          "state": "fail",
+          "events": "fail",
+          "transitions": "fail",
+          "bindings": "fail"
+        },
+        "scenarios": [
+          {
+            "status": "fail",
+            "steps": [
+              {
+                "id": "submit-form",
+                "action": "click",
+                "target": {
+                  "uiIrId": "form-submit"
+                },
+                "status": "failed",
+                "error": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-ui-ir-id=\"form-submit\"]') to be visible\u001b[22m\n"
+              }
+            ],
+            "assertions": [
+              {
+                "id": "structure",
+                "channel": "structure",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "content",
+                "channel": "content",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "assets",
+                "channel": "assets",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true,
+                "passed": false
+              },
+              {
+                "id": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": [],
+                "passed": false
+              },
+              {
+                "id": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ],
+                "passed": false
+              },
+              {
+                "id": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true,
+                "passed": false
+              }
+            ],
+            "losses": [
+              {
+                "step": "submit-form",
+                "reason": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-ui-ir-id=\"form-submit\"]') to be visible\u001b[22m\n",
+                "severity": "critical",
+                "allowed": false
+              },
+              {
+                "assertion": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true
+              },
+              {
+                "assertion": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": []
+              },
+              {
+                "assertion": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ]
+              },
+              {
+                "assertion": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true
+              }
+            ]
+          }
+        ],
+        "screenshots": [],
+        "losses": [],
+        "evidence": {
+          "browserAvailable": true,
+          "runtimeHookAvailable": true,
+          "oracle": "runtime-hook",
+          "browserVersion": "153.0.8010.12",
+          "console": [],
+          "network": []
+        }
+      }
+    },
+    "semantic": {
+      "mode": "semantic-locator",
+      "status": "fail",
+      "channels": {
+        "structure": "pass",
+        "content": "pass",
+        "assets": "pass",
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "nodeResolution": {
+        "status": "resolved",
+        "steps": [
+          {
+            "stepId": "submit-form",
+            "action": "click",
+            "nodeId": "submit-button",
+            "locator": "[aria-label=\"Submit Button\"]",
+            "status": "resolved",
+            "runtimeStatus": "executed",
+            "error": null
+          }
+        ]
+      },
+      "behavior": {
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "observation": {
+        "version": "1",
+        "target": "web",
+        "mode": "browser-workflow",
+        "scope": "traceable-runtime",
+        "status": "fail",
+        "channels": {
+          "structure": "pass",
+          "content": "pass",
+          "assets": "pass",
+          "state": "fail",
+          "events": "fail",
+          "transitions": "fail",
+          "bindings": "fail"
+        },
+        "scenarios": [
+          {
+            "status": "fail",
+            "steps": [
+              {
+                "id": "submit-form",
+                "action": "click",
+                "target": {
+                  "selector": "[aria-label=\"Submit Button\"]",
+                  "semantic": {
+                    "referenceNodeId": "form-submit",
+                    "candidateNodeId": "submit-button"
+                  }
+                },
+                "status": "executed"
+              }
+            ],
+            "assertions": [
+              {
+                "id": "structure",
+                "channel": "structure",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "content",
+                "channel": "content",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "assets",
+                "channel": "assets",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true,
+                "passed": false
+              },
+              {
+                "id": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": [],
+                "passed": false
+              },
+              {
+                "id": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ],
+                "passed": false
+              },
+              {
+                "id": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true,
+                "passed": false
+              }
+            ],
+            "losses": [
+              {
+                "assertion": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true
+              },
+              {
+                "assertion": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": []
+              },
+              {
+                "assertion": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ]
+              },
+              {
+                "assertion": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true
+              }
+            ]
+          }
+        ],
+        "screenshots": [],
+        "losses": [],
+        "evidence": {
+          "browserAvailable": true,
+          "runtimeHookAvailable": true,
+          "oracle": "runtime-hook",
+          "browserVersion": "153.0.8010.12",
+          "console": [],
+          "network": []
+        }
+      }
+    },
+    "renamedSemantic": {
+      "mode": "renamed-id-semantic-locator",
+      "status": "fail",
+      "channels": {
+        "structure": "pass",
+        "content": "pass",
+        "assets": "pass",
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "nodeResolution": {
+        "status": "resolved",
+        "steps": [
+          {
+            "stepId": "submit-form",
+            "action": "click",
+            "nodeId": "r2-renamed-submit-button",
+            "locator": "[aria-label=\"Submit Button\"]",
+            "status": "resolved",
+            "runtimeStatus": "executed",
+            "error": null
+          }
+        ]
+      },
+      "behavior": {
+        "state": "fail",
+        "events": "fail",
+        "transitions": "fail",
+        "bindings": "fail"
+      },
+      "observation": {
+        "version": "1",
+        "target": "web",
+        "mode": "browser-workflow",
+        "scope": "traceable-runtime",
+        "status": "fail",
+        "channels": {
+          "structure": "pass",
+          "content": "pass",
+          "assets": "pass",
+          "state": "fail",
+          "events": "fail",
+          "transitions": "fail",
+          "bindings": "fail"
+        },
+        "scenarios": [
+          {
+            "status": "fail",
+            "steps": [
+              {
+                "id": "submit-form",
+                "action": "click",
+                "target": {
+                  "selector": "[aria-label=\"Submit Button\"]",
+                  "semantic": {
+                    "referenceNodeId": "r2-renamed-form-submit",
+                    "candidateNodeId": "r2-renamed-submit-button"
+                  }
+                },
+                "status": "executed"
+              }
+            ],
+            "assertions": [
+              {
+                "id": "structure",
+                "channel": "structure",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "content",
+                "channel": "content",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "assets",
+                "channel": "assets",
+                "path": "window.__UI_IR_RUNTIME__.snapshot",
+                "expected": {},
+                "actual": {},
+                "passed": true
+              },
+              {
+                "id": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true,
+                "passed": false
+              },
+              {
+                "id": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "r2-renamed-form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": [],
+                "passed": false
+              },
+              {
+                "id": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ],
+                "passed": false
+              },
+              {
+                "id": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true,
+                "passed": false
+              }
+            ],
+            "losses": [
+              {
+                "assertion": "state",
+                "channel": "state",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:loading",
+                "expected": true
+              },
+              {
+                "assertion": "events",
+                "channel": "events",
+                "path": "window.__UI_IR_RUNTIME__.events",
+                "expected": [
+                  {
+                    "id": "event:form:submit",
+                    "nodeId": "r2-renamed-form-submit",
+                    "trigger": "tap"
+                  }
+                ],
+                "actual": []
+              },
+              {
+                "assertion": "transitions",
+                "channel": "transitions",
+                "path": "window.__UI_IR_RUNTIME__.transitions",
+                "expected": [
+                  {
+                    "id": "transition:form:submit",
+                    "eventId": "event:form:submit",
+                    "from": "state:form:loading",
+                    "to": "state:form:error",
+                    "status": "applied"
+                  }
+                ],
+                "actual": [
+                  {
+                    "id": "submit-form",
+                    "eventId": "",
+                    "from": null,
+                    "to": null,
+                    "nodeId": null,
+                    "status": "applied"
+                  }
+                ]
+              },
+              {
+                "assertion": "bindings",
+                "channel": "bindings",
+                "path": "window.__UI_IR_RUNTIME__.snapshot.state:form:error",
+                "expected": true
+              }
+            ]
+          }
+        ],
+        "screenshots": [],
+        "losses": [],
+        "evidence": {
+          "browserAvailable": true,
+          "runtimeHookAvailable": true,
+          "oracle": "runtime-hook",
+          "browserVersion": "153.0.8010.12",
+          "console": [],
+          "network": []
+        }
+      }
+    }
+  },
+  "diagnostic": {
+    "status": "fail",
+    "classification": "proposal-or-projector-or-behavior-failure",
+    "reason": "semantic locator or renamed semantic workflow did not pass the behavior assertions",
+    "nodeResolution": {
+      "fixed": "missing",
+      "semantic": "resolved",
+      "renamedSemantic": "resolved"
+    },
+    "behavior": {
+      "fixed": "fail",
+      "semantic": "fail",
+      "renamedSemantic": "fail"
+    }
+  },
+  "limitations": [
+    "R2 replays accepted R1 UI-IR and does not call a model.",
+    "The fixed, semantic, and renamed modes reuse the same workflow actions and channel assertions.",
+    "A missing projected semantic node is not attributed to ID alignment alone."
+  ]
+}

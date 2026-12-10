@@ -1,0 +1,217 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir",
+  "name": "static-page-web-asset-density",
+  "sourceUiMdPath": "benchmarks/static-page/UI.md",
+  "primitives": [
+    "Screen",
+    "Container",
+    "Component",
+    "Token",
+    "Asset",
+    "Content",
+    "State",
+    "Event",
+    "Transition",
+    "Binding"
+  ],
+  "tokens": {},
+  "screen": {
+    "id": "root",
+    "kind": "Screen",
+    "legacyType": "List",
+    "layout": {
+      "flow": "column",
+      "gap": "lg"
+    },
+    "props": {
+      "gap": "lg"
+    },
+    "children": [
+      {
+        "id": "static-summary",
+        "kind": "Container",
+        "legacyType": "Card",
+        "containerKind": "Card",
+        "layout": {
+          "flow": "stack",
+          "gap": "md"
+        },
+        "props": {
+          "variant": "flat",
+          "radius": "card"
+        },
+        "children": [
+          {
+            "id": "static-title",
+            "kind": "Content",
+            "legacyType": "Text",
+            "contentKind": "text",
+            "text": "Static summary",
+            "typography": {
+              "size": "title",
+              "weight": "bold"
+            },
+            "props": {
+              "content": "Static summary",
+              "size": "title",
+              "weight": "bold"
+            }
+          },
+          {
+            "id": "static-description",
+            "kind": "Content",
+            "legacyType": "Text",
+            "contentKind": "text",
+            "text": "A deterministic page with tokens, content, and an asset.",
+            "typography": {
+              "size": "base",
+              "weight": "regular"
+            },
+            "props": {
+              "content": "A deterministic page with tokens, content, and an asset.",
+              "size": "base",
+              "weight": "regular"
+            }
+          },
+          {
+            "id": "static-image",
+            "kind": "Asset",
+            "legacyType": "Image",
+            "assetKind": "image",
+            "source": "asset://static-summary",
+            "props": {
+              "src": "asset://static-summary",
+              "variant": "flat",
+              "radius": "card"
+            }
+          }
+        ]
+      },
+      {
+        "id": "static-page-research-asset",
+        "kind": "Asset",
+        "assetKind": "image",
+        "source": "asset://research-density",
+        "props": {
+          "src": "asset://research-density"
+        },
+        "children": []
+      }
+    ]
+  },
+  "intent": {
+    "goal": null,
+    "constraints": []
+  },
+  "assets": [
+    {
+      "id": "asset:static-image",
+      "kind": "Asset",
+      "assetKind": "image",
+      "source": "asset://static-summary",
+      "nodeId": "static-image"
+    },
+    {
+      "id": "static-page-research-asset",
+      "assetKind": "image",
+      "source": "asset://research-density"
+    }
+  ],
+  "states": [],
+  "events": [],
+  "transitions": [],
+  "bindings": [
+    {
+      "id": "binding:root:gap",
+      "kind": "Binding",
+      "nodeId": "root",
+      "target": "props.gap",
+      "source": "tokens.space.lg",
+      "mode": "token"
+    },
+    {
+      "id": "binding:static-summary:radius",
+      "kind": "Binding",
+      "nodeId": "static-summary",
+      "target": "props.radius",
+      "source": "tokens.radius.card",
+      "mode": "token"
+    },
+    {
+      "id": "binding:static-title:content",
+      "kind": "Binding",
+      "nodeId": "static-title",
+      "target": "content.text",
+      "source": "content:static-title",
+      "mode": "content"
+    },
+    {
+      "id": "binding:static-description:content",
+      "kind": "Binding",
+      "nodeId": "static-description",
+      "target": "content.text",
+      "source": "content:static-description",
+      "mode": "content"
+    },
+    {
+      "id": "binding:static-image:radius",
+      "kind": "Binding",
+      "nodeId": "static-image",
+      "target": "props.radius",
+      "source": "tokens.radius.card",
+      "mode": "token"
+    },
+    {
+      "id": "binding:static-image:asset",
+      "kind": "Binding",
+      "nodeId": "static-image",
+      "target": "asset.source",
+      "source": "asset:static-image",
+      "mode": "asset"
+    }
+  ],
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "static-page",
+    "sourceId": "synthetic:web:static-page:asset-density:ablation:state",
+    "importedAt": "2026-09-19",
+    "researchVariant": "asset-density",
+    "baseCaseId": "static-page.web.asset-density",
+    "ablationChannel": "not-applicable",
+    "requestedAblationChannel": "state"
+  },
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "capabilities": {
+    "compose": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "swiftui": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "flutter": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "web": [
+      "structure",
+      "tokens",
+      "assets",
+      "content",
+      "provenance"
+    ]
+  },
+  "extensions": {}
+}

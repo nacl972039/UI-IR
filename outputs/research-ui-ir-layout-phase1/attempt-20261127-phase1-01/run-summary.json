@@ -1,0 +1,282 @@
+{
+  "schema": "uiir.layout.phase1.run-summary.v1",
+  "attemptId": "attempt-20261127-phase1-01",
+  "counts": {
+    "primary": 26,
+    "primaryMatchesExpected": 26,
+    "positivePrimary": 10,
+    "positivePrimaryPass": 10,
+    "negativePrimary": 16,
+    "negativeStageMatches": 16,
+    "nativeSupplement": 15,
+    "nativeArtifactPass": 15,
+    "nativeRuntimeUnavailable": 15
+  },
+  "perCase": [
+    {
+      "caseId": "P1",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P2",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P3a",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P3b",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P4",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P5",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P6",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P7",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P8",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "P9",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "N1",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight"
+    },
+    {
+      "caseId": "N2",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight"
+    },
+    {
+      "caseId": "N3",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "preflight"
+    },
+    {
+      "caseId": "N4",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "grounded"
+    },
+    {
+      "caseId": "N5a",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight"
+    },
+    {
+      "caseId": "N5b",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "preflight"
+    },
+    {
+      "caseId": "N6",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration"
+    },
+    {
+      "caseId": "N7a",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration"
+    },
+    {
+      "caseId": "N7b",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "artifact"
+    },
+    {
+      "caseId": "N7c",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration"
+    },
+    {
+      "caseId": "N8",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "artifact"
+    },
+    {
+      "caseId": "N9a",
+      "expected": "degraded-verified",
+      "actual": "degraded-verified",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "N9b",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "N9c",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "runtime"
+    },
+    {
+      "caseId": "N10a",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "stage": "grounded"
+    },
+    {
+      "caseId": "N10b",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "stage": "runtime"
+    }
+  ],
+  "nativeSupplement": [
+    {
+      "caseId": "compose-linear",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "compose-overlay",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "compose-uniformgrid",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "compose-box",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "compose-degraded",
+      "target": "compose",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "swiftui-linear",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "swiftui-overlay",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "swiftui-uniformgrid",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "swiftui-box",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "swiftui-degraded",
+      "target": "swiftui",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "flutter-linear",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "flutter-overlay",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "flutter-uniformgrid",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "flutter-box",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    },
+    {
+      "caseId": "flutter-degraded",
+      "target": "flutter",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable"
+    }
+  ],
+  "hostedRequests": 0,
+  "archiveStatus": "actual pipeline executions; earlier expected-only draft explicitly invalidated"
+}

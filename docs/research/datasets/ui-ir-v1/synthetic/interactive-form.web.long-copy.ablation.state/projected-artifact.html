@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UI-IR 导出</title>
+<style>
+  body { margin:0; background:#e0e4ea; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; padding:40px; }
+  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }
+</style>
+  <script type="application/ui-ir+json" data-ui-ir-manifest="0.1">{"version":"0.1","kind":"ui-ir-trace-manifest","target":"web","document":{"version":"0.1","kind":"ui-ir","name":"interactive-form-web-long-copy","sourceUiMdPath":"benchmarks/interactive-form/UI.md","primitives":["Screen","Container","Component","Token","Asset","Content","State","Event","Transition","Binding"],"tokens":{},"screen":{"id":"root","kind":"Screen","legacyType":"List","layout":{"flow":"column","gap":"md"},"props":{"gap":"md"},"children":[{"id":"form-title","kind":"Content","legacyType":"Text","contentKind":"text","text":"Account form","typography":{"size":"title","weight":"bold"},"props":{"content":"Account form This controlled research variant extends the copy for deterministic content stress.","size":"title","weight":"bold"}},{"id":"form-email","kind":"Component","legacyType":"Input","component":"Input","props":{"placeholder":"Email","disabled":false},"children":[]},{"id":"form-error","kind":"Content","legacyType":"Text","contentKind":"text","text":"Email is invalid","typography":{"size":"sm","weight":"regular"},"props":{"content":"Email is invalid","size":"sm","weight":"regular"}},{"id":"form-submit","kind":"Component","legacyType":"Button","component":"Button","props":{"label":"Submit","variant":"convex","radius":"btn","disabled":true},"children":[]}]},"intent":{"goal":null,"constraints":[]},"assets":[],"states":[],"events":[{"id":"event:form:email-change","kind":"Event","nodeId":"form-email","name":"email-change","trigger":"change"},{"id":"event:form:submit","kind":"Event","nodeId":"form-submit","name":"submit","trigger":"tap"}],"transitions":[{"id":"transition:form:submit","kind":"Transition","nodeId":"form","event":"event:form:submit","from":"state:form:loading","to":"state:form:error"}],"bindings":[{"id":"binding:form:email","kind":"Binding","nodeId":"form-email","target":"props.value","source":"state:form:loading","mode":"state"},{"id":"binding:form:submit","kind":"Binding","nodeId":"form-submit","target":"props.disabled","source":"state:form:loading","mode":"state"}],"provenance":{"sourceTool":"ui-ir-standard-benchmark","sourceFormat":"ui-json","benchmark":"interactive-form","sourceId":"synthetic:web:interactive-form:long-copy:ablation:state","importedAt":"2026-09-19","researchVariant":"long-copy","ablationChannel":"state","baseCaseId":"interactive-form.web.long-copy","requestedAblationChannel":"state"},"lossBudget":{"allowed":[],"records":[]},"capabilities":{"compose":["structure","tokens","assets","content"],"swiftui":["structure","tokens","assets","content"],"flutter":["structure","tokens","assets","content"],"web":["structure","tokens","assets","content","provenance"]},"extensions":{}}}</script>
+  <script type="application/ui-ir+json" data-ui-ir-runtime="workflow">{"version":"1","target":"web","supportedActions":["click","fill","select","focus","blur"],"behaviorChannels":["events","transitions","bindings"],"behaviorDigest":"{\"states\":[],\"events\":[{\"id\":\"event:form:email-change\",\"kind\":\"Event\",\"nodeId\":\"form-email\",\"name\":\"email-change\",\"trigger\":\"change\"},{\"id\":\"event:form:submit\",\"kind\":\"Event\",\"nodeId\":\"form-submit\",\"name\":\"submit\",\"trigger\":\"tap\"}],\"transitions\":[{\"id\":\"transition:form:submit\",\"kind\":\"Transition\",\"nodeId\":\"form\",\"event\":\"event:form:submit\",\"from\":\"state:form:loading\",\"to\":\"state:form:error\"}],\"bindings\":[{\"id\":\"binding:form:email\",\"kind\":\"Binding\",\"nodeId\":\"form-email\",\"target\":\"props.value\",\"source\":\"state:form:loading\",\"mode\":\"state\"},{\"id\":\"binding:form:submit\",\"kind\":\"Binding\",\"nodeId\":\"form-submit\",\"target\":\"props.disabled\",\"source\":\"state:form:loading\",\"mode\":\"state\"}]}"}</script>
+  <script>(function() {
+    const __uiIrState = {}
+    const __uiIrEvents = [{"id":"event:form:email-change","trigger":"change","nodeId":"form-email"},{"id":"event:form:submit","trigger":"tap","nodeId":"form-submit"}]
+    const __uiIrTransitions = [{"id":"transition:form:submit","eventId":"event:form:submit","from":"state:form:loading","to":"state:form:error","status":"applied"}]
+    const __uiIrBindings = [{"id":"binding:form:email","source":"state:form:loading","target":"props.value","mode":"state","supported":true},{"id":"binding:form:submit","source":"state:form:loading","target":"props.disabled","mode":"state","supported":true}]
+    const __uiIrLog = []
+    const __uiIrEventNodes = new Set(["form-email","form-submit"])
+
+    function __uiIrApplyBinding(sourceKey) {
+      const after = __uiIrState[sourceKey]
+      for (const binding of __uiIrBindings) {
+        if (!binding.supported) continue
+        const source = binding.source || ""
+        const target = binding.target || ""
+        const normalizedSource = source.startsWith("state:") ? source.slice("state:".length) : source
+        if (normalizedSource !== sourceKey) continue
+        const targetKey = target.startsWith("state:") ? target.slice("state:".length) : target
+        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) continue
+        __uiIrState[targetKey] = after
+      }
+    }
+
+    function __uiIrApplyTransition(eventId) {
+      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)
+      if (!transition) return
+      if (transition.from) {
+        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === "active")
+        if (!currentState || currentState !== transition.from) {
+          transition.status = "unresolved"
+          return
+        }
+      }
+      if (!transition.to) return
+      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {
+        __uiIrState[transition.to] = true
+        transition.status = "applied"
+      }
+    }
+
+    function __uiIrHandleEvent(nodeId, trigger) {
+      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))
+      if (!event) return
+      const last = __uiIrLog[__uiIrLog.length - 1]
+      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return
+      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })
+      __uiIrApplyTransition(event.id)
+      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))
+    }
+
+    if (typeof document !== "undefined" && document.addEventListener) {
+      document.addEventListener("click", (event) => {
+        const node = event.target && event.target.closest && event.target.closest("[data-ui-ir-id]")
+        const nodeId = node ? node.getAttribute("data-ui-ir-id") : null
+        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return
+        event.preventDefault()
+        event.stopPropagation()
+        __uiIrHandleEvent(nodeId, "tap")
+      }, true)
+    }
+
+    window.__UI_IR_RUNTIME__ = {
+      version: "1",
+      target: "web",
+      reset(initialState) {
+        const payload = initialState && typeof initialState === "object" ? initialState : {}
+        for (const key of Object.keys(__uiIrState)) {
+          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]
+        }
+        __uiIrLog.length = 0
+      },
+      snapshot() {
+        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))
+      },
+      events() {
+        return __uiIrLog.slice()
+      },
+      transitions() {
+        return __uiIrTransitions.slice()
+      },
+      bindings() {
+        return __uiIrBindings.slice()
+      }
+    }
+  })();</script>
+</head>
+<body>
+  <div class="phone">
+    <div class="list" data-ui-ir-id="root" data-ui-ir-kind="Screen" style="display:flex;flex-direction:column;gap:0px">
+      <div class="txt" data-ui-ir-id="form-title" data-ui-ir-kind="Content" style="font-size:26px;font-weight:700;color:">Account form This controlled research variant extends the copy for deterministic content stress.</div>
+      <input class="input" data-ui-ir-id="form-email" data-ui-ir-kind="Component" placeholder="Email" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px " />
+      <div class="txt" data-ui-ir-id="form-error" data-ui-ir-kind="Content" style="font-size:13px;font-weight:400;color:">Email is invalid</div>
+      <button class="btn" data-ui-ir-id="form-submit" data-ui-ir-kind="Component" style="border-radius:0px;background:;box-shadow:inset 2px 2px 4px , inset -2px -2px 4px ">Submit</button>
+    </div>  </div>
+</body>
+</html>

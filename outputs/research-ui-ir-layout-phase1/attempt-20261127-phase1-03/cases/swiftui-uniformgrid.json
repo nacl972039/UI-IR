@@ -1,0 +1,743 @@
+{
+  "fixture": {
+    "schema": "uiir.layout.phase1.case.v1",
+    "caseId": "swiftui-uniformgrid",
+    "id": "swiftui-uniformgrid",
+    "expected": {
+      "status": "static-pass; runtime=unavailable",
+      "runtime": "unavailable"
+    },
+    "input": {
+      "view": {
+        "environments": [
+          {
+            "id": "swiftui-320",
+            "target": "swiftui",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "logical",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "candidateId": "candidate-a",
+            "nodes": [
+              {
+                "nodeId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "UniformGrid",
+                    "columns": 2,
+                    "rowSizing": "equal-rows"
+                  }
+                },
+                "children": [
+                  "a",
+                  "b"
+                ],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 60
+                    }
+                  }
+                },
+                "overflow": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": "visible"
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": "visible"
+                  }
+                },
+                "padding": {
+                  "state": "explicit",
+                  "value": {
+                    "inline": 0,
+                    "block": 0
+                  }
+                },
+                "gap": {
+                  "state": "explicit",
+                  "value": 0
+                }
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              },
+              {
+                "nodeId": "b",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              }
+            ],
+            "constraints": []
+          }
+        ]
+      },
+      "target": "swiftui",
+      "capability": "supported",
+      "lossBudget": {},
+      "fault": null,
+      "omitRuntime": false,
+      "queries": [],
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "swiftui-320",
+            "target": "swiftui",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "logical",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "swiftui-uniformgrid",
+            "inputDigest": "sha256:8660ba01140f1edc4039b1dfb7f8471c76389b2d60257baf0a09bdb77ed9c68a"
+          },
+          "samples": []
+        }
+      ]
+    },
+    "inputSha256": "sha256:63b256b981e9bf8937e7a52df7aa42ac6b8cffdcf80d2f785ca32e316d8ab3a8",
+    "environment": {
+      "id": "swiftui-320",
+      "target": "swiftui",
+      "adapterVersion": "layout-phase1-v1",
+      "targetUnit": "logical",
+      "viewportLu": {
+        "inline": 320,
+        "block": 200
+      },
+      "pixelsPerLu": 1,
+      "dpr": 1,
+      "scaleSource": "logical-identity",
+      "typographyProfile": {
+        "id": "mono",
+        "digest": "sha256:mono-system",
+        "locale": "en-US",
+        "textScaleDigest": "sha256:identity"
+      },
+      "scope": "E:swiftui-uniformgrid"
+    },
+    "measurement": {
+      "origin": "fixture"
+    },
+    "adapter": {
+      "version": "restricted-layout-v1"
+    },
+    "toleranceProfile": {
+      "id": "independent-phase1-calibration-v1",
+      "maxToleranceLuByRelation": {
+        "size-policy": 0.5,
+        "size-bounds": 0.5,
+        "ordered": 0.5,
+        "gap": 0.5,
+        "alignment": 0.5,
+        "anchor": 0.5,
+        "layer-order": 0.5,
+        "track-equality": 0.5,
+        "cell-assignment": 0.5,
+        "grid-row-sizing": 0.5,
+        "containment": 3,
+        "overflow": 3,
+        "scroll-viewport": 3,
+        "content-extent": 3,
+        "responsive-selection": 0.5,
+        "aspect-ratio": 0.5,
+        "overlap": 0.5
+      }
+    },
+    "traceMapping": [
+      {
+        "nodeId": "root",
+        "parentId": null,
+        "obligations": [
+          "size-policy",
+          "size-policy",
+          "overlap",
+          "ordered",
+          "gap",
+          "track-equality",
+          "cell-assignment",
+          "grid-row-sizing",
+          "overflow",
+          "containment",
+          "overflow",
+          "containment"
+        ]
+      },
+      {
+        "nodeId": "a",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      },
+      {
+        "nodeId": "b",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      }
+    ],
+    "target": "swiftui"
+  },
+  "result": {
+    "semantic": {
+      "preflight": {
+        "status": "static-pass",
+        "survivingCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": null,
+        "prunedCandidates": [],
+        "candidateResults": [
+          {
+            "candidateId": "candidate-a",
+            "status": "static-pass",
+            "issues": []
+          }
+        ],
+        "issues": []
+      },
+      "grounded": {
+        "status": "resolved",
+        "outcomes": [
+          {
+            "candidateId": "candidate-a",
+            "environments": [
+              {
+                "status": "feasible",
+                "candidateId": "candidate-a",
+                "environmentId": "swiftui-320",
+                "signature": {
+                  "allocations": {
+                    "a": {
+                      "inline": 20,
+                      "block": 60,
+                      "grid": {
+                        "row": 0,
+                        "column": 0
+                      }
+                    },
+                    "b": {
+                      "inline": 20,
+                      "block": 60,
+                      "grid": {
+                        "row": 0,
+                        "column": 1
+                      }
+                    }
+                  },
+                  "grids": {
+                    "root": {
+                      "columnsLu": [
+                        50,
+                        50
+                      ],
+                      "rowHeightsLu": [
+                        60
+                      ],
+                      "rows": 1
+                    }
+                  }
+                },
+                "obligations": [
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 60
+                    }
+                  },
+                  {
+                    "kind": "overlap",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a",
+                      "b"
+                    ],
+                    "sourcePrimitive": "UniformGrid",
+                    "policy": "forbidden",
+                    "source": "primitive-default"
+                  },
+                  {
+                    "kind": "ordered",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a",
+                      "b"
+                    ]
+                  },
+                  {
+                    "kind": "gap",
+                    "nodeId": "root",
+                    "valueLu": 0
+                  },
+                  {
+                    "kind": "track-equality",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "trackCount": 2,
+                    "mode": "equal-columns"
+                  },
+                  {
+                    "kind": "cell-assignment",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a",
+                      "b"
+                    ],
+                    "columns": 2
+                  },
+                  {
+                    "kind": "grid-row-sizing",
+                    "nodeId": "root",
+                    "rowSizing": "equal-rows"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "b",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "b",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "prunedCandidateIds": [],
+        "feasibleCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": "candidate-a",
+        "representative": {
+          "candidateId": "candidate-a",
+          "nodes": [
+            {
+              "nodeId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "UniformGrid",
+                  "columns": 2,
+                  "rowSizing": "equal-rows"
+                }
+              },
+              "children": [
+                "a",
+                "b"
+              ],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 100
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 60
+                  }
+                }
+              },
+              "overflow": {
+                "inline": {
+                  "state": "explicit",
+                  "value": "visible"
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": "visible"
+                }
+              },
+              "padding": {
+                "state": "explicit",
+                "value": {
+                  "inline": 0,
+                  "block": 0
+                }
+              },
+              "gap": {
+                "state": "explicit",
+                "value": 0
+              }
+            },
+            {
+              "nodeId": "a",
+              "parentId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Leaf"
+                }
+              },
+              "children": [],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                }
+              }
+            },
+            {
+              "nodeId": "b",
+              "parentId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Leaf"
+                }
+              },
+              "children": [],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                }
+              }
+            }
+          ],
+          "constraints": []
+        },
+        "residualAmbiguity": null
+      }
+    },
+    "declaration": {
+      "status": "supported",
+      "declarationVerdict": "pass",
+      "reason": null,
+      "evaluations": [
+        {
+          "status": "supported",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-v1",
+          "obligations": [
+            "size-policy",
+            "overlap",
+            "ordered",
+            "gap",
+            "track-equality",
+            "cell-assignment",
+            "grid-row-sizing",
+            "overflow",
+            "containment"
+          ],
+          "degradedObligations": null,
+          "losses": []
+        },
+        {
+          "status": "supported",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-v1",
+          "obligations": [
+            "size-policy"
+          ],
+          "degradedObligations": null,
+          "losses": []
+        }
+      ],
+      "losses": [],
+      "cumulativeLosses": []
+    },
+    "artifact": {
+      "status": "pass"
+    },
+    "runtime": {
+      "status": "unavailable",
+      "reason": "native-runtime-adapter-unavailable"
+    },
+    "degradation": {
+      "status": "not-applicable",
+      "losses": []
+    },
+    "evidence": {
+      "fixtureMeasurementProvided": true,
+      "fixtureMeasurementUsedForGroundedResolution": true,
+      "inputSha256": "sha256:63b256b981e9bf8937e7a52df7aa42ac6b8cffdcf80d2f785ca32e316d8ab3a8",
+      "target": "swiftui",
+      "environmentIds": [
+        "swiftui-320"
+      ],
+      "measurementOrigin": "fixture",
+      "fault": null,
+      "lossBudget": {}
+    },
+    "aggregate": "static-pass; runtime=unavailable",
+    "caseId": "swiftui-uniformgrid",
+    "stage": "artifact",
+    "execution": {
+      "pipelineInvocations": 1,
+      "runtimeInvocations": 0,
+      "loweringInvocations": 1,
+      "auditInvocations": 1,
+      "environmentInvocations": [],
+      "hostedCalls": 0
+    },
+    "lowering": {
+      "status": "pass",
+      "source": "// uiir-layout-contract:{\"declaration\":{\"status\":\"supported\",\"declarationVerdict\":\"pass\",\"reason\":null,\"evaluations\":[{\"status\":\"supported\",\"declarationVerdict\":\"pass\",\"reason\":null,\"loweringRule\":\"restricted-layout-v1\",\"obligations\":[\"size-policy\",\"overlap\",\"ordered\",\"gap\",\"track-equality\",\"cell-assignment\",\"grid-row-sizing\",\"overflow\",\"containment\"],\"degradedObligations\":null,\"losses\":[]},{\"status\":\"supported\",\"declarationVerdict\":\"pass\",\"reason\":null,\"loweringRule\":\"restricted-layout-v1\",\"obligations\":[\"size-policy\"],\"degradedObligations\":null,\"losses\":[]}],\"losses\":[],\"cumulativeLosses\":[]},\"constraints\":{\"candidate\":[],\"nodes\":[]},\"textProfiles\":[]}\n// uiir-layout-node:root\nVStack(alignment: .leading, spacing: 0) {\nHStack(alignment: .top, spacing: 0) {\n// uiir-layout-node:a\nColor.clear\n.frame(width: 20, height: 20, alignment: .topLeading)\n.frame(width: 50, height: 60, alignment: .topLeading)\n// uiir-layout-node:b\nColor.clear\n.frame(width: 20, height: 20, alignment: .topLeading)\n.frame(width: 50, height: 60, alignment: .topLeading)\n}\n}\n.padding(.horizontal, 0)\n.padding(.vertical, 0)\n.frame(width: 100, height: 60, alignment: .topLeading)\n",
+      "target": "swiftui",
+      "traceMap": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "childIds": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "childIds": []
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "childIds": []
+        }
+      ],
+      "losses": [],
+      "obligations": [
+        "size-policy",
+        "overlap",
+        "ordered",
+        "gap",
+        "track-equality",
+        "cell-assignment",
+        "grid-row-sizing",
+        "overflow",
+        "containment"
+      ],
+      "degradedObligations": null,
+      "originalObligations": [
+        "size-policy",
+        "overlap",
+        "ordered",
+        "gap",
+        "track-equality",
+        "cell-assignment",
+        "grid-row-sizing",
+        "overflow",
+        "containment"
+      ],
+      "cumulativeLosses": [],
+      "constraints": {
+        "candidate": [],
+        "nodes": []
+      },
+      "textProfiles": [],
+      "variantId": null
+    },
+    "measurementPacks": [
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "swiftui-320",
+          "target": "swiftui",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "logical",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "swiftui-uniformgrid",
+          "inputDigest": "sha256:8660ba01140f1edc4039b1dfb7f8471c76389b2d60257baf0a09bdb77ed9c68a"
+        },
+        "samples": []
+      }
+    ]
+  }
+}

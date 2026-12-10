@@ -1,0 +1,349 @@
+{
+  "version": "1.0",
+  "kind": "ui-ir-evidence-run",
+  "caseId": "reusable-card.web.baseline.mutation.text",
+  "family": "reusable-card",
+  "target": "web",
+  "status": "fail",
+  "declarationVerdict": "pass",
+  "artifactVerdict": "pass",
+  "runtimeVerdict": {
+    "status": "fail",
+    "reason": "workflow observation failed",
+    "channels": {
+      "structure": "unavailable",
+      "content": "fail",
+      "assets": "unavailable",
+      "state": "unavailable",
+      "events": "unavailable",
+      "transitions": "unavailable",
+      "bindings": "unavailable"
+    },
+    "losses": []
+  },
+  "channels": {
+    "structure": "retained",
+    "content": "lost",
+    "bindings": "unknown",
+    "provenance": "retained",
+    "slots": "retained"
+  },
+  "losses": [
+    {
+      "path": "runtime",
+      "field": "runtime",
+      "reason": "workflow observation failed",
+      "severity": "critical",
+      "allowed": false
+    }
+  ],
+  "criticalLossCount": 1,
+  "evidence": {
+    "source": {
+      "digest": {
+        "algorithm": "fnv1a32",
+        "value": "fnv1a32-ee6681c0"
+      }
+    },
+    "artifact": {
+      "digest": {
+        "algorithm": "fnv1a32",
+        "value": "fnv1a32-5cf6fc02"
+      }
+    },
+    "runtime": {
+      "status": "fail",
+      "reason": "workflow observation failed",
+      "channels": {
+        "structure": "unavailable",
+        "content": "fail",
+        "assets": "unavailable",
+        "state": "unavailable",
+        "events": "unavailable",
+        "transitions": "unavailable",
+        "bindings": "unavailable"
+      },
+      "mode": "browser-workflow",
+      "scope": "traceable-runtime",
+      "losses": [],
+      "evidence": {
+        "browserAvailable": true,
+        "runtimeHookAvailable": false,
+        "oracle": "external-observable",
+        "browserVersion": "153.0.8010.12",
+        "console": [],
+        "network": []
+      },
+      "scenarios": [
+        {
+          "status": "fail",
+          "steps": [],
+          "assertions": [
+            {
+              "id": "content-visible",
+              "channel": "content",
+              "expected": "Reusable card title",
+              "actual": "__UI_IR_R3_1_MUTATED__",
+              "passed": false
+            }
+          ],
+          "losses": [
+            {
+              "assertion": "content-visible",
+              "channel": "content",
+              "expected": "Reusable card title",
+              "actual": "__UI_IR_R3_1_MUTATED__"
+            }
+          ]
+        }
+      ],
+      "screenshots": []
+    },
+    "workflow": {
+      "version": "1",
+      "target": "web",
+      "mode": "browser-workflow",
+      "scope": "traceable-runtime",
+      "status": "fail",
+      "channels": {
+        "structure": "unavailable",
+        "content": "fail",
+        "assets": "unavailable",
+        "state": "unavailable",
+        "events": "unavailable",
+        "transitions": "unavailable",
+        "bindings": "unavailable"
+      },
+      "scenarios": [
+        {
+          "status": "fail",
+          "steps": [],
+          "assertions": [
+            {
+              "id": "content-visible",
+              "channel": "content",
+              "expected": "Reusable card title",
+              "actual": "__UI_IR_R3_1_MUTATED__",
+              "passed": false
+            }
+          ],
+          "losses": [
+            {
+              "assertion": "content-visible",
+              "channel": "content",
+              "expected": "Reusable card title",
+              "actual": "__UI_IR_R3_1_MUTATED__"
+            }
+          ]
+        }
+      ],
+      "screenshots": [],
+      "losses": [],
+      "evidence": {
+        "browserAvailable": true,
+        "runtimeHookAvailable": false,
+        "oracle": "external-observable",
+        "browserVersion": "153.0.8010.12",
+        "console": [],
+        "network": []
+      }
+    },
+    "visual": {
+      "version": "1.0",
+      "status": "unavailable",
+      "reason": "expected screenshot was not supplied",
+      "comparison": null,
+      "artifactRefs": {
+        "actual": null,
+        "reference": null,
+        "diff": null
+      }
+    },
+    "verification": {
+      "version": "1",
+      "target": "web",
+      "declarationVerdict": "pass",
+      "artifactVerdict": "pass",
+      "runtimeVerdict": {
+        "status": "fail",
+        "reason": "workflow observation failed",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "losses": []
+      },
+      "evidenceStatus": "invalid",
+      "channels": {
+        "structure": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen",
+                "id": "root"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"root\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"root\"",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0]",
+                "id": "reusable-card"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"reusable-card\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"reusable-card\"",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        },
+        "content": {
+          "status": "lost",
+          "evidence": [
+            {
+              "channel": "content",
+              "source": {
+                "path": "document.content"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            }
+          ]
+        },
+        "bindings": {
+          "status": "unknown",
+          "evidence": [
+            {
+              "channel": "bindings",
+              "source": {
+                "path": "document.bindings"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            }
+          ]
+        },
+        "provenance": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "provenance",
+              "source": {
+                "path": "document.provenance"
+              },
+              "artifact": {
+                "locator": "script[data-ui-ir-manifest=\"0.1\"]",
+                "kind": "manifest"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "trace-manifest",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        },
+        "slots": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "slots",
+              "source": {
+                "path": "screen.children[0]",
+                "id": "reusable-card"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"reusable-card\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "named-slot-children",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        }
+      },
+      "losses": [
+        {
+          "path": "runtime",
+          "field": "runtime",
+          "reason": "workflow observation failed",
+          "severity": "critical",
+          "allowed": false
+        }
+      ],
+      "criticalLossCount": 1,
+      "verdict": "fail"
+    },
+    "environment": {
+      "browser": "chromium",
+      "browserVersion": "153.0.8010.12",
+      "nodeVersion": "v22.23.2",
+      "os": "win32",
+      "arch": "x64",
+      "network": "offline",
+      "resources": "offline",
+      "animations": "disabled",
+      "fontFamily": null,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 1,
+      "screenshotWait": "load"
+    }
+  },
+  "metrics": {
+    "compileSuccess": "unavailable",
+    "renderSuccess": "pass",
+    "channelRetentionRate": 0.6,
+    "behaviorScenarioPassRate": 0,
+    "visualStatus": "unavailable",
+    "visualPixelDiffRate": null,
+    "accessibility": "unavailable",
+    "criticalLossCount": 1,
+    "provenanceIntegrity": "pass"
+  }
+}

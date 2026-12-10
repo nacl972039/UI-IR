@@ -1,0 +1,9 @@
+{
+  "row": {
+    "caseId": "U10-mechanism",
+    "mode": "non-historical-mechanism-replay",
+    "stopReason": "non-patchable:semantic-engine-divergence",
+    "proposerCalls": 0
+  },
+  "execution": null
+}

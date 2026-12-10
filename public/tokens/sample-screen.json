@@ -1,0 +1,35 @@
+{
+  "screen": "home-demo",
+  "root": {
+    "id": "root",
+    "type": "List",
+    "props": { "gap": "lg" },
+    "children": [
+      {
+        "id": "budget_card",
+        "type": "Card",
+        "props": { "variant": "concave", "radius": "card" },
+        "children": [
+          { "id": "budget_title", "type": "Text", "props": { "content": "本月预算消耗", "size": "sm", "weight": "regular" } },
+          { "id": "budget_amount", "type": "Text", "props": { "content": "¥1,280.00", "size": "title", "weight": "bold" } },
+          { "id": "budget_bar", "type": "ProgressBar", "props": { "variant": "concave", "value": "82", "status": "warning" } }
+        ]
+      },
+      {
+        "id": "controls",
+        "type": "Card",
+        "props": { "variant": "convex", "radius": "card" },
+        "children": [
+          { "id": "brightness", "type": "Slider", "props": { "variant": "concave", "value": "60", "min": "0", "max": "100" } },
+          { "id": "notify_switch", "type": "Switch", "props": { "variant": "flat", "checked": true } },
+          { "id": "edit_icon", "type": "Icon", "props": { "variant": "flat", "glyph": "edit" } }
+        ]
+      },
+      {
+        "id": "add_btn",
+        "type": "Button",
+        "props": { "variant": "convex", "radius": "btn", "label": "记一笔", "fullWidth": true }
+      }
+    ]
+  }
+}

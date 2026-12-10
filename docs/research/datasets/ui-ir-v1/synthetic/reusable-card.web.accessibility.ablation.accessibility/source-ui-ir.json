@@ -1,0 +1,148 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir",
+  "name": "reusable-card-web-accessibility",
+  "sourceUiMdPath": "benchmarks/reusable-card/UI.md",
+  "primitives": [
+    "Screen",
+    "Container",
+    "Component",
+    "Token",
+    "Asset",
+    "Content",
+    "State",
+    "Event",
+    "Transition",
+    "Binding"
+  ],
+  "tokens": {},
+  "screen": {
+    "id": "root",
+    "kind": "Screen",
+    "legacyType": "List",
+    "layout": {
+      "flow": "column",
+      "gap": "md"
+    },
+    "props": {
+      "gap": "md"
+    },
+    "children": [
+      {
+        "id": "reusable-card",
+        "kind": "Container",
+        "legacyType": "Card",
+        "containerKind": "Card",
+        "layout": {
+          "flow": "stack",
+          "gap": "md"
+        },
+        "props": {
+          "variant": "concave",
+          "radius": "card"
+        },
+        "children": [],
+        "slots": {
+          "leading": [
+            {
+              "id": "reusable-card-title",
+              "kind": "Content",
+              "legacyType": "Text",
+              "contentKind": "text",
+              "text": "Reusable card title",
+              "props": {
+                "content": "Reusable card title",
+                "size": "lg",
+                "weight": "bold"
+              }
+            }
+          ],
+          "trailing": [
+            {
+              "id": "reusable-card-action",
+              "kind": "Component",
+              "legacyType": "Button",
+              "component": "Button",
+              "props": {
+                "label": "Open",
+                "variant": "convex",
+                "radius": "btn",
+                "fullWidth": false
+              },
+              "children": []
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "intent": {
+    "goal": null,
+    "constraints": []
+  },
+  "assets": [],
+  "states": [],
+  "events": [],
+  "transitions": [],
+  "bindings": [
+    {
+      "id": "binding:root:gap",
+      "kind": "Binding",
+      "nodeId": "root",
+      "target": "props.gap",
+      "source": "tokens.space.md",
+      "mode": "token"
+    },
+    {
+      "id": "binding:reusable-card:radius",
+      "kind": "Binding",
+      "nodeId": "reusable-card",
+      "target": "props.radius",
+      "source": "tokens.radius.card",
+      "mode": "token"
+    }
+  ],
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "reusable-card",
+    "sourceId": "synthetic:web:reusable-card:accessibility:ablation:accessibility",
+    "importedAt": "2026-09-19",
+    "researchVariant": "accessibility",
+    "ablationChannel": "accessibility",
+    "baseCaseId": "reusable-card.web.accessibility",
+    "requestedAblationChannel": "accessibility"
+  },
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "capabilities": {
+    "compose": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "swiftui": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "flutter": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "web": [
+      "structure",
+      "tokens",
+      "assets",
+      "content",
+      "provenance"
+    ]
+  },
+  "extensions": {}
+}

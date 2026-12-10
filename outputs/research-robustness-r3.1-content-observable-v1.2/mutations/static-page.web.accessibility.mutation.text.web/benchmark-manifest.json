@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "kind": "ui-ir-benchmark-manifest",
+  "caseId": "static-page.web.accessibility.mutation.text",
+  "family": "static-page",
+  "target": "web",
+  "activeChannels": [
+    "structure",
+    "content",
+    "assets",
+    "bindings",
+    "accessibility"
+  ],
+  "source": {
+    "kind": "ui-ir",
+    "digest": {
+      "algorithm": "fnv1a32",
+      "value": "fnv1a32-445e6e3b"
+    }
+  },
+  "artifact": {
+    "kind": "projected-artifact",
+    "digest": {
+      "algorithm": "fnv1a32",
+      "value": "fnv1a32-55b4c9df"
+    }
+  },
+  "workflow": {
+    "steps": [],
+    "assertions": [
+      {
+        "id": "content-visible",
+        "channel": "content",
+        "observable": {
+          "type": "text",
+          "selector": "[data-ui-ir-id=\"static-title\"]"
+        },
+        "expected": "Static summary"
+      }
+    ]
+  },
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1
+  },
+  "environment": {
+    "browser": "chromium",
+    "browserVersion": "153.0.8010.12",
+    "nodeVersion": "v22.23.2",
+    "os": "win32",
+    "arch": "x64",
+    "network": "offline",
+    "resources": "offline",
+    "animations": "disabled",
+    "fontFamily": null,
+    "screenshotWait": "load",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 1
+  },
+  "requiredRuntimeChannels": [],
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "static-page",
+    "sourceId": "synthetic:web:static-page:accessibility",
+    "importedAt": "2026-09-19",
+    "researchVariant": "accessibility"
+  }
+}

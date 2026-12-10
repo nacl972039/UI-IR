@@ -1,0 +1,344 @@
+{
+  "fixture": {
+    "schema": "uiir.layout.phase1.case.v1",
+    "caseId": "N5b",
+    "id": "N5b",
+    "expected": {
+      "status": "underdetermined",
+      "aggregate": "underdetermined",
+      "stage": "preflight"
+    },
+    "input": {
+      "view": {
+        "environments": [
+          {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "candidateId": "candidate-a",
+            "nodes": [
+              {
+                "nodeId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Linear",
+                    "axis": "inline",
+                    "alignment": "start"
+                  }
+                },
+                "children": [
+                  "a"
+                ],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  }
+                },
+                "overflow": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": "visible"
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": "visible"
+                  }
+                },
+                "padding": {
+                  "state": "explicit",
+                  "value": {
+                    "inline": 0,
+                    "block": 0
+                  }
+                },
+                "gap": {
+                  "state": "explicit",
+                  "value": 0
+                }
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              }
+            ],
+            "constraints": [],
+            "responsive": {
+              "variants": [
+                {
+                  "id": "a",
+                  "minInlineLu": 0,
+                  "maxInlineLu": 300
+                },
+                {
+                  "id": "b",
+                  "minInlineLu": 500,
+                  "maxInlineLu": 800
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "target": "web",
+      "capability": "supported",
+      "lossBudget": {},
+      "fault": null,
+      "omitRuntime": false,
+      "queries": [],
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "N5b",
+            "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+          },
+          "samples": []
+        }
+      ]
+    },
+    "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+    "environment": {
+      "id": "web-400",
+      "target": "web",
+      "adapterVersion": "layout-phase1-v1",
+      "targetUnit": "css-px",
+      "viewportLu": {
+        "inline": 400,
+        "block": 200
+      },
+      "pixelsPerLu": 1,
+      "dpr": 1,
+      "scaleSource": "logical-identity",
+      "typographyProfile": {
+        "id": "mono",
+        "digest": "sha256:mono-system",
+        "locale": "en-US",
+        "textScaleDigest": "sha256:identity"
+      },
+      "scope": "E:N5b"
+    },
+    "measurement": {
+      "origin": "fixture"
+    },
+    "adapter": {
+      "version": "restricted-layout-v1"
+    },
+    "toleranceProfile": {
+      "id": "independent-phase1-calibration-v1",
+      "maxToleranceLuByRelation": {
+        "size-policy": 0.5,
+        "size-bounds": 0.5,
+        "ordered": 0.5,
+        "gap": 0.5,
+        "alignment": 0.5,
+        "anchor": 0.5,
+        "layer-order": 0.5,
+        "track-equality": 0.5,
+        "cell-assignment": 0.5,
+        "grid-row-sizing": 0.5,
+        "containment": 3,
+        "overflow": 3,
+        "scroll-viewport": 3,
+        "content-extent": 3,
+        "responsive-selection": 0.5,
+        "aspect-ratio": 0.5,
+        "overlap": 0.5
+      }
+    },
+    "traceMapping": [
+      {
+        "nodeId": "root",
+        "parentId": null,
+        "obligations": [
+          "size-policy",
+          "size-policy",
+          "ordered",
+          "gap",
+          "alignment",
+          "overflow",
+          "containment",
+          "overflow",
+          "containment"
+        ]
+      },
+      {
+        "nodeId": "a",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "semantic": {
+      "preflight": {
+        "status": "underdetermined",
+        "survivingCandidateIds": [],
+        "prunedCandidates": [],
+        "candidateResults": [
+          {
+            "candidateId": "candidate-a",
+            "status": "underdetermined",
+            "issues": [
+              {
+                "code": "responsive-gap",
+                "candidateId": "candidate-a",
+                "nodeId": null,
+                "detail": "web-400"
+              }
+            ]
+          }
+        ],
+        "issues": [
+          {
+            "code": "responsive-gap",
+            "candidateId": "candidate-a",
+            "nodeId": null,
+            "detail": "web-400"
+          }
+        ]
+      },
+      "grounded": null
+    },
+    "declaration": null,
+    "artifact": null,
+    "runtime": {
+      "status": "unavailable",
+      "reason": "pipeline-stopped-before-runtime"
+    },
+    "degradation": {
+      "status": "not-applicable",
+      "losses": []
+    },
+    "evidence": {
+      "fixtureMeasurementUsedForGroundedResolution": false,
+      "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+      "target": "web",
+      "environmentIds": [
+        "web-400"
+      ],
+      "measurementOrigin": "fixture",
+      "fault": null,
+      "lossBudget": {}
+    },
+    "aggregate": "underdetermined",
+    "caseId": "N5b",
+    "stage": "preflight",
+    "execution": {
+      "pipelineInvocations": 1,
+      "runtimeInvocations": 0,
+      "loweringInvocations": 0,
+      "auditInvocations": 0,
+      "environmentInvocations": [],
+      "hostedCalls": 0
+    },
+    "lowering": null,
+    "measurementPacks": [
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "N5b",
+          "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+        },
+        "samples": []
+      }
+    ]
+  }
+}

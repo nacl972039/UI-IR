@@ -1,0 +1,61 @@
+TAP version 13
+# Subtest: Stage0: rejection layers and wholly missing usage remain distinct
+not ok 1 - Stage0: rejection layers and wholly missing usage remain distinct
+  ---
+  duration_ms: 3.1617
+  type: 'test'
+  location: 'C:\\Users\\NaCl\\.codex\\worktrees\\ui-ir-v2-benchmark\\ui-paradigm\\packages\\ui-ir\\tests\\phase2a-model-proposer.test.mjs:385:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+    + {}
+    - {
+    -   'R2a:live-obligation-loss': 1
+    - }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    R2a:live-obligation-loss: 1
+  actual:
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:392:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Stage0: invalid CLI output fails before any mock HTTP request
+not ok 2 - Stage0: invalid CLI output fails before any mock HTTP request
+  ---
+  duration_ms: 552.0779
+  type: 'test'
+  location: 'C:\\Users\\NaCl\\.codex\\worktrees\\ui-ir-v2-benchmark\\ui-paradigm\\packages\\ui-ir\\tests\\phase2a-model-proposer.test.mjs:400:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/packages/ui-ir/tests/phase2a-model-proposer.test.mjs:405:10)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 0
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1148.0803

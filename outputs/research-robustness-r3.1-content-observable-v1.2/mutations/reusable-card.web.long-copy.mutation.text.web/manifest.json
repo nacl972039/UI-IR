@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "kind": "ui-ir-evidence-archive",
+  "caseId": "reusable-card.web.long-copy.mutation.text",
+  "family": "reusable-card",
+  "platform": "web",
+  "runtimeStatus": "fail",
+  "files": [
+    {
+      "kind": "benchmark-manifest",
+      "filename": "benchmark-manifest.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\benchmark-manifest.json"
+    },
+    {
+      "kind": "evidence-run",
+      "filename": "evidence-run.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\evidence-run.json"
+    },
+    {
+      "kind": "metrics",
+      "filename": "metrics.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\metrics.json"
+    },
+    {
+      "kind": "environment",
+      "filename": "environment.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\environment.json"
+    },
+    {
+      "kind": "source-ui-ir",
+      "filename": "source-ui-ir.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\source-ui-ir.json"
+    },
+    {
+      "kind": "projected-artifact",
+      "filename": "projected-artifact.html",
+      "mime": "text/html",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\projected-artifact.html"
+    },
+    {
+      "kind": "mutation",
+      "filename": "mutation.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\mutation.json"
+    },
+    {
+      "kind": "workflow-observation",
+      "filename": "workflow-observation.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\workflow-observation.json"
+    },
+    {
+      "kind": "runtime-observation",
+      "filename": "runtime-observation.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\runtime-observation.json"
+    },
+    {
+      "kind": "verification-report",
+      "filename": "verification-report.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\verification-report.json"
+    },
+    {
+      "kind": "manifest",
+      "filename": "manifest.json",
+      "mime": "application/json",
+      "path": "D:\\workspece\\ui-paradigm\\outputs\\research-robustness-r3.1-content-observable-v1.2\\mutations\\reusable-card.web.long-copy.mutation.text.web\\manifest.json"
+    }
+  ]
+}

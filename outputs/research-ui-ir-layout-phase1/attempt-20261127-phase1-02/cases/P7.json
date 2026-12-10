@@ -1,0 +1,4042 @@
+{
+  "fixture": {
+    "schema": "uiir.layout.phase1.case.v1",
+    "caseId": "P7",
+    "id": "P7",
+    "expected": {
+      "status": "pass",
+      "aggregate": "pass",
+      "stage": "runtime"
+    },
+    "input": {
+      "view": {
+        "environments": [
+          {
+            "id": "web-320",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          {
+            "id": "web-800",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 800,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "candidateId": "candidate-a",
+            "nodes": [
+              {
+                "nodeId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Linear",
+                    "axis": "inline",
+                    "alignment": "start"
+                  }
+                },
+                "children": [
+                  "a"
+                ],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  }
+                },
+                "overflow": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": "visible"
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": "visible"
+                  }
+                },
+                "padding": {
+                  "state": "explicit",
+                  "value": {
+                    "inline": 0,
+                    "block": 0
+                  }
+                },
+                "gap": {
+                  "state": "explicit",
+                  "value": 0
+                }
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              }
+            ],
+            "constraints": [],
+            "responsive": {
+              "variants": [
+                {
+                  "id": "narrow",
+                  "minInlineLu": 0,
+                  "maxInlineLu": 400
+                },
+                {
+                  "id": "wide",
+                  "minInlineLu": 400,
+                  "maxInlineLu": 800,
+                  "inclusiveMax": true
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "target": "web",
+      "capability": "supported",
+      "lossBudget": {},
+      "fault": null,
+      "omitRuntime": false,
+      "queries": [],
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-320",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "P7",
+            "inputDigest": "sha256:09d1d6eb5b780f40f92cbe570a2b41d5edff709a01252336563eb7ef3e26c96a"
+          },
+          "samples": []
+        },
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "P7",
+            "inputDigest": "sha256:41c85c2a512520199aef8178f4cf1becff1cfa05d634d890f35beed5821c50b7"
+          },
+          "samples": []
+        },
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-800",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 800,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "P7",
+            "inputDigest": "sha256:f626c126fb55195a5f17ec3162bc973b1095117dc5b1c90bc6fd808dbe7c579c"
+          },
+          "samples": []
+        }
+      ]
+    },
+    "inputSha256": "sha256:d6c9b0fa39e0e3c32e308c2bd39043c194e38d53a55412218932448954876176",
+    "environment": {
+      "id": "web-400",
+      "target": "web",
+      "adapterVersion": "layout-phase1-v1",
+      "targetUnit": "css-px",
+      "viewportLu": {
+        "inline": 400,
+        "block": 200
+      },
+      "pixelsPerLu": 1,
+      "dpr": 1,
+      "scaleSource": "logical-identity",
+      "typographyProfile": {
+        "id": "mono",
+        "digest": "sha256:mono-system",
+        "locale": "en-US",
+        "textScaleDigest": "sha256:identity"
+      },
+      "scope": "E:P7"
+    },
+    "measurement": {
+      "origin": "fixture"
+    },
+    "adapter": {
+      "version": "restricted-layout-v1"
+    },
+    "toleranceProfile": {
+      "id": "independent-phase1-calibration-v1",
+      "maxToleranceLuByRelation": {
+        "size-policy": 0.5,
+        "size-bounds": 0.5,
+        "ordered": 0.5,
+        "gap": 0.5,
+        "alignment": 0.5,
+        "anchor": 0.5,
+        "layer-order": 0.5,
+        "track-equality": 0.5,
+        "cell-assignment": 0.5,
+        "grid-row-sizing": 0.5,
+        "containment": 3,
+        "overflow": 3,
+        "scroll-viewport": 3,
+        "content-extent": 3,
+        "responsive-selection": 0.5,
+        "aspect-ratio": 0.5,
+        "overlap": 0.5
+      }
+    },
+    "traceMapping": [
+      {
+        "nodeId": "root",
+        "parentId": null,
+        "obligations": [
+          "size-policy",
+          "size-policy",
+          "ordered",
+          "gap",
+          "alignment",
+          "overflow",
+          "containment",
+          "overflow",
+          "containment"
+        ]
+      },
+      {
+        "nodeId": "a",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "semantic": {
+      "preflight": {
+        "status": "static-pass",
+        "survivingCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": null,
+        "prunedCandidates": [],
+        "candidateResults": [
+          {
+            "candidateId": "candidate-a",
+            "status": "static-pass",
+            "issues": []
+          }
+        ],
+        "issues": []
+      },
+      "grounded": {
+        "status": "resolved",
+        "outcomes": [
+          {
+            "candidateId": "candidate-a",
+            "environments": [
+              {
+                "status": "feasible",
+                "candidateId": "candidate-a",
+                "environmentId": "web-320",
+                "signature": {
+                  "allocations": {
+                    "a": {
+                      "inline": 20,
+                      "block": 20
+                    }
+                  },
+                  "grids": {}
+                },
+                "obligations": [
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  },
+                  {
+                    "kind": "ordered",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a"
+                    ]
+                  },
+                  {
+                    "kind": "gap",
+                    "nodeId": "root",
+                    "valueLu": 0
+                  },
+                  {
+                    "kind": "alignment",
+                    "nodeId": "root",
+                    "value": "start",
+                    "axis": "inline"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "responsive-selection",
+                    "environmentId": "web-320",
+                    "inlineLu": 320,
+                    "variantId": "narrow"
+                  }
+                ]
+              },
+              {
+                "status": "feasible",
+                "candidateId": "candidate-a",
+                "environmentId": "web-400",
+                "signature": {
+                  "allocations": {
+                    "a": {
+                      "inline": 20,
+                      "block": 20
+                    }
+                  },
+                  "grids": {}
+                },
+                "obligations": [
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  },
+                  {
+                    "kind": "ordered",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a"
+                    ]
+                  },
+                  {
+                    "kind": "gap",
+                    "nodeId": "root",
+                    "valueLu": 0
+                  },
+                  {
+                    "kind": "alignment",
+                    "nodeId": "root",
+                    "value": "start",
+                    "axis": "inline"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "responsive-selection",
+                    "environmentId": "web-400",
+                    "inlineLu": 400,
+                    "variantId": "wide"
+                  }
+                ]
+              },
+              {
+                "status": "feasible",
+                "candidateId": "candidate-a",
+                "environmentId": "web-800",
+                "signature": {
+                  "allocations": {
+                    "a": {
+                      "inline": 20,
+                      "block": 20
+                    }
+                  },
+                  "grids": {}
+                },
+                "obligations": [
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  },
+                  {
+                    "kind": "ordered",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a"
+                    ]
+                  },
+                  {
+                    "kind": "gap",
+                    "nodeId": "root",
+                    "valueLu": 0
+                  },
+                  {
+                    "kind": "alignment",
+                    "nodeId": "root",
+                    "value": "start",
+                    "axis": "inline"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "responsive-selection",
+                    "environmentId": "web-800",
+                    "inlineLu": 800,
+                    "variantId": "wide"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "prunedCandidateIds": [],
+        "feasibleCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": "candidate-a",
+        "representative": {
+          "candidateId": "candidate-a",
+          "nodes": [
+            {
+              "nodeId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Linear",
+                  "axis": "inline",
+                  "alignment": "start"
+                }
+              },
+              "children": [
+                "a"
+              ],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 100
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 40
+                  }
+                }
+              },
+              "overflow": {
+                "inline": {
+                  "state": "explicit",
+                  "value": "visible"
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": "visible"
+                }
+              },
+              "padding": {
+                "state": "explicit",
+                "value": {
+                  "inline": 0,
+                  "block": 0
+                }
+              },
+              "gap": {
+                "state": "explicit",
+                "value": 0
+              }
+            },
+            {
+              "nodeId": "a",
+              "parentId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Leaf"
+                }
+              },
+              "children": [],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                }
+              }
+            }
+          ],
+          "constraints": [],
+          "responsive": {
+            "variants": [
+              {
+                "id": "narrow",
+                "minInlineLu": 0,
+                "maxInlineLu": 400
+              },
+              {
+                "id": "wide",
+                "minInlineLu": 400,
+                "maxInlineLu": 800,
+                "inclusiveMax": true
+              }
+            ]
+          }
+        },
+        "residualAmbiguity": null
+      }
+    },
+    "declaration": {
+      "status": "supported",
+      "declarationVerdict": "pass",
+      "reason": null,
+      "evaluations": [
+        {
+          "status": "supported",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-v1",
+          "obligations": [
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "responsive-selection"
+          ],
+          "degradedObligations": null,
+          "losses": []
+        },
+        {
+          "status": "supported",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-v1",
+          "obligations": [
+            "size-policy"
+          ],
+          "degradedObligations": null,
+          "losses": []
+        }
+      ],
+      "losses": [],
+      "cumulativeLosses": []
+    },
+    "artifact": {
+      "status": "pass"
+    },
+    "runtime": {
+      "status": "pass",
+      "assertions": [
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "field": "size.inline",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0
+          ],
+          "expectedLu": 100,
+          "actualLu": 100,
+          "covers": [
+            "size:root:inline"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.04500099999999993
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "field": "size.block",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0
+          ],
+          "expectedLu": 40,
+          "actualLu": 40,
+          "covers": [
+            "size:root:block"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.04500099999999993
+        },
+        {
+          "kind": "ordered",
+          "nodeId": "a",
+          "field": "position.inline",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0.015625,
+            0
+          ],
+          "covers": [
+            "contain:a:inline:start"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.051876499999999895
+        },
+        {
+          "kind": "alignment",
+          "nodeId": "a",
+          "field": "position.block",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0.015625,
+            0.015625,
+            0.015625
+          ],
+          "covers": [
+            "contain:a:block:start"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.08875199999999922
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "field": "size.inline",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0
+          ],
+          "expectedLu": 20,
+          "actualLu": 20,
+          "covers": [
+            "size:a:inline"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.04500099999999993
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "field": "size.block",
+          "residual": 0,
+          "mode": "equal",
+          "errors": [
+            0.015625,
+            0
+          ],
+          "expectedLu": 20,
+          "actualLu": 20,
+          "covers": [
+            "size:a:block"
+          ],
+          "status": "pass",
+          "epsilonLu": 0.04500099999999993
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "status": "pass",
+          "reason": "declared-visible-permits-content-extent"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "status": "pass",
+          "reason": "declared-visible-permits-content-extent"
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "status": "pass",
+          "reason": "declared-visible-permits-content-extent"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "status": "pass",
+          "reason": "declared-visible-permits-content-extent"
+        },
+        {
+          "kind": "responsive-selection",
+          "status": "pass",
+          "reason": "observed-responsive-selection"
+        }
+      ],
+      "effective": {
+        "status": "feasible",
+        "candidateId": "candidate-a",
+        "environmentId": "web-320",
+        "signature": {
+          "allocations": {
+            "a": {
+              "inline": 20,
+              "block": 20
+            }
+          },
+          "grids": {}
+        },
+        "obligations": [
+          {
+            "kind": "size-policy",
+            "nodeId": "root",
+            "axis": "inline",
+            "policy": {
+              "kind": "fixed",
+              "valueLu": 100
+            }
+          },
+          {
+            "kind": "size-policy",
+            "nodeId": "root",
+            "axis": "block",
+            "policy": {
+              "kind": "fixed",
+              "valueLu": 40
+            }
+          },
+          {
+            "kind": "ordered",
+            "nodeId": "root",
+            "childIds": [
+              "a"
+            ]
+          },
+          {
+            "kind": "gap",
+            "nodeId": "root",
+            "valueLu": 0
+          },
+          {
+            "kind": "alignment",
+            "nodeId": "root",
+            "value": "start",
+            "axis": "inline"
+          },
+          {
+            "kind": "overflow",
+            "nodeId": "root",
+            "axis": "inline",
+            "policy": "visible"
+          },
+          {
+            "kind": "containment",
+            "nodeId": "root",
+            "axis": "inline",
+            "policy": "visible"
+          },
+          {
+            "kind": "overflow",
+            "nodeId": "root",
+            "axis": "block",
+            "policy": "visible"
+          },
+          {
+            "kind": "containment",
+            "nodeId": "root",
+            "axis": "block",
+            "policy": "visible"
+          },
+          {
+            "kind": "size-policy",
+            "nodeId": "a",
+            "axis": "inline",
+            "policy": {
+              "kind": "fixed",
+              "valueLu": 20
+            }
+          },
+          {
+            "kind": "size-policy",
+            "nodeId": "a",
+            "axis": "block",
+            "policy": {
+              "kind": "fixed",
+              "valueLu": 20
+            }
+          },
+          {
+            "kind": "responsive-selection",
+            "environmentId": "web-320",
+            "inlineLu": 320,
+            "variantId": "narrow"
+          }
+        ]
+      },
+      "originalObligations": [
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 100
+          }
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 40
+          }
+        },
+        {
+          "kind": "ordered",
+          "nodeId": "root",
+          "childIds": [
+            "a"
+          ]
+        },
+        {
+          "kind": "gap",
+          "nodeId": "root",
+          "valueLu": 0
+        },
+        {
+          "kind": "alignment",
+          "nodeId": "root",
+          "value": "start",
+          "axis": "inline"
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": "visible"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": "visible"
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": "visible"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": "visible"
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "axis": "inline",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 20
+          }
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "axis": "block",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 20
+          }
+        },
+        {
+          "kind": "responsive-selection",
+          "environmentId": "web-320",
+          "inlineLu": 320,
+          "variantId": "narrow"
+        }
+      ],
+      "effectiveObligations": [
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 100
+          }
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 40
+          }
+        },
+        {
+          "kind": "ordered",
+          "nodeId": "root",
+          "childIds": [
+            "a"
+          ]
+        },
+        {
+          "kind": "gap",
+          "nodeId": "root",
+          "valueLu": 0
+        },
+        {
+          "kind": "alignment",
+          "nodeId": "root",
+          "value": "start",
+          "axis": "inline"
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": "visible"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "axis": "inline",
+          "policy": "visible"
+        },
+        {
+          "kind": "overflow",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": "visible"
+        },
+        {
+          "kind": "containment",
+          "nodeId": "root",
+          "axis": "block",
+          "policy": "visible"
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "axis": "inline",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 20
+          }
+        },
+        {
+          "kind": "size-policy",
+          "nodeId": "a",
+          "axis": "block",
+          "policy": {
+            "kind": "fixed",
+            "valueLu": 20
+          }
+        },
+        {
+          "kind": "responsive-selection",
+          "environmentId": "web-320",
+          "inlineLu": 320,
+          "variantId": "narrow"
+        }
+      ],
+      "losses": [],
+      "cumulativeLosses": [],
+      "evidence": {
+        "target": "web",
+        "environmentId": "web-320",
+        "artifactDigest": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+        "calibrationId": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9"
+      },
+      "observation": {
+        "version": "uiir.layout.geometry.v1",
+        "kind": "runtime-geometry",
+        "status": "available",
+        "environment": {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "adapterVersion": "uiir-web-geometry-v1",
+        "browserVersion": "153.0.8010.12",
+        "browserEnvironment": {
+          "declaredDpr": 1,
+          "observedDpr": 1,
+          "maxAbsDprRepresentationError": 2.220446049250313e-16,
+          "declaredPixelsPerLu": 1
+        },
+        "artifactDigest": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+        "traceManifestDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+        "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+        "maxAbsErrorLu": 0.015625,
+        "binding": {
+          "browserVersion": "153.0.8010.12",
+          "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+          "adapterVersion": "uiir-web-geometry-v1",
+          "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+          "artifactHash": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+          "traceDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+          "representativeDigest": "sha256:3891e0f52cdee39e5c41251696b8d43375c91d3a8ae5592fe26c9cbe0b103197",
+          "declarationDigest": "sha256:bd3da1b23755d88dad28f09fcba73fa8cb06d302ad45616ebb42a0b501b0abdd"
+        },
+        "nodes": [
+          {
+            "nodeId": "root",
+            "parentId": null,
+            "childIds": [
+              "a"
+            ],
+            "borderBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 100,
+              "blockExtentLu": 40,
+              "maxAbsErrorLu": 0.015625
+            },
+            "contentBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 100,
+              "blockExtentLu": 40,
+              "maxAbsErrorLu": 0.015625
+            },
+            "clipBox": {
+              "status": "unavailable",
+              "reason": "no-observable-local-clip"
+            },
+            "clipAxes": {
+              "inline": {
+                "status": "unavailable",
+                "reason": "unbounded-clip-axis"
+              },
+              "block": {
+                "status": "unavailable",
+                "reason": "unbounded-clip-axis"
+              }
+            },
+            "viewportBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 100,
+              "blockExtentLu": 40,
+              "maxAbsErrorLu": 0.015625,
+              "maxAbsErrorLuByAxis": {
+                "inline": 0.015625,
+                "block": 0.015625
+              }
+            },
+            "computedOverflow": {
+              "inline": "visible",
+              "block": "visible"
+            },
+            "scroll": {
+              "inline": {
+                "viewportExtentLu": 100,
+                "contentExtentLu": 100,
+                "offsetLu": 0,
+                "maxAbsErrorLu": 0.5
+              },
+              "block": {
+                "viewportExtentLu": 40,
+                "contentExtentLu": 40,
+                "offsetLu": 0,
+                "maxAbsErrorLu": 0.5
+              }
+            },
+            "paintOrder": {
+              "status": "unavailable",
+              "reason": "no-observable-overlap-witness"
+            },
+            "variantId": "narrow"
+          },
+          {
+            "nodeId": "a",
+            "parentId": "root",
+            "childIds": [],
+            "borderBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 20,
+              "blockExtentLu": 20,
+              "maxAbsErrorLu": 0.015625
+            },
+            "contentBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 20,
+              "blockExtentLu": 20,
+              "maxAbsErrorLu": 0.015625
+            },
+            "clipBox": {
+              "status": "unavailable",
+              "reason": "no-observable-local-clip"
+            },
+            "clipAxes": {
+              "inline": {
+                "status": "unavailable",
+                "reason": "unbounded-clip-axis"
+              },
+              "block": {
+                "status": "unavailable",
+                "reason": "unbounded-clip-axis"
+              }
+            },
+            "viewportBox": {
+              "inlineStartLu": 0,
+              "blockStartLu": 0,
+              "inlineExtentLu": 20,
+              "blockExtentLu": 20,
+              "maxAbsErrorLu": 0.015625,
+              "maxAbsErrorLuByAxis": {
+                "inline": 0.015625,
+                "block": 0.015625
+              }
+            },
+            "computedOverflow": {
+              "inline": "visible",
+              "block": "visible"
+            },
+            "scroll": {
+              "inline": {
+                "viewportExtentLu": 20,
+                "contentExtentLu": 20,
+                "offsetLu": 0,
+                "maxAbsErrorLu": 0.5
+              },
+              "block": {
+                "viewportExtentLu": 20,
+                "contentExtentLu": 20,
+                "offsetLu": 0,
+                "maxAbsErrorLu": 0.5
+              }
+            },
+            "paintOrder": {
+              "status": "unavailable",
+              "reason": "no-observable-overlap-witness"
+            }
+          }
+        ],
+        "boundaries": [
+          {
+            "kind": "controlled-runtime-boundary",
+            "name": "body-margin-reset",
+            "css": "body{margin:0}",
+            "sourceModified": false
+          },
+          {
+            "kind": "unit-mapping",
+            "cssPixelsPerLu": 1
+          },
+          {
+            "kind": "integer-quantization",
+            "fields": [
+              "clientLeft",
+              "clientTop",
+              "clientWidth",
+              "clientHeight",
+              "scrollWidth",
+              "scrollHeight"
+            ],
+            "maxAbsErrorLu": 0.5
+          },
+          {
+            "kind": "controlled-runtime-boundary",
+            "name": "document-language",
+            "element": "html",
+            "attribute": "lang",
+            "value": "en-US",
+            "sourceModified": false
+          },
+          {
+            "kind": "device-scale-observation",
+            "declaredDpr": 1,
+            "observedDpr": 1,
+            "maxAbsDprRepresentationError": 2.220446049250313e-16,
+            "declaredPixelsPerLu": 1
+          }
+        ],
+        "variantId": "narrow"
+      },
+      "calibrationProfile": {
+        "version": "uiir.layout.geometry.calibration.v1",
+        "status": "available",
+        "id": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9",
+        "source": {
+          "kind": "independent-calibration",
+          "caseIds": [
+            "fractional-rect-v1",
+            "fractional-spacing-alignment-v1",
+            "anchor-v1",
+            "grid-tracks-cells-rows-v1",
+            "scroll-padding-border-v1",
+            "min-max-v1",
+            "aspect-ratio-v1",
+            "hit-test-layer-v1",
+            "viewport-media-v1"
+          ]
+        },
+        "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+        "adapterVersion": "uiir-web-geometry-v1",
+        "browserVersion": "153.0.8010.12",
+        "browserEnvironment": {
+          "declaredDpr": 1,
+          "observedDpr": 1,
+          "maxAbsDprRepresentationError": 2.220446049250313e-16,
+          "declaredPixelsPerLu": 1
+        },
+        "binding": {
+          "browserVersion": "153.0.8010.12",
+          "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+          "adapterVersion": "uiir-web-geometry-v1",
+          "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63"
+        },
+        "relations": {
+          "size-policy": {
+            "residualEnvelopeLu": 0.02937499999999993,
+            "maxToleranceLu": 0.5
+          },
+          "size-bounds": {
+            "residualEnvelopeLu": 0.029375000000001705,
+            "maxToleranceLu": 0.5
+          },
+          "ordered": {
+            "residualEnvelopeLu": 0.020624999999999893,
+            "maxToleranceLu": 0.5
+          },
+          "gap": {
+            "residualEnvelopeLu": 0.020624999999999893,
+            "maxToleranceLu": 0.5
+          },
+          "alignment": {
+            "residualEnvelopeLu": 0.02624999999999922,
+            "maxToleranceLu": 0.5
+          },
+          "overlap": {
+            "residualEnvelopeLu": 0.015625,
+            "maxToleranceLu": 0.5
+          },
+          "anchor": {
+            "residualEnvelopeLu": 0.02937499999999993,
+            "maxToleranceLu": 0.5
+          },
+          "layer-order": {
+            "residualEnvelopeLu": 0.015625,
+            "maxToleranceLu": 0.5
+          },
+          "track-equality": {
+            "residualEnvelopeLu": 0.03122499999999917,
+            "maxToleranceLu": 0.5
+          },
+          "cell-assignment": {
+            "residualEnvelopeLu": 0.029424999999999812,
+            "maxToleranceLu": 0.5
+          },
+          "grid-row-sizing": {
+            "residualEnvelopeLu": 0.0287449999999998,
+            "maxToleranceLu": 0.5
+          },
+          "containment": {
+            "residualEnvelopeLu": 0.5137499999999999,
+            "maxToleranceLu": 3
+          },
+          "overflow": {
+            "residualEnvelopeLu": 0.9699999999999989,
+            "maxToleranceLu": 3
+          },
+          "scroll-viewport": {
+            "residualEnvelopeLu": 0.870000000000001,
+            "maxToleranceLu": 3
+          },
+          "content-extent": {
+            "residualEnvelopeLu": 0.9699999999999989,
+            "maxToleranceLu": 3
+          },
+          "responsive-selection": {
+            "residualEnvelopeLu": 0.015625,
+            "maxToleranceLu": 0.5
+          },
+          "aspect-ratio": {
+            "residualEnvelopeLu": 0.03125,
+            "maxToleranceLu": 0.5
+          }
+        },
+        "boundaries": [
+          {
+            "kind": "controlled-runtime-boundary",
+            "name": "document-language",
+            "element": "html",
+            "attribute": "lang",
+            "value": "en-US",
+            "sourceModified": false
+          }
+        ],
+        "maxAbsErrorLu": 0.015625,
+        "quantizationBaselineLu": {
+          "rect": 0.015625,
+          "client": 0.5
+        }
+      },
+      "byEnvironment": [
+        {
+          "status": "pass",
+          "assertions": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 100,
+              "actualLu": 100,
+              "covers": [
+                "size:root:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 40,
+              "actualLu": 40,
+              "covers": [
+                "size:root:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "a",
+              "field": "position.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0
+              ],
+              "covers": [
+                "contain:a:inline:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.051876499999999895
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "a",
+              "field": "position.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0.015625,
+                0.015625
+              ],
+              "covers": [
+                "contain:a:block:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.08875199999999922
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "responsive-selection",
+              "status": "pass",
+              "reason": "observed-responsive-selection"
+            }
+          ],
+          "effective": {
+            "status": "feasible",
+            "candidateId": "candidate-a",
+            "environmentId": "web-320",
+            "signature": {
+              "allocations": {
+                "a": {
+                  "inline": 20,
+                  "block": 20
+                }
+              },
+              "grids": {}
+            },
+            "obligations": [
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 100
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 40
+                }
+              },
+              {
+                "kind": "ordered",
+                "nodeId": "root",
+                "childIds": [
+                  "a"
+                ]
+              },
+              {
+                "kind": "gap",
+                "nodeId": "root",
+                "valueLu": 0
+              },
+              {
+                "kind": "alignment",
+                "nodeId": "root",
+                "value": "start",
+                "axis": "inline"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "responsive-selection",
+                "environmentId": "web-320",
+                "inlineLu": 320,
+                "variantId": "narrow"
+              }
+            ]
+          },
+          "originalObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-320",
+              "inlineLu": 320,
+              "variantId": "narrow"
+            }
+          ],
+          "effectiveObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-320",
+              "inlineLu": 320,
+              "variantId": "narrow"
+            }
+          ],
+          "losses": [],
+          "cumulativeLosses": [],
+          "evidence": {
+            "target": "web",
+            "environmentId": "web-320",
+            "artifactDigest": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+            "calibrationId": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9"
+          },
+          "observation": {
+            "version": "uiir.layout.geometry.v1",
+            "kind": "runtime-geometry",
+            "status": "available",
+            "environment": {
+              "id": "web-320",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 320,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            },
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "artifactDigest": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+            "traceManifestDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+            "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+            "maxAbsErrorLu": 0.015625,
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+              "artifactHash": "sha256:1e0a6d37028043f856b0caa275c86823b32728d6ebd6e13e2f23c81c6879c3e4",
+              "traceDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+              "representativeDigest": "sha256:3891e0f52cdee39e5c41251696b8d43375c91d3a8ae5592fe26c9cbe0b103197",
+              "declarationDigest": "sha256:bd3da1b23755d88dad28f09fcba73fa8cb06d302ad45616ebb42a0b501b0abdd"
+            },
+            "nodes": [
+              {
+                "nodeId": "root",
+                "parentId": null,
+                "childIds": [
+                  "a"
+                ],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 100,
+                    "contentExtentLu": 100,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 40,
+                    "contentExtentLu": 40,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                },
+                "variantId": "narrow"
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "childIds": [],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                }
+              }
+            ],
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "body-margin-reset",
+                "css": "body{margin:0}",
+                "sourceModified": false
+              },
+              {
+                "kind": "unit-mapping",
+                "cssPixelsPerLu": 1
+              },
+              {
+                "kind": "integer-quantization",
+                "fields": [
+                  "clientLeft",
+                  "clientTop",
+                  "clientWidth",
+                  "clientHeight",
+                  "scrollWidth",
+                  "scrollHeight"
+                ],
+                "maxAbsErrorLu": 0.5
+              },
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              },
+              {
+                "kind": "device-scale-observation",
+                "declaredDpr": 1,
+                "observedDpr": 1,
+                "maxAbsDprRepresentationError": 2.220446049250313e-16,
+                "declaredPixelsPerLu": 1
+              }
+            ],
+            "variantId": "narrow"
+          },
+          "calibrationProfile": {
+            "version": "uiir.layout.geometry.calibration.v1",
+            "status": "available",
+            "id": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9",
+            "source": {
+              "kind": "independent-calibration",
+              "caseIds": [
+                "fractional-rect-v1",
+                "fractional-spacing-alignment-v1",
+                "anchor-v1",
+                "grid-tracks-cells-rows-v1",
+                "scroll-padding-border-v1",
+                "min-max-v1",
+                "aspect-ratio-v1",
+                "hit-test-layer-v1",
+                "viewport-media-v1"
+              ]
+            },
+            "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63",
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:5f62bca8dfb6175766f82e159af80729850afdf789941ec78f97177748e5ab63"
+            },
+            "relations": {
+              "size-policy": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "size-bounds": {
+                "residualEnvelopeLu": 0.029375000000001705,
+                "maxToleranceLu": 0.5
+              },
+              "ordered": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "gap": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "alignment": {
+                "residualEnvelopeLu": 0.02624999999999922,
+                "maxToleranceLu": 0.5
+              },
+              "overlap": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "anchor": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "layer-order": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "track-equality": {
+                "residualEnvelopeLu": 0.03122499999999917,
+                "maxToleranceLu": 0.5
+              },
+              "cell-assignment": {
+                "residualEnvelopeLu": 0.029424999999999812,
+                "maxToleranceLu": 0.5
+              },
+              "grid-row-sizing": {
+                "residualEnvelopeLu": 0.0287449999999998,
+                "maxToleranceLu": 0.5
+              },
+              "containment": {
+                "residualEnvelopeLu": 0.5137499999999999,
+                "maxToleranceLu": 3
+              },
+              "overflow": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "scroll-viewport": {
+                "residualEnvelopeLu": 0.870000000000001,
+                "maxToleranceLu": 3
+              },
+              "content-extent": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "responsive-selection": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "aspect-ratio": {
+                "residualEnvelopeLu": 0.03125,
+                "maxToleranceLu": 0.5
+              }
+            },
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              }
+            ],
+            "maxAbsErrorLu": 0.015625,
+            "quantizationBaselineLu": {
+              "rect": 0.015625,
+              "client": 0.5
+            }
+          }
+        },
+        {
+          "status": "pass",
+          "assertions": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 100,
+              "actualLu": 100,
+              "covers": [
+                "size:root:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 40,
+              "actualLu": 40,
+              "covers": [
+                "size:root:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "a",
+              "field": "position.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0
+              ],
+              "covers": [
+                "contain:a:inline:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.051876499999999895
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "a",
+              "field": "position.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0.015625,
+                0.015625
+              ],
+              "covers": [
+                "contain:a:block:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.08875199999999922
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "responsive-selection",
+              "status": "pass",
+              "reason": "observed-responsive-selection"
+            }
+          ],
+          "effective": {
+            "status": "feasible",
+            "candidateId": "candidate-a",
+            "environmentId": "web-400",
+            "signature": {
+              "allocations": {
+                "a": {
+                  "inline": 20,
+                  "block": 20
+                }
+              },
+              "grids": {}
+            },
+            "obligations": [
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 100
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 40
+                }
+              },
+              {
+                "kind": "ordered",
+                "nodeId": "root",
+                "childIds": [
+                  "a"
+                ]
+              },
+              {
+                "kind": "gap",
+                "nodeId": "root",
+                "valueLu": 0
+              },
+              {
+                "kind": "alignment",
+                "nodeId": "root",
+                "value": "start",
+                "axis": "inline"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "responsive-selection",
+                "environmentId": "web-400",
+                "inlineLu": 400,
+                "variantId": "wide"
+              }
+            ]
+          },
+          "originalObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-400",
+              "inlineLu": 400,
+              "variantId": "wide"
+            }
+          ],
+          "effectiveObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-400",
+              "inlineLu": 400,
+              "variantId": "wide"
+            }
+          ],
+          "losses": [],
+          "cumulativeLosses": [],
+          "evidence": {
+            "target": "web",
+            "environmentId": "web-400",
+            "artifactDigest": "sha256:2e57df2bd87e1ab6a365d79d9fdc4af62d67198d5b32167edbe0e7c23e9ce5da",
+            "calibrationId": "sha256:7de07126e864b1f8b584b6f08af6cbb4dd72c4cd775c82016820f5e931408659"
+          },
+          "observation": {
+            "version": "uiir.layout.geometry.v1",
+            "kind": "runtime-geometry",
+            "status": "available",
+            "environment": {
+              "id": "web-400",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 400,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            },
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "artifactDigest": "sha256:2e57df2bd87e1ab6a365d79d9fdc4af62d67198d5b32167edbe0e7c23e9ce5da",
+            "traceManifestDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+            "environmentDigest": "sha256:c93409ba4869bab3f88a48ff6d4b59f848edb65e7ee6152fe9305af7012db9ce",
+            "maxAbsErrorLu": 0.015625,
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:c93409ba4869bab3f88a48ff6d4b59f848edb65e7ee6152fe9305af7012db9ce",
+              "artifactHash": "sha256:2e57df2bd87e1ab6a365d79d9fdc4af62d67198d5b32167edbe0e7c23e9ce5da",
+              "traceDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+              "representativeDigest": "sha256:3891e0f52cdee39e5c41251696b8d43375c91d3a8ae5592fe26c9cbe0b103197",
+              "declarationDigest": "sha256:bd3da1b23755d88dad28f09fcba73fa8cb06d302ad45616ebb42a0b501b0abdd"
+            },
+            "nodes": [
+              {
+                "nodeId": "root",
+                "parentId": null,
+                "childIds": [
+                  "a"
+                ],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 100,
+                    "contentExtentLu": 100,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 40,
+                    "contentExtentLu": 40,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                },
+                "variantId": "wide"
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "childIds": [],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                }
+              }
+            ],
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "body-margin-reset",
+                "css": "body{margin:0}",
+                "sourceModified": false
+              },
+              {
+                "kind": "unit-mapping",
+                "cssPixelsPerLu": 1
+              },
+              {
+                "kind": "integer-quantization",
+                "fields": [
+                  "clientLeft",
+                  "clientTop",
+                  "clientWidth",
+                  "clientHeight",
+                  "scrollWidth",
+                  "scrollHeight"
+                ],
+                "maxAbsErrorLu": 0.5
+              },
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              },
+              {
+                "kind": "device-scale-observation",
+                "declaredDpr": 1,
+                "observedDpr": 1,
+                "maxAbsDprRepresentationError": 2.220446049250313e-16,
+                "declaredPixelsPerLu": 1
+              }
+            ],
+            "variantId": "wide"
+          },
+          "calibrationProfile": {
+            "version": "uiir.layout.geometry.calibration.v1",
+            "status": "available",
+            "id": "sha256:7de07126e864b1f8b584b6f08af6cbb4dd72c4cd775c82016820f5e931408659",
+            "source": {
+              "kind": "independent-calibration",
+              "caseIds": [
+                "fractional-rect-v1",
+                "fractional-spacing-alignment-v1",
+                "anchor-v1",
+                "grid-tracks-cells-rows-v1",
+                "scroll-padding-border-v1",
+                "min-max-v1",
+                "aspect-ratio-v1",
+                "hit-test-layer-v1",
+                "viewport-media-v1"
+              ]
+            },
+            "environmentDigest": "sha256:c93409ba4869bab3f88a48ff6d4b59f848edb65e7ee6152fe9305af7012db9ce",
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:c93409ba4869bab3f88a48ff6d4b59f848edb65e7ee6152fe9305af7012db9ce"
+            },
+            "relations": {
+              "size-policy": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "size-bounds": {
+                "residualEnvelopeLu": 0.029375000000001705,
+                "maxToleranceLu": 0.5
+              },
+              "ordered": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "gap": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "alignment": {
+                "residualEnvelopeLu": 0.02624999999999922,
+                "maxToleranceLu": 0.5
+              },
+              "overlap": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "anchor": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "layer-order": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "track-equality": {
+                "residualEnvelopeLu": 0.03122499999999917,
+                "maxToleranceLu": 0.5
+              },
+              "cell-assignment": {
+                "residualEnvelopeLu": 0.029424999999999812,
+                "maxToleranceLu": 0.5
+              },
+              "grid-row-sizing": {
+                "residualEnvelopeLu": 0.0287449999999998,
+                "maxToleranceLu": 0.5
+              },
+              "containment": {
+                "residualEnvelopeLu": 0.5137499999999999,
+                "maxToleranceLu": 3
+              },
+              "overflow": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "scroll-viewport": {
+                "residualEnvelopeLu": 0.870000000000001,
+                "maxToleranceLu": 3
+              },
+              "content-extent": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "responsive-selection": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "aspect-ratio": {
+                "residualEnvelopeLu": 0.03125,
+                "maxToleranceLu": 0.5
+              }
+            },
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              }
+            ],
+            "maxAbsErrorLu": 0.015625,
+            "quantizationBaselineLu": {
+              "rect": 0.015625,
+              "client": 0.5
+            }
+          }
+        },
+        {
+          "status": "pass",
+          "assertions": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 100,
+              "actualLu": 100,
+              "covers": [
+                "size:root:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 40,
+              "actualLu": 40,
+              "covers": [
+                "size:root:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "a",
+              "field": "position.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0
+              ],
+              "covers": [
+                "contain:a:inline:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.051876499999999895
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "a",
+              "field": "position.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0.015625,
+                0.015625,
+                0.015625
+              ],
+              "covers": [
+                "contain:a:block:start"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.08875199999999922
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.inline",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:inline"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "field": "size.block",
+              "residual": 0,
+              "mode": "equal",
+              "errors": [
+                0.015625,
+                0
+              ],
+              "expectedLu": 20,
+              "actualLu": 20,
+              "covers": [
+                "size:a:block"
+              ],
+              "status": "pass",
+              "epsilonLu": 0.04500099999999993
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "status": "pass",
+              "reason": "declared-visible-permits-content-extent"
+            },
+            {
+              "kind": "responsive-selection",
+              "status": "pass",
+              "reason": "observed-responsive-selection"
+            }
+          ],
+          "effective": {
+            "status": "feasible",
+            "candidateId": "candidate-a",
+            "environmentId": "web-800",
+            "signature": {
+              "allocations": {
+                "a": {
+                  "inline": 20,
+                  "block": 20
+                }
+              },
+              "grids": {}
+            },
+            "obligations": [
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 100
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 40
+                }
+              },
+              {
+                "kind": "ordered",
+                "nodeId": "root",
+                "childIds": [
+                  "a"
+                ]
+              },
+              {
+                "kind": "gap",
+                "nodeId": "root",
+                "valueLu": 0
+              },
+              {
+                "kind": "alignment",
+                "nodeId": "root",
+                "value": "start",
+                "axis": "inline"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "inline",
+                "policy": "visible"
+              },
+              {
+                "kind": "overflow",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "containment",
+                "nodeId": "root",
+                "axis": "block",
+                "policy": "visible"
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "inline",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "size-policy",
+                "nodeId": "a",
+                "axis": "block",
+                "policy": {
+                  "kind": "fixed",
+                  "valueLu": 20
+                }
+              },
+              {
+                "kind": "responsive-selection",
+                "environmentId": "web-800",
+                "inlineLu": 800,
+                "variantId": "wide"
+              }
+            ]
+          },
+          "originalObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-800",
+              "inlineLu": 800,
+              "variantId": "wide"
+            }
+          ],
+          "effectiveObligations": [
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 100
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 40
+              }
+            },
+            {
+              "kind": "ordered",
+              "nodeId": "root",
+              "childIds": [
+                "a"
+              ]
+            },
+            {
+              "kind": "gap",
+              "nodeId": "root",
+              "valueLu": 0
+            },
+            {
+              "kind": "alignment",
+              "nodeId": "root",
+              "value": "start",
+              "axis": "inline"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "inline",
+              "policy": "visible"
+            },
+            {
+              "kind": "overflow",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "containment",
+              "nodeId": "root",
+              "axis": "block",
+              "policy": "visible"
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "inline",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "size-policy",
+              "nodeId": "a",
+              "axis": "block",
+              "policy": {
+                "kind": "fixed",
+                "valueLu": 20
+              }
+            },
+            {
+              "kind": "responsive-selection",
+              "environmentId": "web-800",
+              "inlineLu": 800,
+              "variantId": "wide"
+            }
+          ],
+          "losses": [],
+          "cumulativeLosses": [],
+          "evidence": {
+            "target": "web",
+            "environmentId": "web-800",
+            "artifactDigest": "sha256:9dbd02d710ce4c129da8e4a21f002b61cee2abaadfa308d85d2d183621cd0699",
+            "calibrationId": "sha256:485089080152da5d27ecbab90cfd11bf14263feed5be8162ff7fd6c45dbcbf7c"
+          },
+          "observation": {
+            "version": "uiir.layout.geometry.v1",
+            "kind": "runtime-geometry",
+            "status": "available",
+            "environment": {
+              "id": "web-800",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 800,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            },
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "artifactDigest": "sha256:9dbd02d710ce4c129da8e4a21f002b61cee2abaadfa308d85d2d183621cd0699",
+            "traceManifestDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+            "environmentDigest": "sha256:0f72a190b17a918a5648038e9a42855e9e84e0473f54d5e3c9946dff9c352606",
+            "maxAbsErrorLu": 0.015625,
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:0f72a190b17a918a5648038e9a42855e9e84e0473f54d5e3c9946dff9c352606",
+              "artifactHash": "sha256:9dbd02d710ce4c129da8e4a21f002b61cee2abaadfa308d85d2d183621cd0699",
+              "traceDigest": "sha256:48695b6f1d4b2974b4bb244f9b86ba7234254327c93e1b3f740b1d59a2869d1b",
+              "representativeDigest": "sha256:3891e0f52cdee39e5c41251696b8d43375c91d3a8ae5592fe26c9cbe0b103197",
+              "declarationDigest": "sha256:bd3da1b23755d88dad28f09fcba73fa8cb06d302ad45616ebb42a0b501b0abdd"
+            },
+            "nodes": [
+              {
+                "nodeId": "root",
+                "parentId": null,
+                "childIds": [
+                  "a"
+                ],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 100,
+                  "blockExtentLu": 40,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 100,
+                    "contentExtentLu": 100,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 40,
+                    "contentExtentLu": 40,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                },
+                "variantId": "wide"
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "childIds": [],
+                "borderBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "contentBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625
+                },
+                "clipBox": {
+                  "status": "unavailable",
+                  "reason": "no-observable-local-clip"
+                },
+                "clipAxes": {
+                  "inline": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  },
+                  "block": {
+                    "status": "unavailable",
+                    "reason": "unbounded-clip-axis"
+                  }
+                },
+                "viewportBox": {
+                  "inlineStartLu": 0,
+                  "blockStartLu": 0,
+                  "inlineExtentLu": 20,
+                  "blockExtentLu": 20,
+                  "maxAbsErrorLu": 0.015625,
+                  "maxAbsErrorLuByAxis": {
+                    "inline": 0.015625,
+                    "block": 0.015625
+                  }
+                },
+                "computedOverflow": {
+                  "inline": "visible",
+                  "block": "visible"
+                },
+                "scroll": {
+                  "inline": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  },
+                  "block": {
+                    "viewportExtentLu": 20,
+                    "contentExtentLu": 20,
+                    "offsetLu": 0,
+                    "maxAbsErrorLu": 0.5
+                  }
+                },
+                "paintOrder": {
+                  "status": "unavailable",
+                  "reason": "no-observable-overlap-witness"
+                }
+              }
+            ],
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "body-margin-reset",
+                "css": "body{margin:0}",
+                "sourceModified": false
+              },
+              {
+                "kind": "unit-mapping",
+                "cssPixelsPerLu": 1
+              },
+              {
+                "kind": "integer-quantization",
+                "fields": [
+                  "clientLeft",
+                  "clientTop",
+                  "clientWidth",
+                  "clientHeight",
+                  "scrollWidth",
+                  "scrollHeight"
+                ],
+                "maxAbsErrorLu": 0.5
+              },
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              },
+              {
+                "kind": "device-scale-observation",
+                "declaredDpr": 1,
+                "observedDpr": 1,
+                "maxAbsDprRepresentationError": 2.220446049250313e-16,
+                "declaredPixelsPerLu": 1
+              }
+            ],
+            "variantId": "wide"
+          },
+          "calibrationProfile": {
+            "version": "uiir.layout.geometry.calibration.v1",
+            "status": "available",
+            "id": "sha256:485089080152da5d27ecbab90cfd11bf14263feed5be8162ff7fd6c45dbcbf7c",
+            "source": {
+              "kind": "independent-calibration",
+              "caseIds": [
+                "fractional-rect-v1",
+                "fractional-spacing-alignment-v1",
+                "anchor-v1",
+                "grid-tracks-cells-rows-v1",
+                "scroll-padding-border-v1",
+                "min-max-v1",
+                "aspect-ratio-v1",
+                "hit-test-layer-v1",
+                "viewport-media-v1"
+              ]
+            },
+            "environmentDigest": "sha256:0f72a190b17a918a5648038e9a42855e9e84e0473f54d5e3c9946dff9c352606",
+            "adapterVersion": "uiir-web-geometry-v1",
+            "browserVersion": "153.0.8010.12",
+            "browserEnvironment": {
+              "declaredDpr": 1,
+              "observedDpr": 1,
+              "maxAbsDprRepresentationError": 2.220446049250313e-16,
+              "declaredPixelsPerLu": 1
+            },
+            "binding": {
+              "browserVersion": "153.0.8010.12",
+              "adapterBuild": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7",
+              "adapterVersion": "uiir-web-geometry-v1",
+              "environmentDigest": "sha256:0f72a190b17a918a5648038e9a42855e9e84e0473f54d5e3c9946dff9c352606"
+            },
+            "relations": {
+              "size-policy": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "size-bounds": {
+                "residualEnvelopeLu": 0.029375000000001705,
+                "maxToleranceLu": 0.5
+              },
+              "ordered": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "gap": {
+                "residualEnvelopeLu": 0.020624999999999893,
+                "maxToleranceLu": 0.5
+              },
+              "alignment": {
+                "residualEnvelopeLu": 0.02624999999999922,
+                "maxToleranceLu": 0.5
+              },
+              "overlap": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "anchor": {
+                "residualEnvelopeLu": 0.02937499999999993,
+                "maxToleranceLu": 0.5
+              },
+              "layer-order": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "track-equality": {
+                "residualEnvelopeLu": 0.03122499999999917,
+                "maxToleranceLu": 0.5
+              },
+              "cell-assignment": {
+                "residualEnvelopeLu": 0.029424999999999812,
+                "maxToleranceLu": 0.5
+              },
+              "grid-row-sizing": {
+                "residualEnvelopeLu": 0.0287449999999998,
+                "maxToleranceLu": 0.5
+              },
+              "containment": {
+                "residualEnvelopeLu": 0.5137499999999999,
+                "maxToleranceLu": 3
+              },
+              "overflow": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "scroll-viewport": {
+                "residualEnvelopeLu": 0.870000000000001,
+                "maxToleranceLu": 3
+              },
+              "content-extent": {
+                "residualEnvelopeLu": 0.9699999999999989,
+                "maxToleranceLu": 3
+              },
+              "responsive-selection": {
+                "residualEnvelopeLu": 0.015625,
+                "maxToleranceLu": 0.5
+              },
+              "aspect-ratio": {
+                "residualEnvelopeLu": 0.03125,
+                "maxToleranceLu": 0.5
+              }
+            },
+            "boundaries": [
+              {
+                "kind": "controlled-runtime-boundary",
+                "name": "document-language",
+                "element": "html",
+                "attribute": "lang",
+                "value": "en-US",
+                "sourceModified": false
+              }
+            ],
+            "maxAbsErrorLu": 0.015625,
+            "quantizationBaselineLu": {
+              "rect": 0.015625,
+              "client": 0.5
+            }
+          }
+        }
+      ]
+    },
+    "degradation": {
+      "status": "not-applicable",
+      "losses": []
+    },
+    "evidence": {
+      "fixtureMeasurementProvided": true,
+      "fixtureMeasurementUsedForGroundedResolution": true,
+      "inputSha256": "sha256:d6c9b0fa39e0e3c32e308c2bd39043c194e38d53a55412218932448954876176",
+      "target": "web",
+      "environmentIds": [
+        "web-320",
+        "web-400",
+        "web-800"
+      ],
+      "measurementOrigin": "fixture",
+      "fault": null,
+      "lossBudget": {}
+    },
+    "aggregate": "pass",
+    "caseId": "P7",
+    "stage": "runtime",
+    "execution": {
+      "pipelineInvocations": 1,
+      "runtimeInvocations": 1,
+      "loweringInvocations": 1,
+      "auditInvocations": 1,
+      "environmentInvocations": [
+        "web-320",
+        "web-400",
+        "web-800"
+      ],
+      "hostedCalls": 0
+    },
+    "lowering": {
+      "status": "pass",
+      "source": "<script>const uiirLayoutInline = 320;const uiirLayoutVariant = uiirLayoutInline >= 0 && uiirLayoutInline < 400 ? \"narrow\" : uiirLayoutInline >= 400 && uiirLayoutInline <= 800 ? \"wide\" : null;const uiirLayoutPath = uiirLayoutInline >= 0 && uiirLayoutInline < 400 ? \"responsive.variants.0\" : uiirLayoutInline >= 400 && uiirLayoutInline <= 800 ? \"responsive.variants.1\" : null;</script>\n<div data-uiir-layout-node=\"root\" data-uiir-layout-variant=\"narrow\" data-uiir-layout-path=\"responsive.variants.0\" data-uiir-layout-contract=\"{&quot;declaration&quot;:{&quot;status&quot;:&quot;supported&quot;,&quot;declarationVerdict&quot;:&quot;pass&quot;,&quot;reason&quot;:null,&quot;evaluations&quot;:[{&quot;status&quot;:&quot;supported&quot;,&quot;declarationVerdict&quot;:&quot;pass&quot;,&quot;reason&quot;:null,&quot;loweringRule&quot;:&quot;restricted-layout-v1&quot;,&quot;obligations&quot;:[&quot;size-policy&quot;,&quot;ordered&quot;,&quot;gap&quot;,&quot;alignment&quot;,&quot;overflow&quot;,&quot;containment&quot;,&quot;responsive-selection&quot;],&quot;degradedObligations&quot;:null,&quot;losses&quot;:[]},{&quot;status&quot;:&quot;supported&quot;,&quot;declarationVerdict&quot;:&quot;pass&quot;,&quot;reason&quot;:null,&quot;loweringRule&quot;:&quot;restricted-layout-v1&quot;,&quot;obligations&quot;:[&quot;size-policy&quot;],&quot;degradedObligations&quot;:null,&quot;losses&quot;:[]}],&quot;losses&quot;:[],&quot;cumulativeLosses&quot;:[]},&quot;constraints&quot;:{&quot;candidate&quot;:[],&quot;nodes&quot;:[]},&quot;textProfiles&quot;:[]}\" style=\"box-sizing:border-box;direction:ltr;writing-mode:horizontal-tb;min-width:0px;width:100px;min-height:0px;height:40px;flex-shrink:0;overflow-x:visible;overflow-y:visible;padding:0px 0px;display:flex;flex-direction:row;flex-wrap:nowrap;gap:0px;align-items:start\"><div data-uiir-layout-node=\"a\" style=\"box-sizing:border-box;direction:ltr;writing-mode:horizontal-tb;min-width:0px;width:20px;min-height:0px;height:20px;flex-shrink:0;overflow-x:visible;overflow-y:visible\"></div></div>\n",
+      "target": "web",
+      "traceMap": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "childIds": [
+            "a"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "childIds": []
+        }
+      ],
+      "losses": [],
+      "obligations": [
+        "size-policy",
+        "ordered",
+        "gap",
+        "alignment",
+        "overflow",
+        "containment",
+        "responsive-selection"
+      ],
+      "degradedObligations": null,
+      "originalObligations": [
+        "size-policy",
+        "ordered",
+        "gap",
+        "alignment",
+        "overflow",
+        "containment",
+        "responsive-selection"
+      ],
+      "cumulativeLosses": [],
+      "constraints": {
+        "candidate": [],
+        "nodes": []
+      },
+      "textProfiles": [],
+      "variantId": "narrow"
+    },
+    "measurementPacks": [
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "web-320",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "P7",
+          "inputDigest": "sha256:09d1d6eb5b780f40f92cbe570a2b41d5edff709a01252336563eb7ef3e26c96a"
+        },
+        "samples": []
+      },
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "P7",
+          "inputDigest": "sha256:41c85c2a512520199aef8178f4cf1becff1cfa05d634d890f35beed5821c50b7"
+        },
+        "samples": []
+      },
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "web-800",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 800,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "P7",
+          "inputDigest": "sha256:f626c126fb55195a5f17ec3162bc973b1095117dc5b1c90bc6fd808dbe7c579c"
+        },
+        "samples": []
+      }
+    ]
+  }
+}

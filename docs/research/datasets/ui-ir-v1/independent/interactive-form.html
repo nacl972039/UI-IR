@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><title>Independent interactive form</title><style>body{font-family:Arial,sans-serif;background:#f8fafc;margin:0;padding:48px}.form{width:420px;margin:auto;background:#fff;border:1px solid #cbd5e1;padding:28px}.form label{display:block;margin:0 0 8px;font-weight:600}.form input{box-sizing:border-box;width:100%;padding:10px;border:1px solid #94a3b8}.form button{margin-top:16px;padding:10px 16px;background:#0f766e;color:#fff;border:0}.form output{display:block;margin-top:16px;color:#b91c1c}</style></head>
+  <body><form class="form" data-ui-ir-id="form"><label for="email">Email</label><input id="email" data-ui-ir-id="email" type="email" aria-label="Email" /><button data-ui-ir-id="submit" type="submit">Submit</button><output data-ui-ir-id="status" aria-live="polite"></output></form><script>document.querySelector('[data-ui-ir-id="form"]').addEventListener('submit',function(event){event.preventDefault();document.querySelector('[data-ui-ir-id="status"]').textContent='Submitted'})</script></body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "ids": ["form-email", "form-submit"],
+  "roles": {
+    "form-email": "textbox",
+    "form-submit": "button"
+  }
+}

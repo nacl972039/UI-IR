@@ -1,0 +1,235 @@
+{
+  "version": "1",
+  "target": "web",
+  "declarationVerdict": "pass",
+  "artifactVerdict": "pass",
+  "runtimeVerdict": {
+    "status": "fail",
+    "reason": "workflow observation failed",
+    "channels": {
+      "structure": "unavailable",
+      "content": "fail",
+      "assets": "unavailable",
+      "state": "unavailable",
+      "events": "unavailable",
+      "transitions": "unavailable",
+      "bindings": "unavailable"
+    },
+    "losses": [
+      {
+        "field": "runtimeErrors",
+        "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      },
+      {
+        "field": "runtimeResourceErrors",
+        "url": "asset://research-density",
+        "message": "net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      }
+    ]
+  },
+  "evidenceStatus": "invalid",
+  "channels": {
+    "structure": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen",
+            "id": "root"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"root\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"root\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[0]",
+            "id": "reusable-card"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"reusable-card\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"reusable-card\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[1]",
+            "id": "reusable-card-research-asset"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"reusable-card-research-asset\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"reusable-card-research-asset\"",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    },
+    "content": {
+      "status": "lost",
+      "evidence": [
+        {
+          "channel": "content",
+          "source": {
+            "path": "document.content"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "assets": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "assets",
+          "source": {
+            "path": "screen.children[1]",
+            "id": "reusable-card-research-asset"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"reusable-card-research-asset\"] img[src=\"asset://research-density\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "asset://research-density",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "assets",
+          "source": {
+            "path": "assets[0]",
+            "id": "reusable-card-research-asset"
+          },
+          "artifact": {
+            "locator": "asset[src=\"asset://research-density\"]",
+            "kind": "asset-source"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "asset://research-density",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    },
+    "bindings": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "channel": "bindings",
+          "source": {
+            "path": "document.bindings"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": null,
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "provenance": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "provenance",
+          "source": {
+            "path": "document.provenance"
+          },
+          "artifact": {
+            "locator": "script[data-ui-ir-manifest=\"0.1\"]",
+            "kind": "manifest"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "trace-manifest",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    },
+    "slots": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "slots",
+          "source": {
+            "path": "screen.children[0]",
+            "id": "reusable-card"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"reusable-card\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "named-slot-children",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    }
+  },
+  "losses": [
+    {
+      "path": "runtime",
+      "field": "runtimeErrors",
+      "reason": "runtime verification failed",
+      "severity": "critical",
+      "allowed": false
+    },
+    {
+      "path": "runtime",
+      "field": "runtimeResourceErrors",
+      "reason": "runtime verification failed",
+      "severity": "critical",
+      "allowed": false
+    }
+  ],
+  "criticalLossCount": 2,
+  "verdict": "fail"
+}

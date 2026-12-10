@@ -1,0 +1,768 @@
+{
+  "fixture": {
+    "schema": "uiir.layout.phase1.case.v1",
+    "caseId": "flutter-degraded",
+    "id": "flutter-degraded",
+    "expected": {
+      "status": "degraded-static-pass; runtime=unavailable",
+      "runtime": "unavailable"
+    },
+    "input": {
+      "view": {
+        "environments": [
+          {
+            "id": "flutter-320",
+            "target": "flutter",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "logical",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "candidateId": "candidate-a",
+            "nodes": [
+              {
+                "nodeId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Linear",
+                    "axis": "inline",
+                    "alignment": "start"
+                  }
+                },
+                "children": [
+                  "a",
+                  "b"
+                ],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 60
+                    }
+                  }
+                },
+                "overflow": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": "visible"
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": "visible"
+                  }
+                },
+                "padding": {
+                  "state": "explicit",
+                  "value": {
+                    "inline": 0,
+                    "block": 0
+                  }
+                },
+                "gap": {
+                  "state": "explicit",
+                  "value": 8
+                }
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              },
+              {
+                "nodeId": "b",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              }
+            ],
+            "constraints": []
+          }
+        ]
+      },
+      "target": "flutter",
+      "capability": "degraded",
+      "lossBudget": {
+        "gap": 8
+      },
+      "fault": null,
+      "omitRuntime": false,
+      "queries": [],
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "flutter-320",
+            "target": "flutter",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "logical",
+            "viewportLu": {
+              "inline": 320,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "flutter-degraded",
+            "inputDigest": "sha256:1bbed49ae827f84094db11c3aa1571b5c3e51903442ac336906171067572c158"
+          },
+          "samples": []
+        }
+      ]
+    },
+    "inputSha256": "sha256:5b02c6cdbd983519a2ffd62b89f4cbf94535cddb66eda629cfbb682b1cc9c70b",
+    "environment": {
+      "id": "flutter-320",
+      "target": "flutter",
+      "adapterVersion": "layout-phase1-v1",
+      "targetUnit": "logical",
+      "viewportLu": {
+        "inline": 320,
+        "block": 200
+      },
+      "pixelsPerLu": 1,
+      "dpr": 1,
+      "scaleSource": "logical-identity",
+      "typographyProfile": {
+        "id": "mono",
+        "digest": "sha256:mono-system",
+        "locale": "en-US",
+        "textScaleDigest": "sha256:identity"
+      },
+      "scope": "E:flutter-degraded"
+    },
+    "measurement": {
+      "origin": "fixture"
+    },
+    "adapter": {
+      "version": "restricted-layout-v1"
+    },
+    "toleranceProfile": {
+      "id": "independent-phase1-calibration-v1",
+      "maxToleranceLuByRelation": {
+        "size-policy": 0.5,
+        "size-bounds": 0.5,
+        "ordered": 0.5,
+        "gap": 0.5,
+        "alignment": 0.5,
+        "anchor": 0.5,
+        "layer-order": 0.5,
+        "track-equality": 0.5,
+        "cell-assignment": 0.5,
+        "grid-row-sizing": 0.5,
+        "containment": 3,
+        "overflow": 3,
+        "scroll-viewport": 3,
+        "content-extent": 3,
+        "responsive-selection": 0.5,
+        "aspect-ratio": 0.5,
+        "overlap": 0.5
+      }
+    },
+    "traceMapping": [
+      {
+        "nodeId": "root",
+        "parentId": null,
+        "obligations": [
+          "size-policy",
+          "size-policy",
+          "ordered",
+          "gap",
+          "alignment",
+          "overlap",
+          "overflow",
+          "containment",
+          "overflow",
+          "containment"
+        ]
+      },
+      {
+        "nodeId": "a",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      },
+      {
+        "nodeId": "b",
+        "parentId": "root",
+        "obligations": [
+          "size-policy",
+          "size-policy"
+        ]
+      }
+    ],
+    "target": "flutter"
+  },
+  "result": {
+    "semantic": {
+      "preflight": {
+        "status": "static-pass",
+        "survivingCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": null,
+        "prunedCandidates": [],
+        "candidateResults": [
+          {
+            "candidateId": "candidate-a",
+            "status": "static-pass",
+            "issues": []
+          }
+        ],
+        "issues": []
+      },
+      "grounded": {
+        "status": "resolved",
+        "outcomes": [
+          {
+            "candidateId": "candidate-a",
+            "environments": [
+              {
+                "status": "feasible",
+                "candidateId": "candidate-a",
+                "environmentId": "flutter-320",
+                "signature": {
+                  "allocations": {
+                    "a": {
+                      "inline": 20,
+                      "block": 20
+                    },
+                    "b": {
+                      "inline": 20,
+                      "block": 20
+                    }
+                  },
+                  "grids": {}
+                },
+                "obligations": [
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 60
+                    }
+                  },
+                  {
+                    "kind": "ordered",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a",
+                      "b"
+                    ]
+                  },
+                  {
+                    "kind": "gap",
+                    "nodeId": "root",
+                    "valueLu": 8
+                  },
+                  {
+                    "kind": "alignment",
+                    "nodeId": "root",
+                    "value": "start",
+                    "axis": "inline"
+                  },
+                  {
+                    "kind": "overlap",
+                    "nodeId": "root",
+                    "childIds": [
+                      "a",
+                      "b"
+                    ],
+                    "sourcePrimitive": "Linear",
+                    "policy": "forbidden",
+                    "source": "primitive-default"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "inline",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "overflow",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "containment",
+                    "nodeId": "root",
+                    "axis": "block",
+                    "policy": "visible"
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "a",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "b",
+                    "axis": "inline",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  {
+                    "kind": "size-policy",
+                    "nodeId": "b",
+                    "axis": "block",
+                    "policy": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "prunedCandidateIds": [],
+        "feasibleCandidateIds": [
+          "candidate-a"
+        ],
+        "representativeCandidateId": "candidate-a",
+        "representative": {
+          "candidateId": "candidate-a",
+          "nodes": [
+            {
+              "nodeId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Linear",
+                  "axis": "inline",
+                  "alignment": "start"
+                }
+              },
+              "children": [
+                "a",
+                "b"
+              ],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 100
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 60
+                  }
+                }
+              },
+              "overflow": {
+                "inline": {
+                  "state": "explicit",
+                  "value": "visible"
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": "visible"
+                }
+              },
+              "padding": {
+                "state": "explicit",
+                "value": {
+                  "inline": 0,
+                  "block": 0
+                }
+              },
+              "gap": {
+                "state": "explicit",
+                "value": 8
+              }
+            },
+            {
+              "nodeId": "a",
+              "parentId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Leaf"
+                }
+              },
+              "children": [],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                }
+              }
+            },
+            {
+              "nodeId": "b",
+              "parentId": "root",
+              "primitive": {
+                "state": "explicit",
+                "value": {
+                  "kind": "Leaf"
+                }
+              },
+              "children": [],
+              "size": {
+                "inline": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                },
+                "block": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "fixed",
+                    "valueLu": 20
+                  }
+                }
+              }
+            }
+          ],
+          "constraints": []
+        },
+        "residualAmbiguity": null
+      }
+    },
+    "declaration": {
+      "status": "degraded",
+      "declarationVerdict": "pass",
+      "reason": null,
+      "evaluations": [
+        {
+          "status": "degraded",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-no-gap-v1",
+          "obligations": [
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment"
+          ],
+          "degradedObligations": [
+            "size-policy",
+            "ordered",
+            "alignment",
+            "overlap",
+            "overflow",
+            "containment"
+          ],
+          "losses": [
+            {
+              "id": "gap",
+              "field": "gap",
+              "amount": 8,
+              "allowed": true
+            }
+          ]
+        },
+        {
+          "status": "supported",
+          "declarationVerdict": "pass",
+          "reason": null,
+          "loweringRule": "restricted-layout-v1",
+          "obligations": [
+            "size-policy"
+          ],
+          "degradedObligations": null,
+          "losses": []
+        }
+      ],
+      "losses": [
+        {
+          "id": "gap",
+          "field": "gap",
+          "amount": 8,
+          "allowed": true
+        }
+      ],
+      "cumulativeLosses": [
+        {
+          "id": "gap",
+          "amount": 8,
+          "fields": [
+            "gap"
+          ],
+          "allowed": true,
+          "budget": 8
+        }
+      ]
+    },
+    "artifact": {
+      "status": "pass"
+    },
+    "runtime": {
+      "status": "unavailable",
+      "reason": "native-runtime-adapter-unavailable"
+    },
+    "degradation": {
+      "status": "degraded",
+      "authorization": "approved",
+      "losses": [
+        {
+          "id": "gap",
+          "field": "gap",
+          "amount": 8,
+          "allowed": true
+        }
+      ],
+      "reason": null
+    },
+    "evidence": {
+      "fixtureMeasurementProvided": true,
+      "fixtureMeasurementUsedForGroundedResolution": true,
+      "inputSha256": "sha256:5b02c6cdbd983519a2ffd62b89f4cbf94535cddb66eda629cfbb682b1cc9c70b",
+      "target": "flutter",
+      "environmentIds": [
+        "flutter-320"
+      ],
+      "measurementOrigin": "fixture",
+      "fault": null,
+      "lossBudget": {
+        "gap": 8
+      }
+    },
+    "aggregate": "degraded-static-pass; runtime=unavailable",
+    "caseId": "flutter-degraded",
+    "stage": "artifact",
+    "execution": {
+      "pipelineInvocations": 1,
+      "runtimeInvocations": 0,
+      "loweringInvocations": 1,
+      "auditInvocations": 1,
+      "environmentInvocations": [],
+      "hostedCalls": 0
+    },
+    "lowering": {
+      "status": "pass",
+      "source": "// uiir-layout-contract:{\"declaration\":{\"status\":\"degraded\",\"declarationVerdict\":\"pass\",\"reason\":null,\"evaluations\":[{\"status\":\"degraded\",\"declarationVerdict\":\"pass\",\"reason\":null,\"loweringRule\":\"restricted-layout-no-gap-v1\",\"obligations\":[\"size-policy\",\"ordered\",\"gap\",\"alignment\",\"overlap\",\"overflow\",\"containment\"],\"degradedObligations\":[\"size-policy\",\"ordered\",\"alignment\",\"overlap\",\"overflow\",\"containment\"],\"losses\":[{\"id\":\"gap\",\"field\":\"gap\",\"amount\":8,\"allowed\":true}]},{\"status\":\"supported\",\"declarationVerdict\":\"pass\",\"reason\":null,\"loweringRule\":\"restricted-layout-v1\",\"obligations\":[\"size-policy\"],\"degradedObligations\":null,\"losses\":[]}],\"losses\":[{\"id\":\"gap\",\"field\":\"gap\",\"amount\":8,\"allowed\":true}],\"cumulativeLosses\":[{\"id\":\"gap\",\"amount\":8,\"fields\":[\"gap\"],\"allowed\":true,\"budget\":8}]},\"constraints\":{\"candidate\":[],\"nodes\":[]},\"textProfiles\":[]}\n// uiir-layout-node:root\nSizedBox(width: 100, height: 60, child: Padding(padding: EdgeInsets.symmetric(horizontal: 0, vertical: 0), child: Row(mainAxisSize: MainAxisSize.max, crossAxisAlignment: CrossAxisAlignment.start, spacing: 0, children: [\n// uiir-layout-node:a\nSizedBox(width: 20, height: 20, child: SizedBox.shrink()),\n// uiir-layout-node:b\nSizedBox(width: 20, height: 20, child: SizedBox.shrink())\n])))\n",
+      "target": "flutter",
+      "traceMap": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "childIds": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "childIds": []
+        },
+        {
+          "nodeId": "b",
+          "parentId": "root",
+          "childIds": []
+        }
+      ],
+      "losses": [
+        {
+          "id": "gap",
+          "field": "gap",
+          "amount": 8,
+          "allowed": true
+        }
+      ],
+      "obligations": [
+        "size-policy",
+        "ordered",
+        "alignment",
+        "overlap",
+        "overflow",
+        "containment"
+      ],
+      "degradedObligations": [
+        "size-policy",
+        "ordered",
+        "alignment",
+        "overlap",
+        "overflow",
+        "containment"
+      ],
+      "originalObligations": [
+        "size-policy",
+        "ordered",
+        "gap",
+        "alignment",
+        "overlap",
+        "overflow",
+        "containment"
+      ],
+      "cumulativeLosses": [
+        {
+          "id": "gap",
+          "amount": 8,
+          "fields": [
+            "gap"
+          ],
+          "allowed": true,
+          "budget": 8
+        }
+      ],
+      "constraints": {
+        "candidate": [],
+        "nodes": []
+      },
+      "textProfiles": [],
+      "variantId": null
+    },
+    "measurementPacks": [
+      {
+        "version": "uiir.layout.measurements.v1",
+        "kind": "leaf-measurements",
+        "environment": {
+          "id": "flutter-320",
+          "target": "flutter",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "logical",
+          "viewportLu": {
+            "inline": 320,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        },
+        "source": {
+          "kind": "fixture",
+          "id": "flutter-degraded",
+          "inputDigest": "sha256:1bbed49ae827f84094db11c3aa1571b5c3e51903442ac336906171067572c158"
+        },
+        "samples": []
+      }
+    ]
+  }
+}

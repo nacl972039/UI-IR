@@ -1,0 +1,81 @@
+{
+  "kind": "text",
+  "expectedChannel": "content",
+  "uiIrId": "static-title",
+  "replacement": "__UI_IR_R3_1_MUTATED__",
+  "expected": true,
+  "baseCaseId": "static-page.web.long-copy",
+  "applied": true,
+  "experimentVersion": "1.2",
+  "targetResolution": {
+    "status": "resolved",
+    "nodeId": "static-title",
+    "text": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+    "path": "screen.children[0].children[0]",
+    "slot": null
+  },
+  "mutationApplication": "confirmed",
+  "contentOracle": {
+    "type": "external-observable",
+    "selector": "[data-ui-ir-id=\"static-title\"]",
+    "baseline": {
+      "id": "content-visible",
+      "channel": "content",
+      "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+      "actual": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+      "passed": true
+    },
+    "mutated": {
+      "id": "content-visible",
+      "channel": "content",
+      "expected": "Static summary This controlled research variant extends the copy for deterministic content stress.",
+      "actual": "__UI_IR_R3_1_MUTATED__",
+      "passed": false
+    }
+  },
+  "collateralLosses": {
+    "slots": [],
+    "other": [
+      {
+        "path": "runtime",
+        "field": "runtimeErrors",
+        "reason": "runtime verification failed",
+        "severity": "critical",
+        "allowed": false
+      },
+      {
+        "path": "runtime",
+        "field": "runtimeResourceErrors",
+        "reason": "runtime verification failed",
+        "severity": "critical",
+        "allowed": false
+      },
+      {
+        "field": "runtimeErrors",
+        "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      },
+      {
+        "field": "runtimeResourceErrors",
+        "url": "asset://static-summary",
+        "message": "net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      }
+    ]
+  },
+  "attribution": {
+    "mutationApplication": "confirmed",
+    "contentChannelAttribution": "confirmed",
+    "slotsCollateralLoss": "absent",
+    "runtimeWorkflowEvidence": "sufficient",
+    "detection": "detected"
+  },
+  "detection": {
+    "detected": true,
+    "falsePass": false,
+    "falseFail": false,
+    "expectedChannel": "content"
+  }
+}

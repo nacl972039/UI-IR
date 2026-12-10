@@ -1,0 +1,39 @@
+{
+  "row": {
+    "caseId": "C-L2b",
+    "l0": {
+      "ok": true
+    },
+    "beforeStage": "runtime",
+    "afterStage": "runtime",
+    "rule": "p_i-out-regression",
+    "lost": [
+      "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\"]"
+    ],
+    "repaired": [
+      "[\"web-320\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-inline\"]"
+    ],
+    "scopeNodes": [
+      "A"
+    ],
+    "piOutBefore": [
+      "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\"]",
+      "[\"web-320\",\"B\",\"size-policy\",\"size.inline\"]"
+    ],
+    "initialOracle": 1,
+    "candidateOracle": 1,
+    "initialFingerprint": "sha256:c30c89c0ebedd6f66d4178c5bd4ee9fdf5fa9a5140e0a88707383b3567ae92f3",
+    "finalFingerprint": "sha256:c30c89c0ebedd6f66d4178c5bd4ee9fdf5fa9a5140e0a88707383b3567ae92f3",
+    "stopReason": "no-admissible-proposal",
+    "g2Oracle": 2,
+    "artifactBefore": "pass",
+    "artifactAfter": "pass",
+    "runtimeBefore": "violated",
+    "runtimeAfter": "violated",
+    "regressed": [
+      "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\",\"B-inline\"]"
+    ],
+    "limitation": null
+  },
+  "execution": null
+}

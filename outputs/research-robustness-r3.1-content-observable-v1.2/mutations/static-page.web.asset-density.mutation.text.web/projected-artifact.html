@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UI-IR 导出</title>
+<style>
+  body { margin:0; background:#e0e4ea; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; padding:40px; }
+  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }
+</style>
+  <script type="application/ui-ir+json" data-ui-ir-manifest="0.1">{"version":"0.1","kind":"ui-ir-trace-manifest","target":"web","document":{"version":"0.1","kind":"ui-ir","name":"static-page-web-asset-density","sourceUiMdPath":"benchmarks/static-page/UI.md","primitives":["Screen","Container","Component","Token","Asset","Content","State","Event","Transition","Binding"],"tokens":{},"screen":{"id":"root","kind":"Screen","legacyType":"List","layout":{"flow":"column","gap":"lg"},"props":{"gap":"lg"},"children":[{"id":"static-summary","kind":"Container","legacyType":"Card","containerKind":"Card","layout":{"flow":"stack","gap":"md"},"props":{"variant":"flat","radius":"card"},"children":[{"id":"static-title","kind":"Content","legacyType":"Text","contentKind":"text","text":"Static summary","typography":{"size":"title","weight":"bold"},"props":{"content":"Static summary","size":"title","weight":"bold"}},{"id":"static-description","kind":"Content","legacyType":"Text","contentKind":"text","text":"A deterministic page with tokens, content, and an asset.","typography":{"size":"base","weight":"regular"},"props":{"content":"A deterministic page with tokens, content, and an asset.","size":"base","weight":"regular"}},{"id":"static-image","kind":"Asset","legacyType":"Image","assetKind":"image","source":"asset://static-summary","props":{"src":"asset://static-summary","variant":"flat","radius":"card"}}]},{"id":"static-page-research-asset","kind":"Asset","assetKind":"image","source":"asset://research-density","props":{"src":"asset://research-density"},"children":[]}]},"intent":{"goal":null,"constraints":[]},"assets":[{"id":"asset:static-image","kind":"Asset","assetKind":"image","source":"asset://static-summary","nodeId":"static-image"},{"id":"static-page-research-asset","assetKind":"image","source":"asset://research-density"}],"states":[],"events":[],"transitions":[],"bindings":[{"id":"binding:root:gap","kind":"Binding","nodeId":"root","target":"props.gap","source":"tokens.space.lg","mode":"token"},{"id":"binding:static-summary:radius","kind":"Binding","nodeId":"static-summary","target":"props.radius","source":"tokens.radius.card","mode":"token"},{"id":"binding:static-title:content","kind":"Binding","nodeId":"static-title","target":"content.text","source":"content:static-title","mode":"content"},{"id":"binding:static-description:content","kind":"Binding","nodeId":"static-description","target":"content.text","source":"content:static-description","mode":"content"},{"id":"binding:static-image:radius","kind":"Binding","nodeId":"static-image","target":"props.radius","source":"tokens.radius.card","mode":"token"},{"id":"binding:static-image:asset","kind":"Binding","nodeId":"static-image","target":"asset.source","source":"asset:static-image","mode":"asset"}],"provenance":{"sourceTool":"ui-ir-standard-benchmark","sourceFormat":"ui-json","benchmark":"static-page","sourceId":"synthetic:web:static-page:asset-density","importedAt":"2026-09-19","researchVariant":"asset-density"},"lossBudget":{"allowed":[],"records":[]},"capabilities":{"compose":["structure","tokens","assets","content"],"swiftui":["structure","tokens","assets","content"],"flutter":["structure","tokens","assets","content"],"web":["structure","tokens","assets","content","provenance","slots"]},"extensions":{}}}</script>
+  <script type="application/ui-ir+json" data-ui-ir-runtime="workflow">{"version":"1","target":"web","supportedActions":["click","fill","select","focus","blur"],"behaviorChannels":["bindings"],"behaviorDigest":"{\"states\":[],\"events\":[],\"transitions\":[],\"bindings\":[{\"id\":\"binding:root:gap\",\"kind\":\"Binding\",\"nodeId\":\"root\",\"target\":\"props.gap\",\"source\":\"tokens.space.lg\",\"mode\":\"token\"},{\"id\":\"binding:static-summary:radius\",\"kind\":\"Binding\",\"nodeId\":\"static-summary\",\"target\":\"props.radius\",\"source\":\"tokens.radius.card\",\"mode\":\"token\"},{\"id\":\"binding:static-title:content\",\"kind\":\"Binding\",\"nodeId\":\"static-title\",\"target\":\"content.text\",\"source\":\"content:static-title\",\"mode\":\"content\"},{\"id\":\"binding:static-description:content\",\"kind\":\"Binding\",\"nodeId\":\"static-description\",\"target\":\"content.text\",\"source\":\"content:static-description\",\"mode\":\"content\"},{\"id\":\"binding:static-image:radius\",\"kind\":\"Binding\",\"nodeId\":\"static-image\",\"target\":\"props.radius\",\"source\":\"tokens.radius.card\",\"mode\":\"token\"},{\"id\":\"binding:static-image:asset\",\"kind\":\"Binding\",\"nodeId\":\"static-image\",\"target\":\"asset.source\",\"source\":\"asset:static-image\",\"mode\":\"asset\"}]}"}</script>
+  <script>(function() {
+    const __uiIrState = {}
+    const __uiIrStateRecords = []
+    const __uiIrEvents = []
+    const __uiIrTransitions = []
+    const __uiIrBindings = [{"id":"binding:root:gap","nodeId":"root","source":"tokens.space.lg","target":"props.gap","mode":"token","supported":false},{"id":"binding:static-summary:radius","nodeId":"static-summary","source":"tokens.radius.card","target":"props.radius","mode":"token","supported":false},{"id":"binding:static-title:content","nodeId":"static-title","source":"content:static-title","target":"content.text","mode":"content","supported":false},{"id":"binding:static-description:content","nodeId":"static-description","source":"content:static-description","target":"content.text","mode":"content","supported":false},{"id":"binding:static-image:radius","nodeId":"static-image","source":"tokens.radius.card","target":"props.radius","mode":"token","supported":false},{"id":"binding:static-image:asset","nodeId":"static-image","source":"asset:static-image","target":"asset.source","mode":"asset","supported":false}]
+    const __uiIrLog = []
+    const __uiIrEventNodes = new Set([])
+
+    function __uiIrEvidenceAttribute(prefix, id) {
+      return prefix + String(id || "").replace(/\s+/g, "-")
+    }
+
+    function __uiIrSetEvidence(prefix, id, value) {
+      if (typeof document === "undefined" || !document.documentElement) return
+      document.documentElement.setAttribute(__uiIrEvidenceAttribute(prefix, id), String(value))
+    }
+
+    function __uiIrResolveNode(nodeId) {
+      if (typeof document === "undefined") return null
+      if (nodeId) {
+        const direct = document.querySelector('[data-ui-ir-id="' + String(nodeId).replace(/"/g, '\"') + '"]')
+        if (direct) return direct
+      }
+      return document.querySelector('[data-ui-ir-id="root"]') || null
+    }
+
+    function __uiIrBoolean(value) {
+      return value === true || value === "true" || value === "active"
+    }
+
+    function __uiIrApplyVisibleState(record, value) {
+      const node = __uiIrResolveNode(record.nodeId)
+      if (!node) return
+      const name = String(record.name || record.id || "").toLowerCase()
+      const active = __uiIrBoolean(value)
+      if (name.includes("loading")) node.setAttribute("aria-busy", String(active))
+      if (name.includes("error")) node.setAttribute("aria-invalid", String(active || (value != null && value !== "" && value !== false)))
+      if (name.includes("disabled")) {
+        const label = node.textContent ? node.textContent.trim() : "UI"
+        node.setAttribute("aria-label", label + (active ? " disabled" : " enabled"))
+      }
+    }
+
+    function __uiIrSyncStateEvidence() {
+      for (const [key, value] of Object.entries(__uiIrState)) {
+        __uiIrSetEvidence("data-ui-ir-state-", key, value === undefined ? "null" : value)
+        const record = __uiIrStateRecords.find((item) => item.id === key)
+        if (record) __uiIrApplyVisibleState(record, value)
+      }
+    }
+
+    function __uiIrApplyBinding(sourceKey) {
+      const after = __uiIrState[sourceKey]
+      for (const binding of __uiIrBindings) {
+        if (!binding.supported) continue
+        const source = binding.source || ""
+        const target = binding.target || ""
+        const normalizedSource = source.startsWith("state:") ? source.slice("state:".length) : source
+        const normalizedSourceKey = sourceKey.startsWith("state:") ? sourceKey.slice("state:".length) : sourceKey
+        if (normalizedSource !== normalizedSourceKey) continue
+        const node = __uiIrResolveNode(binding.nodeId)
+        if (target === "props.disabled" && node) {
+          const label = node.textContent ? node.textContent.trim() : binding.nodeId
+          node.setAttribute("aria-label", label + (__uiIrBoolean(after) ? " disabled" : " enabled"))
+          __uiIrSetEvidence("data-ui-ir-binding-", binding.id, "applied")
+          continue
+        }
+        if (target === "props.value" && node && "value" in node) {
+          node.value = after == null ? "" : String(after)
+          __uiIrSetEvidence("data-ui-ir-binding-", binding.id, "applied")
+          continue
+        }
+        const targetKey = target.startsWith("state:") ? target.slice("state:".length) : target
+        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) {
+          __uiIrSetEvidence("data-ui-ir-binding-", binding.id, "unresolved")
+          continue
+        }
+        __uiIrState[targetKey] = after
+        __uiIrSetEvidence("data-ui-ir-binding-", binding.id, "applied")
+      }
+    }
+
+    function __uiIrApplyTransition(eventId) {
+      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)
+      if (!transition) return
+      if (transition.from) {
+        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === "active")
+      if (!currentState || currentState !== transition.from) {
+        transition.status = "unresolved"
+          const node = __uiIrResolveNode(transition.nodeId)
+          if (node) node.setAttribute("aria-pressed", "false")
+          __uiIrSetEvidence("data-ui-ir-transition-", transition.id, "unresolved")
+          return
+        }
+      }
+      if (!transition.to) {
+        const node = __uiIrResolveNode(transition.nodeId)
+        if (node) node.setAttribute("aria-pressed", "false")
+        __uiIrSetEvidence("data-ui-ir-transition-", transition.id, "unresolved")
+        return
+      }
+      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {
+        __uiIrState[transition.to] = true
+        transition.status = "applied"
+        const node = __uiIrResolveNode(transition.nodeId)
+        if (node) {
+          node.setAttribute("aria-pressed", "true")
+          node.setAttribute("aria-busy", "false")
+        }
+        __uiIrSetEvidence("data-ui-ir-transition-", transition.id, "applied")
+      } else {
+        transition.status = "unresolved"
+        const node = __uiIrResolveNode(transition.nodeId)
+        if (node) node.setAttribute("aria-pressed", "false")
+        __uiIrSetEvidence("data-ui-ir-transition-", transition.id, "unresolved")
+      }
+    }
+
+    function __uiIrHandleEvent(nodeId, trigger) {
+      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))
+      if (!event) return
+      const last = __uiIrLog[__uiIrLog.length - 1]
+      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return
+      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })
+      __uiIrSyncStateEvidence()
+      __uiIrApplyTransition(event.id)
+      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))
+    }
+
+    if (typeof document !== "undefined" && document.addEventListener) {
+      document.addEventListener("click", (event) => {
+        const node = event.target && event.target.closest && event.target.closest("[data-ui-ir-id]")
+        const nodeId = node ? node.getAttribute("data-ui-ir-id") : null
+        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return
+        event.preventDefault()
+        event.stopPropagation()
+        __uiIrHandleEvent(nodeId, "tap")
+      }, true)
+    }
+
+    window.__UI_IR_RUNTIME__ = {
+      version: "1",
+      target: "web",
+      reset(initialState) {
+        const payload = initialState && typeof initialState === "object" ? initialState : {}
+        for (const key of Object.keys(__uiIrState)) {
+          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]
+        }
+        __uiIrLog.length = 0
+        __uiIrSyncStateEvidence()
+      },
+      snapshot() {
+        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))
+      },
+      events() {
+        return __uiIrLog.slice()
+      },
+      transitions() {
+        return __uiIrTransitions.slice()
+      },
+      bindings() {
+        return __uiIrBindings.slice()
+      }
+    }
+    __uiIrSyncStateEvidence()
+  })();</script>
+</head>
+<body>
+  <div class="phone">
+    <div class="list" data-ui-ir-id="root" data-ui-ir-kind="Screen" style="display:flex;flex-direction:column;gap:0px">
+      <div class="card" data-ui-ir-id="static-summary" data-ui-ir-kind="Container" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px ">
+        <div class="txt" data-ui-ir-id="static-title" data-ui-ir-kind="Content" style="font-size:26px;font-weight:700;color:">__UI_IR_R3_1_MUTATED__</div>
+        <div class="txt" data-ui-ir-id="static-description" data-ui-ir-kind="Content" style="font-size:15px;font-weight:400;color:">A deterministic page with tokens, content, and an asset.</div>
+        <div class="image" data-ui-ir-id="static-image" data-ui-ir-kind="Asset" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px "><img src="asset://static-summary"/></div>
+      </div>
+      <div class="image" data-ui-ir-id="static-page-research-asset" data-ui-ir-kind="Asset" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px "><img src="asset://research-density"/></div>
+    </div>  </div>
+</body>
+</html>

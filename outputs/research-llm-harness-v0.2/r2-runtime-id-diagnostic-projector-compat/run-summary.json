@@ -1,0 +1,39 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-r2-runtime-id-diagnostic-projector-compat-summary",
+  "status": "completed",
+  "caseCount": 2,
+  "modelCalls": 0,
+  "classificationCounts": {
+    "proposal-or-projector-or-behavior-failure": 2
+  },
+  "statusCounts": {
+    "fail": 2
+  },
+  "nodeResolutionCounts": {
+    "missing": 2,
+    "resolved": 4
+  },
+  "behaviorCounts": {
+    "fail": 6
+  },
+  "cases": [
+    {
+      "caseId": "interactive-form.web.baseline",
+      "sourceGroup": "C",
+      "status": "fail",
+      "classification": "proposal-or-projector-or-behavior-failure"
+    },
+    {
+      "caseId": "interactive-form.web.accessibility",
+      "sourceGroup": "D",
+      "status": "fail",
+      "classification": "proposal-or-projector-or-behavior-failure"
+    }
+  ],
+  "limitations": [
+    "Only R1 accepted proposal cases are eligible; rejected proposals are not runtime-id evidence.",
+    "Hosted, Native, visual equivalence, and fine-tuning are outside this experiment.",
+    "The renamed control changes node ids and references but does not change semantic content or benchmark assertions."
+  ]
+}

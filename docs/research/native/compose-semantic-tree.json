@@ -1,0 +1,15 @@
+{
+  "ids": ["form-email", "form-submit"],
+  "roles": {
+    "form-email": "textbox",
+    "form-submit": "button"
+  },
+  "actions": {
+    "form-email": ["focus"],
+    "form-submit": ["click"]
+  },
+  "labels": {
+    "form-email": "form-email",
+    "form-submit": "form-submit"
+  }
+}

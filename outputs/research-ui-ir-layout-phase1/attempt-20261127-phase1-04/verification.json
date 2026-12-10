@@ -1,0 +1,40 @@
+{
+  "layout": {
+    "command": "node --test --test-reporter=spec packages/ui-ir/tests/layout-*.test.mjs",
+    "pass": 209,
+    "fail": 0
+  },
+  "boundary": {
+    "command": "node --test --test-reporter=spec packages/ui-ir/tests/layout-internal-boundary.test.mjs",
+    "pass": 5,
+    "fail": 0
+  },
+  "full": {
+    "command": "npm run test:ui-ir",
+    "exitCode": 1,
+    "pass": 543,
+    "fail": 1,
+    "testCount": 544,
+    "diagnostic": "two-step afterStep assertions execute immediately after each step",
+    "file": "packages/ui-ir/tests/workflow-web.test.mjs",
+    "line": 199,
+    "assertionLine": 211,
+    "error": "Expected values to be strictly equal:\n\n'fail' !== 'pass'",
+    "durationMs": 90302.4184
+  },
+  "typecheck": {
+    "command": "npm run typecheck",
+    "exitCode": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "exitCode": 0
+  },
+  "diffCheck": {
+    "command": "git diff --check",
+    "exitCode": 0
+  },
+  "knownIntermittentRisk": "workflow-web afterStep; root cause unresolved; legacy runtime and test not changed; final failure preserved without rerunning to chase green",
+  "hostedRequests": 0,
+  "nativeRuntimeEvidence": "unavailable"
+}

@@ -1,0 +1,8 @@
+{
+  "tests": 23,
+  "pass": 0,
+  "fail": 23,
+  "rawBytes": 28365,
+  "rawSha256": "abba4a48f2886d87d883214573383b27830c76065a5b20b7bb90473babf17474",
+  "retention": "Initial raw RED output was displayed in the tool transcript. Its in-memory copy was lost on kernel inactivity reset before disk persistence. This file records counts and captured digest, not a reconstructed raw log."
+}

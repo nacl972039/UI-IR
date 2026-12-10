@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: Stage0: JSON credentials, model override and named environment fallback preserve precedence
+ok 1 - Stage0: JSON credentials, model override and named environment fallback preserve precedence
+  ---
+  duration_ms: 25.8041
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 1
+ok 2 - Stage0: invalid config fails closed: case 1
+  ---
+  duration_ms: 5.1376
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 2
+ok 3 - Stage0: invalid config fails closed: case 2
+  ---
+  duration_ms: 4.4631
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 3
+ok 4 - Stage0: invalid config fails closed: case 3
+  ---
+  duration_ms: 5.0998
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 4
+ok 5 - Stage0: invalid config fails closed: case 4
+  ---
+  duration_ms: 4.5838
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 5
+ok 6 - Stage0: invalid config fails closed: case 5
+  ---
+  duration_ms: 3.7158
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid config fails closed: case 6
+ok 7 - Stage0: invalid config fails closed: case 6
+  ---
+  duration_ms: 11.4217
+  type: 'test'
+  ...
+# Subtest: Stage0: missing config fails closed without leaking its filesystem path
+ok 8 - Stage0: missing config fails closed without leaking its filesystem path
+  ---
+  duration_ms: 1.3275
+  type: 'test'
+  ...
+# Subtest: Stage0: CLI flags parse without reading configuration or starting HTTP
+ok 9 - Stage0: CLI flags parse without reading configuration or starting HTTP
+  ---
+  duration_ms: 1.03
+  type: 'test'
+  ...
+# Subtest: Stage0: prompt slots use only safe context and no-attribution removes recursive diagnostic clues
+ok 10 - Stage0: prompt slots use only safe context and no-attribution removes recursive diagnostic clues
+  ---
+  duration_ms: 5.747
+  type: 'test'
+  ...
+# Subtest: Stage0: readable record identifiers never enter the blind prompt
+ok 11 - Stage0: readable record identifiers never enter the blind prompt
+  ---
+  duration_ms: 1.4892
+  type: 'test'
+  ...
+# Subtest: Stage0: read-only Harness proxy, authorization and routed telemetry work end to end
+ok 12 - Stage0: read-only Harness proxy, authorization and routed telemetry work end to end
+  ---
+  duration_ms: 60.6009
+  type: 'test'
+  ...
+# Subtest: Stage0: http is an audited malformed rejection, never an uncaught error
+ok 13 - Stage0: http is an audited malformed rejection, never an uncaught error
+  ---
+  duration_ms: 27.2915
+  type: 'test'
+  ...
+# Subtest: Stage0: timeout is an audited malformed rejection, never an uncaught error
+ok 14 - Stage0: timeout is an audited malformed rejection, never an uncaught error
+  ---
+  duration_ms: 45.4991
+  type: 'test'
+  ...
+# Subtest: Stage0: json is an audited malformed rejection, never an uncaught error
+ok 15 - Stage0: json is an audited malformed rejection, never an uncaught error
+  ---
+  duration_ms: 26.4865
+  type: 'test'
+  ...
+# Subtest: Stage0: object is an audited malformed rejection, never an uncaught error
+ok 16 - Stage0: object is an audited malformed rejection, never an uncaught error
+  ---
+  duration_ms: 32.7628
+  type: 'test'
+  ...
+# Subtest: Stage0: missing-content is an audited malformed rejection, never an uncaught error
+ok 17 - Stage0: missing-content is an audited malformed rejection, never an uncaught error
+  ---
+  duration_ms: 27.3443
+  type: 'test'
+  ...
+# Subtest: Stage0: key echo, URL credentials/query and raw HTTP responses are redacted everywhere
+ok 18 - Stage0: key echo, URL credentials/query and raw HTTP responses are redacted everywhere
+  ---
+  duration_ms: 25.4796
+  type: 'test'
+  ...
+# Subtest: Stage0: mock transport refuses non-loopback routes before fetching
+ok 19 - Stage0: mock transport refuses non-loopback routes before fetching
+  ---
+  duration_ms: 15.3697
+  type: 'test'
+  ...
+# Subtest: Stage0: routed model shares and missing token usage are derived, never fabricated
+ok 20 - Stage0: routed model shares and missing token usage are derived, never fabricated
+  ---
+  duration_ms: 2.7001
+  type: 'test'
+  ...
+# Subtest: Stage0: real Chromium + mock model repairs A1/I1/S1, independently replays, and blocks U1 without HTTP
+ok 21 - Stage0: real Chromium + mock model repairs A1/I1/S1, independently replays, and blocks U1 without HTTP
+  ---
+  duration_ms: 3332.2593
+  type: 'test'
+  ...
+# Subtest: Stage0: out-of-scope edits survive the client unchanged and L0 rejects without a candidate Oracle
+ok 22 - Stage0: out-of-scope edits survive the client unchanged and L0 rejects without a candidate Oracle
+  ---
+  duration_ms: 267.3127
+  type: 'test'
+  ...
+# Subtest: Stage0: mock preflight/smoke/formal execute fixed arms and derive independent-replay summaries
+ok 23 - Stage0: mock preflight/smoke/formal execute fixed arms and derive independent-replay summaries
+  ---
+  duration_ms: 17990.5567
+  type: 'test'
+  ...
+# Subtest: Stage0: blind evidence aliases are restored without correcting illegal operation fields
+ok 24 - Stage0: blind evidence aliases are restored without correcting illegal operation fields
+  ---
+  duration_ms: 15.6513
+  type: 'test'
+  ...
+# Subtest: Stage0: API Key echoes cannot escape through proposed rationales or experiment artifacts
+ok 25 - Stage0: API Key echoes cannot escape through proposed rationales or experiment artifacts
+  ---
+  duration_ms: 832.6262
+  type: 'test'
+  ...
+# Subtest: Stage0: Chromium preflight failure is unavailable, not a rejected Promise
+ok 26 - Stage0: Chromium preflight failure is unavailable, not a rejected Promise
+  ---
+  duration_ms: 14.4128
+  type: 'test'
+  ...
+# Subtest: Stage0: actual CLI uses mock config and creates a new isolated output directory
+ok 27 - Stage0: actual CLI uses mock config and creates a new isolated output directory
+  ---
+  duration_ms: 1145.9304
+  type: 'test'
+  ...
+# Subtest: Stage0: routing distribution comes from distinct server responses over HTTP
+ok 28 - Stage0: routing distribution comes from distinct server responses over HTTP
+  ---
+  duration_ms: 16.7772
+  type: 'test'
+  ...
+# Subtest: Stage0: even a secret-shaped invalid operation is transmitted unchanged to the Harness
+ok 29 - Stage0: even a secret-shaped invalid operation is transmitted unchanged to the Harness
+  ---
+  duration_ms: 15.284
+  type: 'test'
+  ...
+# Subtest: Stage0: rejection layers and wholly missing usage remain distinct
+ok 30 - Stage0: rejection layers and wholly missing usage remain distinct
+  ---
+  duration_ms: 0.4695
+  type: 'test'
+  ...
+# Subtest: Stage0: invalid CLI output fails before any mock HTTP request
+ok 31 - Stage0: invalid CLI output fails before any mock HTTP request
+  ---
+  duration_ms: 5.2047
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 24787.1999

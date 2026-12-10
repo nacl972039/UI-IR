@@ -1,0 +1,168 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir",
+  "name": "static-page-web-accessibility",
+  "sourceUiMdPath": "benchmarks/static-page/UI.md",
+  "primitives": [
+    "Screen",
+    "Container",
+    "Component",
+    "Token",
+    "Asset",
+    "Content",
+    "State",
+    "Event",
+    "Transition",
+    "Binding"
+  ],
+  "tokens": {},
+  "screen": {
+    "id": "root",
+    "kind": "Screen",
+    "legacyType": "List",
+    "layout": {
+      "flow": "column",
+      "gap": "lg"
+    },
+    "props": {
+      "gap": "lg"
+    },
+    "children": [
+      {
+        "id": "static-summary",
+        "kind": "Container",
+        "legacyType": "Card",
+        "containerKind": "Card",
+        "layout": {
+          "flow": "stack",
+          "gap": "md"
+        },
+        "props": {
+          "variant": "flat",
+          "radius": "card"
+        },
+        "children": [
+          {
+            "id": "static-title",
+            "kind": "Content",
+            "legacyType": "Text",
+            "contentKind": "text",
+            "text": "Static summary",
+            "typography": {
+              "size": "title",
+              "weight": "bold"
+            },
+            "props": {
+              "content": "Static summary",
+              "size": "title",
+              "weight": "bold"
+            },
+            "accessibility": {
+              "label": "Static summary"
+            }
+          },
+          {
+            "id": "static-description",
+            "kind": "Content",
+            "legacyType": "Text",
+            "contentKind": "text",
+            "text": "A deterministic page with tokens, content, and an asset.",
+            "typography": {
+              "size": "base",
+              "weight": "regular"
+            },
+            "props": {
+              "content": "A deterministic page with tokens, content, and an asset.",
+              "size": "base",
+              "weight": "regular"
+            },
+            "accessibility": {
+              "label": "A deterministic page with tokens, content, and an asset."
+            }
+          },
+          {
+            "id": "static-image",
+            "kind": "Asset",
+            "legacyType": "Image",
+            "assetKind": "image",
+            "source": "asset://static-summary",
+            "props": {
+              "src": "asset://static-summary",
+              "variant": "flat",
+              "radius": "card"
+            },
+            "accessibility": {
+              "label": "static-image"
+            }
+          }
+        ],
+        "accessibility": {
+          "label": "static-summary"
+        }
+      }
+    ],
+    "accessibility": {
+      "label": "root"
+    }
+  },
+  "intent": {
+    "goal": null,
+    "constraints": []
+  },
+  "assets": [
+    {
+      "id": "asset:static-image",
+      "kind": "Asset",
+      "assetKind": "image",
+      "source": "asset://static-summary",
+      "nodeId": "static-image"
+    }
+  ],
+  "states": [],
+  "events": [],
+  "transitions": [],
+  "bindings": [],
+  "provenance": {
+    "sourceTool": "ui-ir-standard-benchmark",
+    "sourceFormat": "ui-json",
+    "benchmark": "static-page",
+    "sourceId": "synthetic:web:static-page:accessibility:ablation:bindings",
+    "importedAt": "2026-09-19",
+    "researchVariant": "accessibility",
+    "ablationChannel": "bindings",
+    "baseCaseId": "static-page.web.accessibility",
+    "requestedAblationChannel": "bindings"
+  },
+  "lossBudget": {
+    "allowed": [],
+    "records": []
+  },
+  "capabilities": {
+    "compose": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "swiftui": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "flutter": [
+      "structure",
+      "tokens",
+      "assets",
+      "content"
+    ],
+    "web": [
+      "structure",
+      "tokens",
+      "assets",
+      "content",
+      "provenance"
+    ]
+  },
+  "extensions": {}
+}

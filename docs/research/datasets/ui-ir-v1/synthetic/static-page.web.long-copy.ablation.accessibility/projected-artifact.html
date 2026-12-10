@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UI-IR 导出</title>
+<style>
+  body { margin:0; background:#e0e4ea; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; display:flex; justify-content:center; padding:40px; }
+  .phone { width:390px; background:; border-radius:32px; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.15); }
+</style>
+  <script type="application/ui-ir+json" data-ui-ir-manifest="0.1">{"version":"0.1","kind":"ui-ir-trace-manifest","target":"web","document":{"version":"0.1","kind":"ui-ir","name":"static-page-web-long-copy","sourceUiMdPath":"benchmarks/static-page/UI.md","primitives":["Screen","Container","Component","Token","Asset","Content","State","Event","Transition","Binding"],"tokens":{},"screen":{"id":"root","kind":"Screen","legacyType":"List","layout":{"flow":"column","gap":"lg"},"props":{"gap":"lg"},"children":[{"id":"static-summary","kind":"Container","legacyType":"Card","containerKind":"Card","layout":{"flow":"stack","gap":"md"},"props":{"variant":"flat","radius":"card"},"children":[{"id":"static-title","kind":"Content","legacyType":"Text","contentKind":"text","text":"Static summary","typography":{"size":"title","weight":"bold"},"props":{"content":"Static summary This controlled research variant extends the copy for deterministic content stress.","size":"title","weight":"bold"}},{"id":"static-description","kind":"Content","legacyType":"Text","contentKind":"text","text":"A deterministic page with tokens, content, and an asset.","typography":{"size":"base","weight":"regular"},"props":{"content":"A deterministic page with tokens, content, and an asset.","size":"base","weight":"regular"}},{"id":"static-image","kind":"Asset","legacyType":"Image","assetKind":"image","source":"asset://static-summary","props":{"src":"asset://static-summary","variant":"flat","radius":"card"}}]}]},"intent":{"goal":null,"constraints":[]},"assets":[{"id":"asset:static-image","kind":"Asset","assetKind":"image","source":"asset://static-summary","nodeId":"static-image"}],"states":[],"events":[],"transitions":[],"bindings":[{"id":"binding:root:gap","kind":"Binding","nodeId":"root","target":"props.gap","source":"tokens.space.lg","mode":"token"},{"id":"binding:static-summary:radius","kind":"Binding","nodeId":"static-summary","target":"props.radius","source":"tokens.radius.card","mode":"token"},{"id":"binding:static-title:content","kind":"Binding","nodeId":"static-title","target":"content.text","source":"content:static-title","mode":"content"},{"id":"binding:static-description:content","kind":"Binding","nodeId":"static-description","target":"content.text","source":"content:static-description","mode":"content"},{"id":"binding:static-image:radius","kind":"Binding","nodeId":"static-image","target":"props.radius","source":"tokens.radius.card","mode":"token"},{"id":"binding:static-image:asset","kind":"Binding","nodeId":"static-image","target":"asset.source","source":"asset:static-image","mode":"asset"}],"provenance":{"sourceTool":"ui-ir-standard-benchmark","sourceFormat":"ui-json","benchmark":"static-page","sourceId":"synthetic:web:static-page:long-copy:ablation:accessibility","importedAt":"2026-09-19","researchVariant":"long-copy","baseCaseId":"static-page.web.long-copy","ablationChannel":"not-applicable","requestedAblationChannel":"accessibility"},"lossBudget":{"allowed":[],"records":[]},"capabilities":{"compose":["structure","tokens","assets","content"],"swiftui":["structure","tokens","assets","content"],"flutter":["structure","tokens","assets","content"],"web":["structure","tokens","assets","content","provenance"]},"extensions":{}}}</script>
+  <script type="application/ui-ir+json" data-ui-ir-runtime="workflow">{"version":"1","target":"web","supportedActions":["click","fill","select","focus","blur"],"behaviorChannels":["bindings"],"behaviorDigest":"{\"states\":[],\"events\":[],\"transitions\":[],\"bindings\":[{\"id\":\"binding:root:gap\",\"kind\":\"Binding\",\"nodeId\":\"root\",\"target\":\"props.gap\",\"source\":\"tokens.space.lg\",\"mode\":\"token\"},{\"id\":\"binding:static-summary:radius\",\"kind\":\"Binding\",\"nodeId\":\"static-summary\",\"target\":\"props.radius\",\"source\":\"tokens.radius.card\",\"mode\":\"token\"},{\"id\":\"binding:static-title:content\",\"kind\":\"Binding\",\"nodeId\":\"static-title\",\"target\":\"content.text\",\"source\":\"content:static-title\",\"mode\":\"content\"},{\"id\":\"binding:static-description:content\",\"kind\":\"Binding\",\"nodeId\":\"static-description\",\"target\":\"content.text\",\"source\":\"content:static-description\",\"mode\":\"content\"},{\"id\":\"binding:static-image:radius\",\"kind\":\"Binding\",\"nodeId\":\"static-image\",\"target\":\"props.radius\",\"source\":\"tokens.radius.card\",\"mode\":\"token\"},{\"id\":\"binding:static-image:asset\",\"kind\":\"Binding\",\"nodeId\":\"static-image\",\"target\":\"asset.source\",\"source\":\"asset:static-image\",\"mode\":\"asset\"}]}"}</script>
+  <script>(function() {
+    const __uiIrState = {}
+    const __uiIrEvents = []
+    const __uiIrTransitions = []
+    const __uiIrBindings = [{"id":"binding:root:gap","source":"tokens.space.lg","target":"props.gap","mode":"token","supported":false},{"id":"binding:static-summary:radius","source":"tokens.radius.card","target":"props.radius","mode":"token","supported":false},{"id":"binding:static-title:content","source":"content:static-title","target":"content.text","mode":"content","supported":false},{"id":"binding:static-description:content","source":"content:static-description","target":"content.text","mode":"content","supported":false},{"id":"binding:static-image:radius","source":"tokens.radius.card","target":"props.radius","mode":"token","supported":false},{"id":"binding:static-image:asset","source":"asset:static-image","target":"asset.source","mode":"asset","supported":false}]
+    const __uiIrLog = []
+    const __uiIrEventNodes = new Set([])
+
+    function __uiIrApplyBinding(sourceKey) {
+      const after = __uiIrState[sourceKey]
+      for (const binding of __uiIrBindings) {
+        if (!binding.supported) continue
+        const source = binding.source || ""
+        const target = binding.target || ""
+        const normalizedSource = source.startsWith("state:") ? source.slice("state:".length) : source
+        if (normalizedSource !== sourceKey) continue
+        const targetKey = target.startsWith("state:") ? target.slice("state:".length) : target
+        if (!Object.prototype.hasOwnProperty.call(__uiIrState, targetKey)) continue
+        __uiIrState[targetKey] = after
+      }
+    }
+
+    function __uiIrApplyTransition(eventId) {
+      const transition = __uiIrTransitions.find((item) => item.eventId === eventId)
+      if (!transition) return
+      if (transition.from) {
+        const currentState = Object.keys(__uiIrState).find((key) => __uiIrState[key] === true || __uiIrState[key] === "active")
+        if (!currentState || currentState !== transition.from) {
+          transition.status = "unresolved"
+          return
+        }
+      }
+      if (!transition.to) return
+      if (Object.prototype.hasOwnProperty.call(__uiIrState, transition.to)) {
+        __uiIrState[transition.to] = true
+        transition.status = "applied"
+      }
+    }
+
+    function __uiIrHandleEvent(nodeId, trigger) {
+      const event = __uiIrEvents.find((item) => item.nodeId === nodeId && (item.trigger === trigger || !trigger))
+      if (!event) return
+      const last = __uiIrLog[__uiIrLog.length - 1]
+      if (last && last.id === event.id && last.nodeId === nodeId && last.trigger === trigger && Date.now() - last.timestamp < 50) return
+      __uiIrLog.push({ id: event.id, nodeId, trigger: event.trigger, timestamp: Date.now() })
+      __uiIrApplyTransition(event.id)
+      Object.keys(__uiIrState).forEach((key) => __uiIrApplyBinding(key))
+    }
+
+    if (typeof document !== "undefined" && document.addEventListener) {
+      document.addEventListener("click", (event) => {
+        const node = event.target && event.target.closest && event.target.closest("[data-ui-ir-id]")
+        const nodeId = node ? node.getAttribute("data-ui-ir-id") : null
+        if (!nodeId || !__uiIrEventNodes.has(nodeId)) return
+        event.preventDefault()
+        event.stopPropagation()
+        __uiIrHandleEvent(nodeId, "tap")
+      }, true)
+    }
+
+    window.__UI_IR_RUNTIME__ = {
+      version: "1",
+      target: "web",
+      reset(initialState) {
+        const payload = initialState && typeof initialState === "object" ? initialState : {}
+        for (const key of Object.keys(__uiIrState)) {
+          if (Object.prototype.hasOwnProperty.call(payload, key)) __uiIrState[key] = payload[key]
+        }
+        __uiIrLog.length = 0
+      },
+      snapshot() {
+        return Object.fromEntries(Object.entries(__uiIrState).map(([key, value]) => [key, value === undefined ? null : value]))
+      },
+      events() {
+        return __uiIrLog.slice()
+      },
+      transitions() {
+        return __uiIrTransitions.slice()
+      },
+      bindings() {
+        return __uiIrBindings.slice()
+      }
+    }
+  })();</script>
+</head>
+<body>
+  <div class="phone">
+    <div class="list" data-ui-ir-id="root" data-ui-ir-kind="Screen" style="display:flex;flex-direction:column;gap:0px">
+      <div class="card" data-ui-ir-id="static-summary" data-ui-ir-kind="Container" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px ">
+        <div class="txt" data-ui-ir-id="static-title" data-ui-ir-kind="Content" style="font-size:26px;font-weight:700;color:">Static summary This controlled research variant extends the copy for deterministic content stress.</div>
+        <div class="txt" data-ui-ir-id="static-description" data-ui-ir-kind="Content" style="font-size:15px;font-weight:400;color:">A deterministic page with tokens, content, and an asset.</div>
+        <div class="image" data-ui-ir-id="static-image" data-ui-ir-kind="Asset" style="border-radius:0px;background:;box-shadow:3px 3px 8px , -3px -3px 8px "><img src="asset://static-summary"/></div>
+      </div>
+    </div>  </div>
+</body>
+</html>
