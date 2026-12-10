@@ -1,0 +1,293 @@
+{
+  "version": "1",
+  "target": "web",
+  "declarationVerdict": "pass",
+  "artifactVerdict": "fail",
+  "runtimeVerdict": {
+    "status": "fail",
+    "reason": "workflow observation failed",
+    "channels": {
+      "structure": "unavailable",
+      "content": "fail",
+      "assets": "unavailable",
+      "state": "unavailable",
+      "events": "unavailable",
+      "transitions": "unavailable",
+      "bindings": "unavailable"
+    },
+    "losses": []
+  },
+  "evidenceStatus": "invalid",
+  "channels": {
+    "structure": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen",
+            "id": "root"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"root\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"root\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[0]",
+            "id": "form-title"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-title\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"form-title\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[1]",
+            "id": "form-email"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-email\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"form-email\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[2]",
+            "id": "form-error"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-error\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"form-error\"",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "structure",
+          "source": {
+            "path": "screen.children[3]",
+            "id": "form-submit"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-submit\"]",
+            "kind": "css"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "data-ui-ir-id=\"form-submit\"",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    },
+    "content": {
+      "status": "lost",
+      "evidence": [
+        {
+          "channel": "content",
+          "source": {
+            "path": "screen.children[0]",
+            "id": "form-title"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-title\"]",
+            "kind": "css-text"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "lost"
+        },
+        {
+          "channel": "content",
+          "source": {
+            "path": "screen.children[2]",
+            "id": "form-error"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-error\"]",
+            "kind": "css-text"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "Email is invalid",
+            "runtime": null
+          },
+          "status": "retained"
+        },
+        {
+          "channel": "content",
+          "source": {
+            "path": "screen.children[3]",
+            "id": "form-submit"
+          },
+          "artifact": {
+            "locator": "[data-ui-ir-id=\"form-submit\"]",
+            "kind": "css-text"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "Submit",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    },
+    "state": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "channel": "state",
+          "source": {
+            "path": "document.state"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": null,
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "events": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "channel": "events",
+          "source": {
+            "path": "document.events"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": null,
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "transitions": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "channel": "transitions",
+          "source": {
+            "path": "document.transitions"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": null,
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "bindings": {
+      "status": "unknown",
+      "evidence": [
+        {
+          "channel": "bindings",
+          "source": {
+            "path": "document.bindings"
+          },
+          "artifact": {
+            "locator": "",
+            "kind": "document"
+          },
+          "evidence": {
+            "declaration": null,
+            "artifact": null,
+            "runtime": null
+          },
+          "status": "unknown"
+        }
+      ]
+    },
+    "provenance": {
+      "status": "retained",
+      "evidence": [
+        {
+          "channel": "provenance",
+          "source": {
+            "path": "document.provenance"
+          },
+          "artifact": {
+            "locator": "script[data-ui-ir-manifest=\"0.1\"]",
+            "kind": "manifest"
+          },
+          "evidence": {
+            "declaration": "capability-contract",
+            "artifact": "trace-manifest",
+            "runtime": null
+          },
+          "status": "retained"
+        }
+      ]
+    }
+  },
+  "losses": [
+    {
+      "path": "screen.children[0]",
+      "field": "content",
+      "reason": "content evidence is marked lost",
+      "fallback": "preserve the channel or declare an explicit loss budget",
+      "severity": "critical",
+      "allowed": false
+    },
+    {
+      "path": "runtime",
+      "field": "runtime",
+      "reason": "workflow observation failed",
+      "severity": "critical",
+      "allowed": false
+    }
+  ],
+  "criticalLossCount": 2,
+  "verdict": "fail"
+}

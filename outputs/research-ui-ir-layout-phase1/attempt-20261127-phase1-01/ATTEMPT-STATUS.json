@@ -1,0 +1,6 @@
+{
+  "status": "invalid-not-acceptance-evidence",
+  "reason": "Primary and native entries were copied from expected fixture declarations rather than executed by the pipeline. Excluded from final acceptance evidence.",
+  "supersededBy": "A fresh execution archive will be created after the real runner and independent review pass.",
+  "date": "2026-11-27"
+}

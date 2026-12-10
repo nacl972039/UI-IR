@@ -1,0 +1,1174 @@
+{
+  "schema": "uiir.layout.phase1.executed-results.v1",
+  "attemptId": "attempt-20261127-phase1-01",
+  "browserVersion": "Chromium 153.0.8010.0",
+  "primary": [
+    {
+      "caseId": "P1",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:ed745c16c20da7fe8328d1fe1f810eeadbb64a060126739e97121070014c62c4",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "probe",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P2",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:c13cf246a5c5b444392afa25e4e2068fb0325d1cf5578999b9ebe5de4b0520a3",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P3a",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:9d5a4019d4cbe0ea35f9993ec4ad7d18a709960c9d8d31c5e802367eaf9ca345",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P3b",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:96f4f47cb1ae994e4537a383c7238d0ab493ca126f3f267479ac2a3568e73c9b",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "probe",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P4",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:96188d7872fe4eb564600edd67d2795bbba8a4f67862e96981d1f2566d62e702",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P5",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:5cd77959f72e9360503612d57f0d41f66c136f123999f64dc3253b986191520b",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "probe",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P6",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:89f605bc93cb3021fad939f8ec0748ee6db0c7e34d1f482461342c9bda4c910e",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P7",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-400"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:e5de6ed316cfeeee66c02b3e890f2675f92c1205e1fa46aabca5361722821ff0",
+        "target": "web",
+        "environmentIds": [
+          "web-400"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P8",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:a0b98ce18233937cff282eb75115096270d847fb63920da4ce9d24bdbf3a0a95",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "P9",
+      "expected": "pass",
+      "actual": "pass",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "pass",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": true,
+        "fixtureMeasurementUsedForGroundedResolution": true,
+        "inputSha256": "sha256:b0269b95c58ca3589f7c858d7eca8c82bcf1cfb2de9a3a87ab280eb3d27069e8",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N1",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight",
+      "semantic": {
+        "preflight": "unsatisfiable",
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:33e6767412f2ac8ef73038d3bc262c70da7e7f5d4c42aa27511f768372eaa85b",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N2",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight",
+      "semantic": {
+        "preflight": "unsatisfiable",
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:93f32f5fce2e59ff9e21f2b82377b1906480c56ef0928a0df70a1b101fdcc5f0",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N3",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "preflight",
+      "semantic": {
+        "preflight": "underdetermined",
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:d7d39dcc8eab3341c652f901c6b3f01b563c13fce54c066f79e476eeb31dc9ae",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N4",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "grounded",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "underdetermined"
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": true,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:79971404bd07854b715341899e177ec20799e18d0fb40efc2fb0cb6e39004c26",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N5a",
+      "expected": "unsatisfiable",
+      "actual": "unsatisfiable",
+      "stage": "preflight",
+      "semantic": {
+        "preflight": "unsatisfiable",
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:e47ec2be800c58a288a8c822f6f3d60ecc8ddd7ca5ef58d7e4959e3ee6252a34",
+        "target": "web",
+        "environmentIds": [
+          "web-400"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N5b",
+      "expected": "underdetermined",
+      "actual": "underdetermined",
+      "stage": "preflight",
+      "semantic": {
+        "preflight": "underdetermined",
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:a64c9749c15cbdd0a205e343841605db9fa1c46f3bf1399779906f07154c7d8c",
+        "target": "web",
+        "environmentIds": [
+          "web-400"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N6",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "fail",
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:8cd30dc24e37a953788e4f0ec050ccb0ce215fd4b3fe6f1ee51f4847f3ba52ee",
+        "target": "swiftui",
+        "environmentIds": [
+          "swiftui-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N7a",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "fail",
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:88d9c36e8f2af66250e6a1578cc48f9c8163d9f953bb8bcbeb277f9dd8710fdf",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N7b",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "artifact",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "violated",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:4f516fd0a504bf4b2e069ab72384987c05c80a6fbd0964560943aca28a796684",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": "gap",
+        "lossBudget": {
+          "gap": 8
+        }
+      }
+    },
+    {
+      "caseId": "N7c",
+      "expected": "fail-closed",
+      "actual": "fail-closed",
+      "stage": "declaration",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "fail",
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:3bc364fb4e6a87e5963d823280887712c366f9269a9296082dffe03a8a67279e",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {
+          "gap": 7
+        }
+      }
+    },
+    {
+      "caseId": "N8",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "artifact",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "violated",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:273cb01313cc853db38e358c7b6678429d467405adb7f0395fdbc0b8febc3fe4",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": "marker",
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N9a",
+      "expected": "degraded-verified",
+      "actual": "degraded-verified",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "degraded-verified",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:ca75bd2ecbf0554e160ec54d45d0fe2b4c6797fd51e1c14e5513f118b31f70a9",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {
+          "gap": 10
+        }
+      }
+    },
+    {
+      "caseId": "N9b",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "violated",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0,
+        "injectedFault": {
+          "kind": "controlled-runtime-dom-drift",
+          "nodeId": "a",
+          "field": "size.inline",
+          "css": "flex:0 0 57px"
+        }
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:97c190a7524239f5305a8432f3ce67b4d0c6eb23b21815ba0798f8c6d4143ba9",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": "runtime-width",
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N9c",
+      "expected": "violated",
+      "actual": "violated",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "violated",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 1,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [
+          "web-320"
+        ],
+        "hostedCalls": 0,
+        "injectedFault": {
+          "kind": "controlled-runtime-dom-drift",
+          "nodeId": "a",
+          "field": "size.inline",
+          "css": "flex:0 0 57px"
+        }
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:592c6fca368d35016ac7383744b1c69d967ccfee646259dd0c649a747f44c7c5",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": "runtime-width",
+        "lossBudget": {
+          "gap": 10
+        }
+      }
+    },
+    {
+      "caseId": "N10a",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "stage": "grounded",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "inconclusive"
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": true,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:99e5d8c765ea20bd71af4c934356a3f5fd394213fd826aaf05cac12a0080fa46",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    },
+    {
+      "caseId": "N10b",
+      "expected": "inconclusive",
+      "actual": "inconclusive",
+      "stage": "runtime",
+      "semantic": {
+        "preflight": "static-pass",
+        "grounded": "resolved"
+      },
+      "declaration": "pass",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "evidence": {
+        "fixtureMeasurementProvided": false,
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:cbcb2f7f548531cf73cd2c38baea7a1c683a153d4f979e5a59b88652e97bb602",
+        "target": "web",
+        "environmentIds": [
+          "web-320"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      }
+    }
+  ],
+  "nativeSupplement": [
+    {
+      "caseId": "compose-linear",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-overlay",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-uniformgrid",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-box",
+      "target": "compose",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "compose-degraded",
+      "target": "compose",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-linear",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-overlay",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-uniformgrid",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-box",
+      "target": "swiftui",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "swiftui-degraded",
+      "target": "swiftui",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-linear",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-overlay",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-uniformgrid",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-box",
+      "target": "flutter",
+      "aggregate": "static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    },
+    {
+      "caseId": "flutter-degraded",
+      "target": "flutter",
+      "aggregate": "degraded-static-pass; runtime=unavailable",
+      "artifact": "pass",
+      "runtime": "unavailable",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 1,
+        "auditInvocations": 1,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      }
+    }
+  ],
+  "counts": {
+    "primary": 26,
+    "primaryMatchesExpected": 26,
+    "positivePrimary": 10,
+    "positivePrimaryPass": 10,
+    "negativePrimary": 16,
+    "negativeStageMatches": 16,
+    "nativeSupplement": 15,
+    "nativeArtifactPass": 15,
+    "nativeRuntimeUnavailable": 15
+  },
+  "fixtureDigests": {
+    "N1.json": "sha256:2319f91bd43c1a60aa6a9ef0e89b2b2ff9bd347c785c8c95dab9641faef5f190",
+    "N10a.json": "sha256:ebc9a086b13e268e7b7ea78754f2f7e1fc4e720440d8510e997da1c5f6abdfb8",
+    "N10b.json": "sha256:51fb394183dd471052364d563c03373a583387b4cec9a959f676a59624d368eb",
+    "N2.json": "sha256:832732029b370e03aacca9a0a7aa173f27040d231ec7da6f2c8a5c97bab04b13",
+    "N3.json": "sha256:c1dd88803be6dabb115a448e04c39d6cd430d363ad4c10b5a3b74b7b9db3bec0",
+    "N4.json": "sha256:8d222ad1a1fe950b019125fb776e4fd1bfdab4655f6243e29286b8a5a57cc4a2",
+    "N5a.json": "sha256:8d2a9df9df4977efa6e5bc1d0e068800a41ba32fb9bf05fa709fc9d9da7a311d",
+    "N5b.json": "sha256:87585e77f0844f378051df9c64bafd877c4839dca0e5572ebd81a3034f83a792",
+    "N6.json": "sha256:01ee98d3badca2db08ec3376731f169e27c7fe4a6fd145d88092908f00763656",
+    "N7a.json": "sha256:00ff1ec579c5696331e7d3be622c7742ab279eb132b5756e1e1294fdaa0e8c54",
+    "N7b.json": "sha256:eccba81ab2d66bae29ed32e061be5ea9061c8ef4cc91dd7464e9e85702b84a0e",
+    "N7c.json": "sha256:8bd4f4a8d77fe1feba743f82d33b4569568cd1ab2f766eb0f5483153da3e508b",
+    "N8.json": "sha256:9b8d0549128c938deeb007b0ba508148cb9ab06ef721549057426e6b5e0cdf85",
+    "N9a.json": "sha256:fa84192dc4e9b34745bb8d084d0b0f7e76b0cd9e106c468d013d35daa1c9f47b",
+    "N9b.json": "sha256:8d6b0542958e12374c50c10d50b61ba546e90085464b268c8a059303558779d1",
+    "N9c.json": "sha256:0709f0b2b735f64c8b0c6119387faa055bd0459423338f10c1bf80f0989a3637",
+    "P1.json": "sha256:2af343ba67b9defb06deedc1f943da2473175a433d30fd9d785d87c6ccd54921",
+    "P2.json": "sha256:f4e9d6318ee6e6668f674757e071b32f28c238540a07b26aad785b8915cdf06b",
+    "P3a.json": "sha256:9895925d32adec3dabefbfa1fc45fe7eb39f6257c0d1145a2f6fbc1039d1d54e",
+    "P3b.json": "sha256:75c1f4cdd7486f0947bcce82fb02a43f9f481fe919737db14b9c02bd367898c0",
+    "P4.json": "sha256:8f6fdaa66f7555d4bbb59b66620def477b792ff3b762bc088564e38a09aa5518",
+    "P5.json": "sha256:1a9a99c2fd17feec2acfb2f7d30aeaf6cd205bb4330b9d1098c3093fb55df88d",
+    "P6.json": "sha256:e53e74cafbe31df845693d2c1cfe7fc2248b3f0b2e9334a33e5e7842e7888940",
+    "P7.json": "sha256:35c757e130df1cdec89484c970ccb408de67c5803e7e7c8d2374109bae267622",
+    "P8.json": "sha256:c148eb3ba0c67756f10b9ed4cf581a7ee8e7a888c81bc1c8a6714c46c51ad440",
+    "P9.json": "sha256:64752e7a224ccaae269aff92f33fec9c3f9c634cb73bc6f3aa999d5715778897",
+    "native-supplement.json": "sha256:22306d1badf6892d1fd8d58336cf1e910f353ce0481c0cb53c920be28f448abc"
+  },
+  "hostedRequests": 0
+}

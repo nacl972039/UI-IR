@@ -1,0 +1,22 @@
+[
+  {
+    "endpoint": "models",
+    "status": 200,
+    "elapsedMs": 617
+  },
+  {
+    "endpoint": "chat/completions",
+    "status": 200,
+    "elapsedMs": 15250
+  },
+  {
+    "endpoint": "chat/completions",
+    "status": 200,
+    "elapsedMs": 24536
+  },
+  {
+    "endpoint": "chat/completions",
+    "status": 200,
+    "elapsedMs": 8783
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-r2-runtime-id-diagnostic-manifest",
+  "experimentId": "llm-uiir-r2-runtime-id-diagnostic-v0.1",
+  "createdAt": "2026-10-08T03:20:58.896Z",
+  "sourceExperimentPaths": [
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-c.json",
+    "D:\\workspece\\ui-paradigm\\outputs\\research-llm-harness-v0.2\\rtx4070-slots-content-a11y\\experiment-d.json"
+  ],
+  "caseIds": [
+    "interactive-form.web.baseline",
+    "interactive-form.web.accessibility"
+  ],
+  "caseCount": 2,
+  "modelCalls": 0,
+  "target": "web",
+  "browser": {
+    "headless": true
+  },
+  "locatorModes": [
+    "fixed-id",
+    "semantic-locator",
+    "renamed-id-semantic-locator"
+  ],
+  "fixedVariables": {
+    "uiIr": "accepted R1 UI-IR",
+    "browser": "existing Web workflow runner",
+    "actions": "benchmark workflow actions",
+    "assertions": "benchmark state/event/transition/binding assertions",
+    "screenRootRule": "screen.id === root"
+  },
+  "changedVariables": [
+    "runtime locator strategy",
+    "node ids plus node references in renamed control"
+  ],
+  "oldExperimentsReadOnly": true
+}

@@ -1,0 +1,541 @@
+{
+  "version": "1.0",
+  "kind": "ui-ir-evidence-run",
+  "caseId": "static-page.web.baseline.mutation.text",
+  "family": "static-page",
+  "target": "web",
+  "status": "fail",
+  "declarationVerdict": "pass",
+  "artifactVerdict": "fail",
+  "runtimeVerdict": {
+    "status": "fail",
+    "reason": "workflow observation failed",
+    "channels": {
+      "structure": "unavailable",
+      "content": "fail",
+      "assets": "unavailable",
+      "state": "unavailable",
+      "events": "unavailable",
+      "transitions": "unavailable",
+      "bindings": "unavailable"
+    },
+    "losses": [
+      {
+        "field": "runtimeErrors",
+        "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      },
+      {
+        "field": "runtimeResourceErrors",
+        "url": "asset://static-summary",
+        "message": "net::ERR_UNKNOWN_URL_SCHEME",
+        "severity": "warn",
+        "allowed": false
+      }
+    ]
+  },
+  "channels": {
+    "structure": "retained",
+    "content": "lost",
+    "assets": "retained",
+    "bindings": "unknown",
+    "provenance": "retained"
+  },
+  "losses": [
+    {
+      "path": "screen.children[0].children[0]",
+      "field": "content",
+      "reason": "content evidence is marked lost",
+      "fallback": "preserve the channel or declare an explicit loss budget",
+      "severity": "critical",
+      "allowed": false
+    },
+    {
+      "path": "runtime",
+      "field": "runtimeErrors",
+      "reason": "runtime verification failed",
+      "severity": "critical",
+      "allowed": false
+    },
+    {
+      "path": "runtime",
+      "field": "runtimeResourceErrors",
+      "reason": "runtime verification failed",
+      "severity": "critical",
+      "allowed": false
+    }
+  ],
+  "criticalLossCount": 3,
+  "evidence": {
+    "source": {
+      "digest": {
+        "algorithm": "fnv1a32",
+        "value": "fnv1a32-091fa780"
+      }
+    },
+    "artifact": {
+      "digest": {
+        "algorithm": "fnv1a32",
+        "value": "fnv1a32-19182b84"
+      }
+    },
+    "runtime": {
+      "status": "fail",
+      "reason": "workflow observation failed",
+      "channels": {
+        "structure": "unavailable",
+        "content": "fail",
+        "assets": "unavailable",
+        "state": "unavailable",
+        "events": "unavailable",
+        "transitions": "unavailable",
+        "bindings": "unavailable"
+      },
+      "mode": "browser-workflow",
+      "scope": "traceable-runtime",
+      "losses": [
+        {
+          "field": "runtimeErrors",
+          "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+          "severity": "warn",
+          "allowed": false
+        },
+        {
+          "field": "runtimeResourceErrors",
+          "url": "asset://static-summary",
+          "message": "net::ERR_UNKNOWN_URL_SCHEME",
+          "severity": "warn",
+          "allowed": false
+        }
+      ],
+      "evidence": {
+        "browserAvailable": true,
+        "runtimeHookAvailable": false,
+        "oracle": "external-observable",
+        "browserVersion": "153.0.8010.12",
+        "console": [
+          {
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "type": "error"
+          }
+        ],
+        "network": [
+          {
+            "url": "asset://static-summary",
+            "failure": "net::ERR_UNKNOWN_URL_SCHEME"
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "status": "fail",
+          "steps": [],
+          "assertions": [
+            {
+              "id": "content-visible",
+              "channel": "content",
+              "expected": "Static summary",
+              "actual": "__UI_IR_R3_1_MUTATED__",
+              "passed": false
+            }
+          ],
+          "losses": [
+            {
+              "assertion": "content-visible",
+              "channel": "content",
+              "expected": "Static summary",
+              "actual": "__UI_IR_R3_1_MUTATED__"
+            }
+          ]
+        }
+      ],
+      "screenshots": []
+    },
+    "workflow": {
+      "version": "1",
+      "target": "web",
+      "mode": "browser-workflow",
+      "scope": "traceable-runtime",
+      "status": "fail",
+      "channels": {
+        "structure": "unavailable",
+        "content": "fail",
+        "assets": "unavailable",
+        "state": "unavailable",
+        "events": "unavailable",
+        "transitions": "unavailable",
+        "bindings": "unavailable"
+      },
+      "scenarios": [
+        {
+          "status": "fail",
+          "steps": [],
+          "assertions": [
+            {
+              "id": "content-visible",
+              "channel": "content",
+              "expected": "Static summary",
+              "actual": "__UI_IR_R3_1_MUTATED__",
+              "passed": false
+            }
+          ],
+          "losses": [
+            {
+              "assertion": "content-visible",
+              "channel": "content",
+              "expected": "Static summary",
+              "actual": "__UI_IR_R3_1_MUTATED__"
+            }
+          ]
+        }
+      ],
+      "screenshots": [],
+      "losses": [
+        {
+          "field": "runtimeErrors",
+          "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+          "severity": "warn",
+          "allowed": false
+        },
+        {
+          "field": "runtimeResourceErrors",
+          "url": "asset://static-summary",
+          "message": "net::ERR_UNKNOWN_URL_SCHEME",
+          "severity": "warn",
+          "allowed": false
+        }
+      ],
+      "evidence": {
+        "browserAvailable": true,
+        "runtimeHookAvailable": false,
+        "oracle": "external-observable",
+        "browserVersion": "153.0.8010.12",
+        "console": [
+          {
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "type": "error"
+          }
+        ],
+        "network": [
+          {
+            "url": "asset://static-summary",
+            "failure": "net::ERR_UNKNOWN_URL_SCHEME"
+          }
+        ]
+      }
+    },
+    "visual": {
+      "version": "1.0",
+      "status": "unavailable",
+      "reason": "expected screenshot was not supplied",
+      "comparison": null,
+      "artifactRefs": {
+        "actual": null,
+        "reference": null,
+        "diff": null
+      }
+    },
+    "verification": {
+      "version": "1",
+      "target": "web",
+      "declarationVerdict": "pass",
+      "artifactVerdict": "fail",
+      "runtimeVerdict": {
+        "status": "fail",
+        "reason": "workflow observation failed",
+        "channels": {
+          "structure": "unavailable",
+          "content": "fail",
+          "assets": "unavailable",
+          "state": "unavailable",
+          "events": "unavailable",
+          "transitions": "unavailable",
+          "bindings": "unavailable"
+        },
+        "losses": [
+          {
+            "field": "runtimeErrors",
+            "message": "Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          },
+          {
+            "field": "runtimeResourceErrors",
+            "url": "asset://static-summary",
+            "message": "net::ERR_UNKNOWN_URL_SCHEME",
+            "severity": "warn",
+            "allowed": false
+          }
+        ]
+      },
+      "evidenceStatus": "invalid",
+      "channels": {
+        "structure": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen",
+                "id": "root"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"root\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"root\"",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0]",
+                "id": "static-summary"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-summary\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"static-summary\"",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0].children[0]",
+                "id": "static-title"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-title\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"static-title\"",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0].children[1]",
+                "id": "static-description"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-description\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"static-description\"",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "structure",
+              "source": {
+                "path": "screen.children[0].children[2]",
+                "id": "static-image"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-image\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "data-ui-ir-id=\"static-image\"",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        },
+        "content": {
+          "status": "lost",
+          "evidence": [
+            {
+              "channel": "content",
+              "source": {
+                "path": "screen.children[0].children[0]",
+                "id": "static-title"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-title\"]",
+                "kind": "css-text"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "lost"
+            },
+            {
+              "channel": "content",
+              "source": {
+                "path": "screen.children[0].children[1]",
+                "id": "static-description"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-description\"]",
+                "kind": "css-text"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "A deterministic page with tokens, content, and an asset.",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        },
+        "assets": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "assets",
+              "source": {
+                "path": "screen.children[0].children[2]",
+                "id": "static-image"
+              },
+              "artifact": {
+                "locator": "[data-ui-ir-id=\"static-image\"] img[src=\"asset://static-summary\"]",
+                "kind": "css"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "asset://static-summary",
+                "runtime": null
+              },
+              "status": "retained"
+            },
+            {
+              "channel": "assets",
+              "source": {
+                "path": "assets[0]",
+                "id": "asset:static-image"
+              },
+              "artifact": {
+                "locator": "asset[src=\"asset://static-summary\"]",
+                "kind": "asset-source"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "asset://static-summary",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        },
+        "bindings": {
+          "status": "unknown",
+          "evidence": [
+            {
+              "channel": "bindings",
+              "source": {
+                "path": "document.bindings"
+              },
+              "artifact": {
+                "locator": "",
+                "kind": "document"
+              },
+              "evidence": {
+                "declaration": null,
+                "artifact": null,
+                "runtime": null
+              },
+              "status": "unknown"
+            }
+          ]
+        },
+        "provenance": {
+          "status": "retained",
+          "evidence": [
+            {
+              "channel": "provenance",
+              "source": {
+                "path": "document.provenance"
+              },
+              "artifact": {
+                "locator": "script[data-ui-ir-manifest=\"0.1\"]",
+                "kind": "manifest"
+              },
+              "evidence": {
+                "declaration": "capability-contract",
+                "artifact": "trace-manifest",
+                "runtime": null
+              },
+              "status": "retained"
+            }
+          ]
+        }
+      },
+      "losses": [
+        {
+          "path": "screen.children[0].children[0]",
+          "field": "content",
+          "reason": "content evidence is marked lost",
+          "fallback": "preserve the channel or declare an explicit loss budget",
+          "severity": "critical",
+          "allowed": false
+        },
+        {
+          "path": "runtime",
+          "field": "runtimeErrors",
+          "reason": "runtime verification failed",
+          "severity": "critical",
+          "allowed": false
+        },
+        {
+          "path": "runtime",
+          "field": "runtimeResourceErrors",
+          "reason": "runtime verification failed",
+          "severity": "critical",
+          "allowed": false
+        }
+      ],
+      "criticalLossCount": 3,
+      "verdict": "fail"
+    },
+    "environment": {
+      "browser": "chromium",
+      "browserVersion": "153.0.8010.12",
+      "nodeVersion": "v22.23.2",
+      "os": "win32",
+      "arch": "x64",
+      "network": "offline",
+      "resources": "offline",
+      "animations": "disabled",
+      "fontFamily": null,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 1,
+      "screenshotWait": "load"
+    }
+  },
+  "metrics": {
+    "compileSuccess": "unavailable",
+    "renderSuccess": "pass",
+    "channelRetentionRate": 0.6,
+    "behaviorScenarioPassRate": 0,
+    "visualStatus": "unavailable",
+    "visualPixelDiffRate": null,
+    "accessibility": "unavailable",
+    "criticalLossCount": 3,
+    "provenanceIntegrity": "fail"
+  }
+}

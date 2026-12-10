@@ -1,0 +1,62 @@
+{
+  "row": {
+    "caseId": "C-L2a-mechanism",
+    "l0": {
+      "ok": true
+    },
+    "beforeStage": "runtime",
+    "afterStage": "runtime",
+    "rule": "p_c-loss",
+    "lost": [
+      "[\"web-320\",\"a\",\"size-policy\",\"size.inline\"]",
+      "[\"web-320\",\"b\",\"ordered\",\"position.inline\"]",
+      "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+      "[\"web-320\",\"b\",\"size-policy\",\"size.inline\"]",
+      "[\"web-400\",\"a\",\"size-policy\",\"size.inline\"]",
+      "[\"web-400\",\"b\",\"ordered\",\"position.inline\"]",
+      "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+      "[\"web-400\",\"b\",\"size-policy\",\"size.inline\"]",
+      "[\"web-800\",\"a\",\"size-policy\",\"size.inline\"]",
+      "[\"web-800\",\"b\",\"ordered\",\"position.inline\"]",
+      "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+      "[\"web-800\",\"b\",\"size-policy\",\"size.inline\"]"
+    ],
+    "repaired": [
+      "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]",
+      "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]",
+      "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]"
+    ],
+    "scopeNodes": [
+      "root"
+    ],
+    "piOutBefore": [],
+    "initialOracle": 1,
+    "candidateOracle": 1,
+    "initialFingerprint": "sha256:9adea3197ff88dc10feea1988cd7817b33070380c3ab9c252a395d9c8b6afd7a",
+    "finalFingerprint": "sha256:9adea3197ff88dc10feea1988cd7817b33070380c3ab9c252a395d9c8b6afd7a",
+    "stopReason": "no-admissible-proposal",
+    "g2Oracle": 2,
+    "artifactBefore": "pass",
+    "artifactAfter": "pass",
+    "runtimeBefore": "violated",
+    "runtimeAfter": "violated",
+    "regressed": [
+      "[\"web-320\",\"b\",\"ordered\",\"position.inline\",null]",
+      "[\"web-320\",\"a\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-320\",\"b\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]",
+      "[\"web-400\",\"b\",\"ordered\",\"position.inline\",null]",
+      "[\"web-400\",\"a\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-400\",\"b\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]",
+      "[\"web-800\",\"b\",\"ordered\",\"position.inline\",null]",
+      "[\"web-800\",\"a\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-800\",\"b\",\"size-policy\",\"size.inline\",null]",
+      "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]"
+    ],
+    "crossViewport": false,
+    "mode": "non-cross-viewport-mechanism-control",
+    "limitation": "same min-repair/max-regression in all three viewports; not a whole-viewport pass/fail swap"
+  },
+  "execution": null
+}

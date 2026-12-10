@@ -1,0 +1,108 @@
+{
+  "version": "1.1",
+  "kind": "ui-ir-independent-reference-registry",
+  "oraclePolicy": "References are manually authored HTML rendered by a standalone browser script; the UI-IR projector is not used to create them.",
+  "references": [
+    {
+      "caseId": "static-page.web.independent",
+      "family": "static-page",
+      "target": "web",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/independent/static-page.html",
+      "screenshotPath": "docs/research/datasets/ui-ir-v1/independent/static-page.png",
+      "referenceSource": "manual-html",
+      "oracleMethod": "standalone-chromium-render-and-manual-semantic-review",
+      "generatorVersion": "manual-html-v1",
+      "screenshotDigest": "fnv1a32-9ac3515c",
+      "expectedSemanticObservations": {
+        "ids": [
+          "root",
+          "title",
+          "body",
+          "hero"
+        ],
+        "roles": {
+          "title": "heading",
+          "hero": "img"
+        }
+      },
+      "provenance": {
+        "sourceTool": "manual-reference-authoring",
+        "sourceId": "manual:web:static-page:v1",
+        "importedAt": "2026-09-19"
+      },
+      "license": {
+        "status": "internal-authorized"
+      },
+      "privacyStatus": "redacted"
+    },
+    {
+      "caseId": "reusable-card.web.independent",
+      "family": "reusable-card",
+      "target": "web",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/independent/reusable-card.html",
+      "screenshotPath": "docs/research/datasets/ui-ir-v1/independent/reusable-card.png",
+      "referenceSource": "manual-html",
+      "oracleMethod": "standalone-chromium-render-and-manual-semantic-review",
+      "generatorVersion": "manual-html-v1",
+      "screenshotDigest": "fnv1a32-0f506f62",
+      "expectedSemanticObservations": {
+        "ids": [
+          "card",
+          "leading",
+          "title",
+          "description",
+          "action"
+        ],
+        "roles": {
+          "action": "button"
+        }
+      },
+      "provenance": {
+        "sourceTool": "manual-reference-authoring",
+        "sourceId": "manual:web:reusable-card:v1",
+        "importedAt": "2026-09-19"
+      },
+      "license": {
+        "status": "internal-authorized"
+      },
+      "privacyStatus": "redacted"
+    },
+    {
+      "caseId": "interactive-form.web.independent",
+      "family": "interactive-form",
+      "target": "web",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/independent/interactive-form.html",
+      "screenshotPath": "docs/research/datasets/ui-ir-v1/independent/interactive-form.png",
+      "referenceSource": "manual-html",
+      "oracleMethod": "standalone-chromium-render-and-external-observable-workflow",
+      "generatorVersion": "manual-html-v1",
+      "screenshotDigest": "fnv1a32-17e722b1",
+      "expectedSemanticObservations": {
+        "ids": [
+          "form",
+          "email",
+          "submit",
+          "status"
+        ],
+        "roles": {
+          "submit": "button",
+          "status": "status"
+        },
+        "actions": {
+          "submit": [
+            "click"
+          ]
+        }
+      },
+      "provenance": {
+        "sourceTool": "manual-reference-authoring",
+        "sourceId": "manual:web:interactive-form:v1",
+        "importedAt": "2026-09-19"
+      },
+      "license": {
+        "status": "internal-authorized"
+      },
+      "privacyStatus": "redacted"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "row": {
+    "caseId": "C-L2a",
+    "availability": "unavailable",
+    "reason": "phase1-frozen-viewport-invariant",
+    "crossViewport": true,
+    "crossViewportPassed": false,
+    "initialOracle": 0,
+    "candidateOracle": 0,
+    "proposerCalls": 0
+  },
+  "execution": null
+}

@@ -1,0 +1,23 @@
+{
+  "sample": {
+    "caseId": "U10",
+    "baseId": "P2",
+    "requiredClass": "semantic-engine-divergence"
+  },
+  "row": {
+    "caseId": "U10",
+    "mode": "classification-replay-only",
+    "source": "/C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/outputs/research-ui-ir-layout-phase1/attempt-20261127-phase1-05/cases/P2.json",
+    "availability": "unavailable",
+    "reason": "pre-revision-structured-result-missing",
+    "requiredClass": "semantic-engine-divergence",
+    "repairClass": null,
+    "initialStage": "unavailable",
+    "progressOutcome": "no-improvement",
+    "stopReason": "non-patchable:evidence-unavailable",
+    "rounds": 0,
+    "oracleRuns": 0,
+    "proposerCalls": 0
+  },
+  "execution": null
+}

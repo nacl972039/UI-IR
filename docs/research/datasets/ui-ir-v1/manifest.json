@@ -1,0 +1,2955 @@
+{
+  "version": "1.0",
+  "protocolVersion": "1.0",
+  "kind": "ui-ir-dataset-manifest",
+  "name": "ui-ir-web-research-v1",
+  "generatedAt": "2026-09-19",
+  "cases": [
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "independentReferencePath": "docs/research/datasets/ui-ir-v1/independent/static-page.html",
+      "referenceProvenance": { "sourceId": "manual:web:static-page:v1", "oracleMethod": "standalone-chromium-render-and-manual-semantic-review" },
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "independentReferencePath": "docs/research/datasets/ui-ir-v1/independent/reusable-card.html",
+      "referenceProvenance": { "sourceId": "manual:web:reusable-card:v1", "oracleMethod": "standalone-chromium-render-and-manual-semantic-review" },
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "independentReferencePath": "docs/research/datasets/ui-ir-v1/independent/interactive-form.html",
+      "referenceProvenance": { "sourceId": "manual:web:interactive-form:v1", "oracleMethod": "standalone-chromium-render-and-external-observable-workflow" },
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.slots",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "static-page.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.state",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "static-page.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.events",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "static-page.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.transitions",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "static-page.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.bindings",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "bindings",
+        "baseCaseId": "static-page.web.baseline",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.baseline.ablation.accessibility",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:baseline:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "static-page.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.slots",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "static-page.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.state",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "static-page.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.events",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "static-page.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.transitions",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "static-page.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.bindings",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "bindings",
+        "baseCaseId": "static-page.web.long-copy",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.long-copy.ablation.accessibility",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:long-copy:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "static-page.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.slots",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "static-page.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.state",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "static-page.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.events",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "static-page.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.transitions",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "static-page.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.bindings",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "bindings",
+        "baseCaseId": "static-page.web.asset-density",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.asset-density.ablation.accessibility",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:asset-density:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "static-page.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.slots",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "static-page.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.state",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "static-page.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.events",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "static-page.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.transitions",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "static-page.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.bindings",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "bindings",
+        "baseCaseId": "static-page.web.accessibility",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "static-page.web.accessibility.ablation.accessibility",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/static-page.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "static-page",
+        "sourceId": "synthetic:web:static-page:accessibility:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "accessibility",
+        "baseCaseId": "static-page.web.accessibility",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.slots",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "slots",
+        "baseCaseId": "reusable-card.web.baseline",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.state",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "reusable-card.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.events",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "reusable-card.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.transitions",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "reusable-card.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.bindings",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "bindings",
+        "baseCaseId": "reusable-card.web.baseline",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.baseline.ablation.accessibility",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:baseline:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "reusable-card.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.slots",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "slots",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.state",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.events",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.transitions",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.bindings",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "bindings",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.long-copy.ablation.accessibility",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:long-copy:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "reusable-card.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.slots",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "slots",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.state",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.events",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.transitions",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.bindings",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "bindings",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.asset-density.ablation.accessibility",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:asset-density:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "reusable-card.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.slots",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "slots",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.state",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.events",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.transitions",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.bindings",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "bindings",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "reusable-card.web.accessibility.ablation.accessibility",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/reusable-card.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "slots",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "reusable-card",
+        "sourceId": "synthetic:web:reusable-card:accessibility:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "accessibility",
+        "baseCaseId": "reusable-card.web.accessibility",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.slots",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "interactive-form.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.state",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "state",
+        "baseCaseId": "interactive-form.web.baseline",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.events",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "events",
+        "baseCaseId": "interactive-form.web.baseline",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.transitions",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "transitions",
+        "baseCaseId": "interactive-form.web.baseline",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.bindings",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "ablationChannel": "bindings",
+        "baseCaseId": "interactive-form.web.baseline",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.baseline.ablation.accessibility",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.baseline/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:baseline:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "baseline",
+        "baseCaseId": "interactive-form.web.baseline",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.slots",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.state",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "state",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.events",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "events",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.transitions",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "transitions",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.bindings",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "ablationChannel": "bindings",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.long-copy.ablation.accessibility",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.long-copy/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:long-copy:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "long-copy",
+        "baseCaseId": "interactive-form.web.long-copy",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.slots",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.state",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "state",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.events",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "events",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.transitions",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "events",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "transitions",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.bindings",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "events",
+        "transitions"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "ablationChannel": "bindings",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.asset-density.ablation.accessibility",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.asset-density/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "assets",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:asset-density:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "asset-density",
+        "baseCaseId": "interactive-form.web.asset-density",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.slots",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.slots/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.slots/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:slots",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "ablationChannel": "not-applicable",
+        "requestedAblationChannel": "slots"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.state",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.state/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.state/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "events",
+        "transitions",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:state",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "state",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "requestedAblationChannel": "state"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.events",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.events/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.events/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "transitions",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:events",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "events",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "requestedAblationChannel": "events"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.transitions",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.transitions/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.transitions/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "bindings",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:transitions",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "transitions",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "requestedAblationChannel": "transitions"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.bindings",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.bindings/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.bindings/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "accessibility"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:bindings",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "bindings",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "requestedAblationChannel": "bindings"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "interactive-form.web.accessibility.ablation.accessibility",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.accessibility/source-ui-ir.json",
+      "expectedArtifactPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility.ablation.accessibility/projected-artifact.html",
+      "expectedWorkflowPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/workflow.json",
+      "expectedScreenshotPath": "docs/research/datasets/ui-ir-v1/synthetic/interactive-form.web.accessibility/reference.png",
+      "activeChannels": [
+        "structure",
+        "content",
+        "state",
+        "events",
+        "transitions",
+        "bindings"
+      ],
+      "provenance": {
+        "sourceTool": "ui-ir-standard-benchmark",
+        "sourceFormat": "ui-json",
+        "benchmark": "interactive-form",
+        "sourceId": "synthetic:web:interactive-form:accessibility:ablation:accessibility",
+        "importedAt": "2026-09-19",
+        "researchVariant": "accessibility",
+        "ablationChannel": "accessibility",
+        "baseCaseId": "interactive-form.web.accessibility",
+        "requestedAblationChannel": "accessibility"
+      },
+      "license": {
+        "status": "internal-synthetic"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "eligible"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.01",
+      "family": "static-page",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-01/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-01",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.02",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "development",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-02/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-02",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.03",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-03/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-03",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.04",
+      "family": "static-page",
+      "target": "web",
+      "split": "regression",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-04/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-04",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.05",
+      "family": "reusable-card",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-05/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-05",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    },
+    {
+      "datasetVersion": "1.0",
+      "caseId": "stitch.blocked.06",
+      "family": "interactive-form",
+      "target": "web",
+      "split": "held-out",
+      "sourcePath": "docs/research/datasets/ui-ir-v1/stitch/blocked-06/source-ui-ir.json",
+      "expectedArtifactPath": null,
+      "expectedWorkflowPath": null,
+      "expectedScreenshotPath": null,
+      "activeChannels": [],
+      "provenance": {
+        "sourceTool": "stitch",
+        "sourceId": "stitch-pending-06",
+        "importedAt": "2026-09-19",
+        "authorizationStatus": "pending",
+        "privacyReviewStatus": "pending"
+      },
+      "license": {
+        "status": "pending-authorization"
+      },
+      "privacyStatus": "redacted",
+      "eligibilityStatus": "blocked"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "stitch",
+  "name": "stitch-realistic",
+  "rootId": "screen",
+  "tokens": {"color": {"bg": {"$value": "#fff"}}},
+  "nodes": {
+    "screen": {"id":"screen","type":"List","children":["card"],"responsive":{"sm":{"columns":1}},"accessibility":{"label":"Shop"}},
+    "card": {"id":"card","type":"Card","children":["title"],"slots":{"leading":["title"]},"interaction":{"onPress":{"action":"navigate"}}},
+    "title": {"id":"title","type":"Text","props":{"content":"Shop"},"extensions":{"vendor":"stitch"}}
+  },
+  "vendorExtension": {"revision": 3}
+}

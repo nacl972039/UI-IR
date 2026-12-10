@@ -1,0 +1,1259 @@
+{
+  "sample": {
+    "caseId": "U4",
+    "baseId": "N5b",
+    "requiredClass": "critical-unknown"
+  },
+  "row": {
+    "caseId": "U4",
+    "initialStage": "preflight",
+    "progressOutcome": "no-improvement",
+    "stopReason": "non-patchable:critical-unknown",
+    "rounds": 0,
+    "oracleRuns": 1,
+    "proposerCalls": 0,
+    "repairClass": "critical-unknown",
+    "attributionDigest": "sha256:9b674f2daedfbd8504ae9d4e93c8098f3ca1fb46b0821e7852701f76ec97bc51",
+    "integrity": null,
+    "measurementMode": "live-frozen-pipeline",
+    "mode": "loop",
+    "binding": "uncertified"
+  },
+  "execution": {
+    "fixture": {
+      "schema": "uiir.layout.phase1.case.v1",
+      "caseId": "N5b",
+      "id": "N5b",
+      "expected": {
+        "status": "underdetermined",
+        "aggregate": "underdetermined",
+        "stage": "preflight"
+      },
+      "input": {
+        "view": {
+          "environments": [
+            {
+              "id": "web-400",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 400,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            }
+          ],
+          "candidates": [
+            {
+              "candidateId": "candidate-a",
+              "nodes": [
+                {
+                  "nodeId": "root",
+                  "primitive": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "Linear",
+                      "axis": "inline",
+                      "alignment": "start"
+                    }
+                  },
+                  "children": [
+                    "a"
+                  ],
+                  "size": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 100
+                      }
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 40
+                      }
+                    }
+                  },
+                  "overflow": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": "visible"
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": "visible"
+                    }
+                  },
+                  "padding": {
+                    "state": "explicit",
+                    "value": {
+                      "inline": 0,
+                      "block": 0
+                    }
+                  },
+                  "gap": {
+                    "state": "explicit",
+                    "value": 0
+                  }
+                },
+                {
+                  "nodeId": "a",
+                  "parentId": "root",
+                  "primitive": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "Leaf"
+                    }
+                  },
+                  "children": [],
+                  "size": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 20
+                      }
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 20
+                      }
+                    }
+                  }
+                }
+              ],
+              "constraints": [],
+              "responsive": {
+                "variants": [
+                  {
+                    "id": "a",
+                    "minInlineLu": 0,
+                    "maxInlineLu": 300
+                  },
+                  {
+                    "id": "b",
+                    "minInlineLu": 500,
+                    "maxInlineLu": 800
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "target": "web",
+        "capability": "supported",
+        "lossBudget": {},
+        "fault": null,
+        "omitRuntime": false,
+        "queries": [],
+        "measurementPacks": [
+          {
+            "version": "uiir.layout.measurements.v1",
+            "kind": "leaf-measurements",
+            "environment": {
+              "id": "web-400",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 400,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            },
+            "source": {
+              "kind": "fixture",
+              "id": "N5b",
+              "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+            },
+            "samples": []
+          }
+        ]
+      },
+      "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+      "environment": {
+        "id": "web-400",
+        "target": "web",
+        "adapterVersion": "layout-phase1-v1",
+        "targetUnit": "css-px",
+        "viewportLu": {
+          "inline": 400,
+          "block": 200
+        },
+        "pixelsPerLu": 1,
+        "dpr": 1,
+        "scaleSource": "logical-identity",
+        "typographyProfile": {
+          "id": "mono",
+          "digest": "sha256:mono-system",
+          "locale": "en-US",
+          "textScaleDigest": "sha256:identity"
+        },
+        "scope": "E:N5b"
+      },
+      "measurement": {
+        "origin": "fixture"
+      },
+      "adapter": {
+        "version": "restricted-layout-v1"
+      },
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "traceMapping": [
+        {
+          "nodeId": "root",
+          "parentId": null,
+          "obligations": [
+            "size-policy",
+            "size-policy",
+            "ordered",
+            "gap",
+            "alignment",
+            "overflow",
+            "containment",
+            "overflow",
+            "containment"
+          ]
+        },
+        {
+          "nodeId": "a",
+          "parentId": "root",
+          "obligations": [
+            "size-policy",
+            "size-policy"
+          ]
+        }
+      ]
+    },
+    "frozen": {
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "N5b",
+            "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+          },
+          "samples": []
+        }
+      ],
+      "environments": [
+        {
+          "id": "web-400",
+          "target": "web",
+          "adapterVersion": "layout-phase1-v1",
+          "targetUnit": "css-px",
+          "viewportLu": {
+            "inline": 400,
+            "block": 200
+          },
+          "pixelsPerLu": 1,
+          "dpr": 1,
+          "scaleSource": "logical-identity",
+          "typographyProfile": {
+            "id": "mono",
+            "digest": "sha256:mono-system",
+            "locale": "en-US",
+            "textScaleDigest": "sha256:identity"
+          }
+        }
+      ],
+      "toleranceProfile": {
+        "id": "independent-phase1-calibration-v1",
+        "maxToleranceLuByRelation": {
+          "size-policy": 0.5,
+          "size-bounds": 0.5,
+          "ordered": 0.5,
+          "gap": 0.5,
+          "alignment": 0.5,
+          "anchor": 0.5,
+          "layer-order": 0.5,
+          "track-equality": 0.5,
+          "cell-assignment": 0.5,
+          "grid-row-sizing": 0.5,
+          "containment": 3,
+          "overflow": 3,
+          "scroll-viewport": 3,
+          "content-extent": 3,
+          "responsive-selection": 0.5,
+          "aspect-ratio": 0.5,
+          "overlap": 0.5
+        }
+      },
+      "capability": "supported",
+      "lossBudget": {},
+      "expected": {
+        "status": "underdetermined",
+        "aggregate": "underdetermined",
+        "stage": "preflight"
+      },
+      "adapters": []
+    },
+    "initialState": {
+      "X": {
+        "environments": [
+          {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          }
+        ],
+        "candidates": [
+          {
+            "candidateId": "candidate-a",
+            "nodes": [
+              {
+                "nodeId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Linear",
+                    "axis": "inline",
+                    "alignment": "start"
+                  }
+                },
+                "children": [
+                  "a"
+                ],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 100
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 40
+                    }
+                  }
+                },
+                "overflow": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": "visible"
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": "visible"
+                  }
+                },
+                "padding": {
+                  "state": "explicit",
+                  "value": {
+                    "inline": 0,
+                    "block": 0
+                  }
+                },
+                "gap": {
+                  "state": "explicit",
+                  "value": 0
+                }
+              },
+              {
+                "nodeId": "a",
+                "parentId": "root",
+                "primitive": {
+                  "state": "explicit",
+                  "value": {
+                    "kind": "Leaf"
+                  }
+                },
+                "children": [],
+                "size": {
+                  "inline": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  },
+                  "block": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "fixed",
+                      "valueLu": 20
+                    }
+                  }
+                }
+              }
+            ],
+            "constraints": [],
+            "responsive": {
+              "variants": [
+                {
+                  "id": "a",
+                  "minInlineLu": 0,
+                  "maxInlineLu": 300
+                },
+                {
+                  "id": "b",
+                  "minInlineLu": 500,
+                  "maxInlineLu": 800
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "M": {
+        "candidate-a/root/primitive.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "primitive"
+          }
+        },
+        "candidate-a/root/primitive.value.axis": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "primitive"
+          }
+        },
+        "candidate-a/root/primitive.value.alignment": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "primitive"
+          }
+        },
+        "candidate-a/root/size.inline.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.inline"
+          }
+        },
+        "candidate-a/root/size.inline.value.valueLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.inline"
+          }
+        },
+        "candidate-a/root/size.block.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.block"
+          }
+        },
+        "candidate-a/root/size.block.value.valueLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.block"
+          }
+        },
+        "candidate-a/root/gap": {
+          "status": "explicit",
+          "provenance": {
+            "source": "phase1-state",
+            "wrapper": "gap"
+          }
+        },
+        "candidate-a/root/padding.value.inline": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "padding"
+          }
+        },
+        "candidate-a/root/padding.value.block": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "padding"
+          }
+        },
+        "candidate-a/root/overflow.inline": {
+          "status": "explicit",
+          "provenance": {
+            "source": "phase1-state",
+            "wrapper": "overflow.inline"
+          }
+        },
+        "candidate-a/root/overflow.block": {
+          "status": "explicit",
+          "provenance": {
+            "source": "phase1-state",
+            "wrapper": "overflow.block"
+          }
+        },
+        "candidate-a/a/primitive.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "primitive"
+          }
+        },
+        "candidate-a/a/size.inline.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.inline"
+          }
+        },
+        "candidate-a/a/size.inline.value.valueLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.inline"
+          }
+        },
+        "candidate-a/a/size.block.value.kind": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.block"
+          }
+        },
+        "candidate-a/a/size.block.value.valueLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "inherited",
+            "wrapper": "size.block"
+          }
+        },
+        "candidate-a/@responsive.variants[a].minInlineLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "default-explicit"
+          }
+        },
+        "candidate-a/@responsive.variants[a].maxInlineLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "default-explicit"
+          }
+        },
+        "candidate-a/@responsive.variants[b].minInlineLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "default-explicit"
+          }
+        },
+        "candidate-a/@responsive.variants[b].maxInlineLu": {
+          "status": "explicit",
+          "provenance": {
+            "source": "default-explicit"
+          }
+        }
+      },
+      "A": null
+    },
+    "observed": {
+      "semantic": {
+        "preflight": {
+          "status": "underdetermined",
+          "survivingCandidateIds": [],
+          "prunedCandidates": [],
+          "candidateResults": [
+            {
+              "candidateId": "candidate-a",
+              "status": "underdetermined",
+              "issues": [
+                {
+                  "code": "responsive-gap",
+                  "candidateId": "candidate-a",
+                  "nodeId": null,
+                  "detail": "web-400"
+                }
+              ]
+            }
+          ],
+          "issues": [
+            {
+              "code": "responsive-gap",
+              "candidateId": "candidate-a",
+              "nodeId": null,
+              "detail": "web-400"
+            }
+          ]
+        },
+        "grounded": null
+      },
+      "declaration": null,
+      "artifact": null,
+      "runtime": {
+        "status": "unavailable",
+        "reason": "pipeline-stopped-before-runtime"
+      },
+      "degradation": {
+        "status": "not-applicable",
+        "losses": []
+      },
+      "evidence": {
+        "fixtureMeasurementUsedForGroundedResolution": false,
+        "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+        "target": "web",
+        "environmentIds": [
+          "web-400"
+        ],
+        "measurementOrigin": "fixture",
+        "fault": null,
+        "lossBudget": {}
+      },
+      "aggregate": "underdetermined",
+      "caseId": "N5b",
+      "stage": "preflight",
+      "execution": {
+        "pipelineInvocations": 1,
+        "runtimeInvocations": 0,
+        "loweringInvocations": 0,
+        "auditInvocations": 0,
+        "environmentInvocations": [],
+        "hostedCalls": 0
+      },
+      "lowering": null,
+      "measurementPacks": [
+        {
+          "version": "uiir.layout.measurements.v1",
+          "kind": "leaf-measurements",
+          "environment": {
+            "id": "web-400",
+            "target": "web",
+            "adapterVersion": "layout-phase1-v1",
+            "targetUnit": "css-px",
+            "viewportLu": {
+              "inline": 400,
+              "block": 200
+            },
+            "pixelsPerLu": 1,
+            "dpr": 1,
+            "scaleSource": "logical-identity",
+            "typographyProfile": {
+              "id": "mono",
+              "digest": "sha256:mono-system",
+              "locale": "en-US",
+              "textScaleDigest": "sha256:identity"
+            }
+          },
+          "source": {
+            "kind": "fixture",
+            "id": "N5b",
+            "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+          },
+          "samples": []
+        }
+      ]
+    },
+    "out": {
+      "stopReason": "non-patchable:critical-unknown",
+      "progressOutcome": "no-improvement",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "budgets": {
+        "maxIterations": 8,
+        "maxOracleRuns": 16,
+        "maxConsecutiveRejections": 4,
+        "maxProposalsPerRound": 3,
+        "wallclockMs": 120000
+      },
+      "phi0": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "phiFinal": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "initialFingerprint": "sha256:0faafebc6d0069c355d4ebbcc4d10ad2adf3ec4560a911bf98cdaf4c0931cd36",
+      "finalFingerprint": "sha256:0faafebc6d0069c355d4ebbcc4d10ad2adf3ec4560a911bf98cdaf4c0931cd36",
+      "finalState": {
+        "X": {
+          "environments": [
+            {
+              "id": "web-400",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 400,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            }
+          ],
+          "candidates": [
+            {
+              "candidateId": "candidate-a",
+              "nodes": [
+                {
+                  "nodeId": "root",
+                  "primitive": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "Linear",
+                      "axis": "inline",
+                      "alignment": "start"
+                    }
+                  },
+                  "children": [
+                    "a"
+                  ],
+                  "size": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 100
+                      }
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 40
+                      }
+                    }
+                  },
+                  "overflow": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": "visible"
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": "visible"
+                    }
+                  },
+                  "padding": {
+                    "state": "explicit",
+                    "value": {
+                      "inline": 0,
+                      "block": 0
+                    }
+                  },
+                  "gap": {
+                    "state": "explicit",
+                    "value": 0
+                  }
+                },
+                {
+                  "nodeId": "a",
+                  "parentId": "root",
+                  "primitive": {
+                    "state": "explicit",
+                    "value": {
+                      "kind": "Leaf"
+                    }
+                  },
+                  "children": [],
+                  "size": {
+                    "inline": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 20
+                      }
+                    },
+                    "block": {
+                      "state": "explicit",
+                      "value": {
+                        "kind": "fixed",
+                        "valueLu": 20
+                      }
+                    }
+                  }
+                }
+              ],
+              "constraints": [],
+              "responsive": {
+                "variants": [
+                  {
+                    "id": "a",
+                    "minInlineLu": 0,
+                    "maxInlineLu": 300
+                  },
+                  {
+                    "id": "b",
+                    "minInlineLu": 500,
+                    "maxInlineLu": 800
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "M": {
+          "candidate-a/root/primitive.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "primitive"
+            }
+          },
+          "candidate-a/root/primitive.value.axis": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "primitive"
+            }
+          },
+          "candidate-a/root/primitive.value.alignment": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "primitive"
+            }
+          },
+          "candidate-a/root/size.inline.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.inline"
+            }
+          },
+          "candidate-a/root/size.inline.value.valueLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.inline"
+            }
+          },
+          "candidate-a/root/size.block.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.block"
+            }
+          },
+          "candidate-a/root/size.block.value.valueLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.block"
+            }
+          },
+          "candidate-a/root/gap": {
+            "status": "explicit",
+            "provenance": {
+              "source": "phase1-state",
+              "wrapper": "gap"
+            }
+          },
+          "candidate-a/root/padding.value.inline": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "padding"
+            }
+          },
+          "candidate-a/root/padding.value.block": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "padding"
+            }
+          },
+          "candidate-a/root/overflow.inline": {
+            "status": "explicit",
+            "provenance": {
+              "source": "phase1-state",
+              "wrapper": "overflow.inline"
+            }
+          },
+          "candidate-a/root/overflow.block": {
+            "status": "explicit",
+            "provenance": {
+              "source": "phase1-state",
+              "wrapper": "overflow.block"
+            }
+          },
+          "candidate-a/a/primitive.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "primitive"
+            }
+          },
+          "candidate-a/a/size.inline.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.inline"
+            }
+          },
+          "candidate-a/a/size.inline.value.valueLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.inline"
+            }
+          },
+          "candidate-a/a/size.block.value.kind": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.block"
+            }
+          },
+          "candidate-a/a/size.block.value.valueLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "inherited",
+              "wrapper": "size.block"
+            }
+          },
+          "candidate-a/@responsive.variants[a].minInlineLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "default-explicit"
+            }
+          },
+          "candidate-a/@responsive.variants[a].maxInlineLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "default-explicit"
+            }
+          },
+          "candidate-a/@responsive.variants[b].minInlineLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "default-explicit"
+            }
+          },
+          "candidate-a/@responsive.variants[b].maxInlineLu": {
+            "status": "explicit",
+            "provenance": {
+              "source": "default-explicit"
+            }
+          }
+        },
+        "A": null
+      },
+      "finalResult": {
+        "semantic": {
+          "preflight": {
+            "status": "underdetermined",
+            "survivingCandidateIds": [],
+            "prunedCandidates": [],
+            "candidateResults": [
+              {
+                "candidateId": "candidate-a",
+                "status": "underdetermined",
+                "issues": [
+                  {
+                    "code": "responsive-gap",
+                    "candidateId": "candidate-a",
+                    "nodeId": null,
+                    "detail": "web-400"
+                  }
+                ]
+              }
+            ],
+            "issues": [
+              {
+                "code": "responsive-gap",
+                "candidateId": "candidate-a",
+                "nodeId": null,
+                "detail": "web-400"
+              }
+            ]
+          },
+          "grounded": null
+        },
+        "declaration": null,
+        "artifact": null,
+        "runtime": {
+          "status": "unavailable",
+          "reason": "pipeline-stopped-before-runtime"
+        },
+        "degradation": {
+          "status": "not-applicable",
+          "losses": []
+        },
+        "evidence": {
+          "fixtureMeasurementUsedForGroundedResolution": false,
+          "inputSha256": "sha256:1f3493857169eda39dadea9a0ee7862ae55c1a071ed2646f8288df4c5c07cda7",
+          "target": "web",
+          "environmentIds": [
+            "web-400"
+          ],
+          "measurementOrigin": "fixture",
+          "fault": null,
+          "lossBudget": {}
+        },
+        "aggregate": "underdetermined",
+        "caseId": "N5b",
+        "stage": "preflight",
+        "execution": {
+          "pipelineInvocations": 1,
+          "runtimeInvocations": 0,
+          "loweringInvocations": 0,
+          "auditInvocations": 0,
+          "environmentInvocations": [],
+          "hostedCalls": 0
+        },
+        "lowering": null,
+        "measurementPacks": [
+          {
+            "version": "uiir.layout.measurements.v1",
+            "kind": "leaf-measurements",
+            "environment": {
+              "id": "web-400",
+              "target": "web",
+              "adapterVersion": "layout-phase1-v1",
+              "targetUnit": "css-px",
+              "viewportLu": {
+                "inline": 400,
+                "block": 200
+              },
+              "pixelsPerLu": 1,
+              "dpr": 1,
+              "scaleSource": "logical-identity",
+              "typographyProfile": {
+                "id": "mono",
+                "digest": "sha256:mono-system",
+                "locale": "en-US",
+                "textScaleDigest": "sha256:identity"
+              }
+            },
+            "source": {
+              "kind": "fixture",
+              "id": "N5b",
+              "inputDigest": "sha256:7d94306bf59d95dc00d2c38162b151dbe99f1132eb4707db950340e5ddd66cb7"
+            },
+            "samples": []
+          }
+        ]
+      },
+      "finalRecords": [
+        {
+          "oracleRun": {
+            "inputDigest": "sha256:c0038c8b7bc41f1817f48dce537aeefca5452e66e360f1f77f2a30807f21aadd",
+            "oracleSourceDigest": null,
+            "resultDigest": "sha256:b12590af4876eba276b812ab88d80d8e7417629532031320a8538dc468979832"
+          },
+          "stage": "preflight",
+          "aggregate": "underdetermined",
+          "locus": [
+            {
+              "candidateId": "candidate-a",
+              "nodeId": null,
+              "field": "@responsive.variants",
+              "code": "responsive-gap",
+              "families": [],
+              "environmentId": "web-400"
+            }
+          ],
+          "evidence": {
+            "code": "responsive-gap"
+          },
+          "epistemic": [
+            {
+              "path": "candidate-a/@responsive.variants[a].maxInlineLu",
+              "status": "explicit",
+              "provenance": {
+                "source": "default-explicit"
+              }
+            },
+            {
+              "path": "candidate-a/@responsive.variants[a].minInlineLu",
+              "status": "explicit",
+              "provenance": {
+                "source": "default-explicit"
+              }
+            },
+            {
+              "path": "candidate-a/@responsive.variants[b].maxInlineLu",
+              "status": "explicit",
+              "provenance": {
+                "source": "default-explicit"
+              }
+            },
+            {
+              "path": "candidate-a/@responsive.variants[b].minInlineLu",
+              "status": "explicit",
+              "provenance": {
+                "source": "default-explicit"
+              }
+            }
+          ],
+          "repairClass": "critical-unknown",
+          "patchable": false,
+          "pending": null,
+          "allowedPatchScope": [],
+          "terminal": {
+            "action": "clarification-request",
+            "payload": {
+              "locus": [
+                {
+                  "candidateId": "candidate-a",
+                  "nodeId": null,
+                  "field": "@responsive.variants",
+                  "code": "responsive-gap",
+                  "families": [],
+                  "environmentId": "web-400"
+                }
+              ]
+            }
+          },
+          "knownFamilies": [
+            "F1",
+            "F2",
+            "F3",
+            "F4",
+            "F5",
+            "F6",
+            "F7"
+          ],
+          "recordId": "attr-973c68044619eeb6"
+        }
+      ],
+      "history": {
+        "accepted": [],
+        "rejected": []
+      },
+      "audit": [
+        {
+          "step": 1,
+          "kind": "oracle",
+          "round": 0,
+          "regenerateArtifact": false,
+          "resultDigest": "sha256:b12590af4876eba276b812ab88d80d8e7417629532031320a8538dc468979832",
+          "aggregate": "underdetermined",
+          "attribution": "ran",
+          "fault": null,
+          "stage": "preflight",
+          "phi": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "artifact": {
+            "binding": "uncertified",
+            "origin": null,
+            "oracleDigest": null,
+            "harnessDigest": null,
+            "bound": true
+          },
+          "attributionValid": true,
+          "records": [
+            {
+              "recordId": "attr-973c68044619eeb6",
+              "repairClass": "critical-unknown",
+              "patchable": false
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "kind": "stop",
+          "round": 0,
+          "stopReason": "non-patchable:critical-unknown",
+          "progressOutcome": "no-improvement",
+          "phi0": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phiFinal": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "oracleRuns": 1,
+          "blocking": [
+            "critical-unknown"
+          ]
+        }
+      ]
+    }
+  }
+}

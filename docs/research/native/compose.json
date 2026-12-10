@@ -1,0 +1,39 @@
+{
+  "caseId": "native.compose.interactive-form",
+  "benchmarkManifest": {
+    "version": "1.0",
+    "kind": "ui-ir-benchmark-manifest",
+    "caseId": "native.compose.interactive-form",
+    "family": "interactive-form",
+    "target": "compose",
+    "activeChannels": ["structure", "content", "state", "events", "transitions", "bindings", "accessibility"],
+    "source": { "kind": "ui-ir", "digest": { "algorithm": "fnv1a32", "value": "fnv1a32-f6250fdf" } },
+    "artifact": { "kind": "projected-artifact", "digest": { "algorithm": "fnv1a32", "value": "fnv1a32-f6250fdf" } },
+    "workflow": { "steps": [{ "id": "submit", "action": "click", "target": { "uiIrId": "form-submit" } }], "assertions": [] },
+    "viewport": { "width": 1080, "height": 1920, "deviceScaleFactor": 1 },
+    "environment": { "browser": "android-emulator", "network": "offline", "resources": "offline", "animations": "disabled", "fontFamily": null },
+    "requiredRuntimeChannels": ["compile", "runtime", "semanticTree", "screenshot"],
+    "lossBudget": { "allowed": [], "records": [] },
+    "provenance": { "sourceTool": "native-fixture", "sourceId": "fixture:compose:interactive-form:v1", "importedAt": "2026-09-19", "digestMeaning": "fixture source digest; not a canonical UI-IR conversion proof" }
+  },
+  "strictEvidence": true,
+  "expectedSemanticTreePath": "compose-semantic-tree.json",
+  "referenceScreenshotPath": "compose-reference.png",
+  "referenceScreenshotDigest": "fnv1a32-c9aa7758",
+  "referenceProvenance": {
+    "sourceTool": "manual-native-layout-oracle",
+    "sourceId": "manual:compose:interactive-form:v1",
+    "oracleMethod": "standalone-layout-render-not-projector",
+    "generatorVersion": "manual-layout-v1",
+    "status": "provisional-until-device-calibrated"
+  },
+  "behaviorFixture": { "status": "declared", "required": true, "marker": "UI_IR_BEHAVIOR_FIXTURE=pass" },
+  "toolchainVersion": { "gradle": "8.7", "androidApi": "35" },
+  "environment": { "os": "linux", "device": "android-emulator" },
+  "commands": {
+    "compile": { "command": "gradle", "args": ["assembleDebug"], "cwd": "docs/research/native/fixtures/compose", "artifactPath": "compile.log" },
+    "runtime": { "command": "bash", "args": ["-lc", "adb shell am instrument -w com.example.uiir.test/androidx.test.runner.AndroidJUnitRunner && adb shell am start -n com.example.uiir/.MainActivity && echo UI_IR_BEHAVIOR_FIXTURE=pass"], "cwd": "docs/research/native/fixtures/compose", "artifactPath": "runtime.log" },
+    "semanticTree": { "command": "adb", "args": ["shell", "sh", "-c", "uiautomator dump /sdcard/window.xml && cat /sdcard/window.xml"], "cwd": "docs/research/native/fixtures/compose", "artifactPath": "semantic-tree.xml" },
+    "screenshot": { "command": "adb", "args": ["exec-out", "screencap", "-p"], "cwd": "docs/research/native/fixtures/compose", "artifactPath": "screenshot.png" }
+  }
+}

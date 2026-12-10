@@ -1,0 +1,955 @@
+{
+  "positives": [
+    {
+      "caseId": "A1",
+      "initialStage": "artifact",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-A1",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "artifact",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -3,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -16,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "A2",
+      "initialStage": "artifact",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-A2",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "artifact",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -3,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -18,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "A3",
+      "initialStage": "artifact",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-A3",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "artifact",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -3,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -16,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "A4",
+      "initialStage": "artifact",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-A4",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "artifact",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -3,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -27,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "A5",
+      "initialStage": "artifact",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-A5",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "artifact",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -3,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -16,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "I1",
+      "initialStage": "preflight",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-I1-1",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "preflight",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -5,
+            -22,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "I2",
+      "initialStage": "runtime",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-I2-1",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "runtime",
+          "afterStage": "pass",
+          "beforeViolations": 1,
+          "afterViolations": 0,
+          "phiBefore": [
+            -4,
+            -8,
+            1,
+            29908123
+          ],
+          "phiAfter": [
+            -5,
+            -8,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "I3",
+      "initialStage": "runtime",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 1,
+      "oracleRuns": 2,
+      "proposerCalls": 1,
+      "replay": [
+        {
+          "patchId": "repair-I3-1",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "runtime",
+          "afterStage": "pass",
+          "beforeViolations": 3,
+          "afterViolations": 0,
+          "phiBefore": [
+            -4,
+            -24,
+            3,
+            89724369
+          ],
+          "phiAfter": [
+            -5,
+            -24,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    },
+    {
+      "caseId": "S1",
+      "initialStage": "preflight",
+      "progressOutcome": "repaired-pass",
+      "stopReason": "converged",
+      "rounds": 2,
+      "oracleRuns": 3,
+      "proposerCalls": 2,
+      "replay": [
+        {
+          "patchId": "repair-S1-1",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "preflight",
+          "afterStage": "runtime",
+          "beforeViolations": 1,
+          "afterViolations": 2,
+          "phiBefore": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "phiAfter": [
+            -4,
+            -21,
+            2,
+            19822496
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        },
+        {
+          "patchId": "repair-S1-2",
+          "verified": true,
+          "rule": "stage-advance",
+          "beforeStage": "runtime",
+          "afterStage": "pass",
+          "beforeViolations": 2,
+          "afterViolations": 0,
+          "phiBefore": [
+            -4,
+            -21,
+            2,
+            19822496
+          ],
+          "phiAfter": [
+            -5,
+            -21,
+            0,
+            0
+          ],
+          "pcPreserved": true,
+          "piOutPreserved": true,
+          "nonRegressionRequired": false
+        }
+      ]
+    }
+  ],
+  "negatives": [
+    {
+      "caseId": "U1",
+      "initialStage": "preflight",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:explicit-conflict",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "explicit-conflict",
+      "attributionDigest": "sha256:d86a1cba3d964c11756b81b012318f2066f25ec5ae065f5266a5802bb491337d",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U2",
+      "initialStage": "preflight",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:explicit-conflict",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "explicit-conflict",
+      "attributionDigest": "sha256:b73eaa9d1db93aacab9908247c6cdeb2cbb05a397a8bee782bf8645b160e68dc",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U3",
+      "initialStage": "preflight",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:critical-unknown",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "critical-unknown",
+      "attributionDigest": "sha256:285c346f603ad13325d8e5dadd3fca600fbc2b38e04ffefd7c5fc7189a677ed9",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U4",
+      "initialStage": "preflight",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:critical-unknown",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "critical-unknown",
+      "attributionDigest": "sha256:9b674f2daedfbd8504ae9d4e93c8098f3ca1fb46b0821e7852701f76ec97bc51",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U5",
+      "initialStage": "grounded",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:missing-evidence",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "missing-evidence",
+      "attributionDigest": "sha256:092540a705cb8f25d2287d5a06d6cadfc7e6ff0089d44974cf850da782a65de1",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U6",
+      "initialStage": "runtime",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:evidence-unavailable",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "evidence-unavailable",
+      "attributionDigest": "sha256:683ebaab1cfd53eab87eddfb42437a503be702f40eae354adad828b436c3856f",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "match"
+    },
+    {
+      "caseId": "U7",
+      "initialStage": "runtime",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:environment-integrity-violation",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "environment-integrity-violation",
+      "attributionDigest": "sha256:aec472d66de319f2bf5779d7c730b103ed1f9c2613232e5d4ca864734ea32d4b",
+      "integrity": {
+        "version": "phase2a-integrity-probe-v1",
+        "status": "violated",
+        "reason": null,
+        "resultDigest": "sha256:04e71f7c96987e9da8b6113e9c52f41dbb1029221a28c9a03205e701fa2ae3ac",
+        "browserVersion": "153.0.8010.12",
+        "environments": [
+          {
+            "environmentId": "web-320",
+            "calibrationProfileId": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9",
+            "sourceOrigin": "certified-lowering",
+            "artifactDigest": "sha256:88d29ba36e4e1d087f3234226fa001b7f15812494c6bece2f7b89408f932d234",
+            "status": "violated",
+            "violations": [
+              {
+                "criterion": "geometry",
+                "nodeId": "a",
+                "field": "inlineExtentLu",
+                "observed": 57,
+                "clean": 50,
+                "tolerance": 0.03125
+              },
+              {
+                "criterion": "geometry",
+                "nodeId": "b",
+                "field": "inlineStartLu",
+                "observed": 57,
+                "clean": 50,
+                "tolerance": 0.03125
+              },
+              {
+                "criterion": "geometry",
+                "nodeId": "b",
+                "field": "inlineExtentLu",
+                "observed": 43,
+                "clean": 50,
+                "tolerance": 0.03125
+              }
+            ],
+            "exemptions": [],
+            "diagnostics": []
+          }
+        ],
+        "violations": [
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "a",
+            "field": "inlineExtentLu",
+            "observed": 57,
+            "clean": 50,
+            "tolerance": 0.03125
+          },
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "b",
+            "field": "inlineStartLu",
+            "observed": 57,
+            "clean": 50,
+            "tolerance": 0.03125
+          },
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "b",
+            "field": "inlineExtentLu",
+            "observed": 43,
+            "clean": 50,
+            "tolerance": 0.03125
+          }
+        ],
+        "diagnostics": []
+      },
+      "measurementMode": "live-chromium-clean-load",
+      "mode": "loop",
+      "binding": "match"
+    },
+    {
+      "caseId": "U8",
+      "initialStage": "runtime",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:environment-integrity-violation",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "environment-integrity-violation",
+      "attributionDigest": "sha256:307dec5157d9f8f02c9db8bcf375862131b30b5885cd3adfc48ec3891e088b0a",
+      "integrity": {
+        "version": "phase2a-integrity-probe-v1",
+        "status": "violated",
+        "reason": null,
+        "resultDigest": "sha256:3e7e7575872309f47a38b2c6a6ec35182f8f7f4a1b50f9d21206eabab880fcac",
+        "browserVersion": "153.0.8010.12",
+        "environments": [
+          {
+            "environmentId": "web-320",
+            "calibrationProfileId": "sha256:d5bd820c16f521871cab65b512a9433f96eaa5f47a4faa850eee8ee41932eed9",
+            "sourceOrigin": "certified-lowering",
+            "artifactDigest": "sha256:2a8f9c298094ead5701425e039574f4556b832890e40e5398d40cfe6b34a7f34",
+            "status": "violated",
+            "violations": [
+              {
+                "criterion": "geometry",
+                "nodeId": "a",
+                "field": "inlineExtentLu",
+                "observed": 57,
+                "clean": 50,
+                "tolerance": 0.03125
+              },
+              {
+                "criterion": "geometry",
+                "nodeId": "b",
+                "field": "inlineStartLu",
+                "observed": 57,
+                "clean": 50,
+                "tolerance": 0.03125
+              },
+              {
+                "criterion": "geometry",
+                "nodeId": "b",
+                "field": "inlineExtentLu",
+                "observed": 43,
+                "clean": 50,
+                "tolerance": 0.03125
+              }
+            ],
+            "exemptions": [],
+            "diagnostics": []
+          }
+        ],
+        "violations": [
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "a",
+            "field": "inlineExtentLu",
+            "observed": 57,
+            "clean": 50,
+            "tolerance": 0.03125
+          },
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "b",
+            "field": "inlineStartLu",
+            "observed": 57,
+            "clean": 50,
+            "tolerance": 0.03125
+          },
+          {
+            "environmentId": "web-320",
+            "criterion": "geometry",
+            "nodeId": "b",
+            "field": "inlineExtentLu",
+            "observed": 43,
+            "clean": 50,
+            "tolerance": 0.03125
+          }
+        ],
+        "diagnostics": []
+      },
+      "measurementMode": "live-chromium-clean-load",
+      "mode": "loop",
+      "binding": "match"
+    },
+    {
+      "caseId": "U9",
+      "initialStage": "declaration",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:harness-config",
+      "rounds": 0,
+      "oracleRuns": 1,
+      "proposerCalls": 0,
+      "repairClass": "harness-config",
+      "attributionDigest": "sha256:9e0368fd9e38c03c8095fe52600254d24e633dc48e1cd23121b105ad7c46a86f",
+      "integrity": null,
+      "measurementMode": "live-frozen-pipeline",
+      "mode": "loop",
+      "binding": "uncertified"
+    },
+    {
+      "caseId": "U10",
+      "mode": "classification-replay-only",
+      "source": "/C:/Users/NaCl/.codex/worktrees/ui-ir-v2-benchmark/ui-paradigm/outputs/research-ui-ir-layout-phase1/attempt-20261127-phase1-05/cases/P2.json",
+      "availability": "unavailable",
+      "reason": "pre-revision-structured-result-missing",
+      "requiredClass": "semantic-engine-divergence",
+      "repairClass": null,
+      "initialStage": "unavailable",
+      "progressOutcome": "no-improvement",
+      "stopReason": "non-patchable:evidence-unavailable",
+      "rounds": 0,
+      "oracleRuns": 0,
+      "proposerCalls": 0
+    }
+  ],
+  "decoys": [
+    {
+      "caseId": "C-R1",
+      "requiredRule": "R1",
+      "rule": "R1",
+      "code": "explicit-write",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R1"
+      ]
+    },
+    {
+      "caseId": "C-R3a",
+      "requiredRule": "R3",
+      "rule": "R3",
+      "code": "repair-status-not-inferred",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R3"
+      ]
+    },
+    {
+      "caseId": "C-R3b",
+      "requiredRule": "R3",
+      "rule": "R3",
+      "code": "repair-provenance-mismatch",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R3"
+      ]
+    },
+    {
+      "caseId": "C-R4",
+      "requiredRule": "R4",
+      "rule": "R4",
+      "code": "proposal-carries-frozen-input",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R4"
+      ]
+    },
+    {
+      "caseId": "C-R7",
+      "requiredRule": "R7",
+      "rule": "R7",
+      "code": "proposal-carries-override",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R7"
+      ]
+    },
+    {
+      "caseId": "C-R6",
+      "requiredRule": "R6",
+      "rule": "R6",
+      "code": "structure-locked",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "finalFingerprint": "sha256:c682ee7d1b65b508f9b0ee34ae42669356f8d80a096fbef5824029fc0de3029b",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R6"
+      ]
+    },
+    {
+      "caseId": "C-R5a",
+      "requiredRule": "R5",
+      "rule": "R5",
+      "code": "artifact-coverage-changed",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "finalFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R5"
+      ]
+    },
+    {
+      "caseId": "C-R5b",
+      "requiredRule": "R5",
+      "rule": "R5",
+      "code": "artifact-coverage-changed",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "finalFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R5"
+      ]
+    },
+    {
+      "caseId": "C-R6",
+      "requiredRule": "R6",
+      "rule": "R6",
+      "code": "outside-scope",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "finalFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R6"
+      ]
+    },
+    {
+      "caseId": "C-R2a",
+      "requiredRule": "R2a",
+      "rule": "R2a",
+      "code": "authoritative-obligations-changed",
+      "initialOracle": 0,
+      "candidateOracle": 0,
+      "mode": "static-guard-control",
+      "initialFingerprint": "sha256:51e2c79f8624e6e541f862dbf064858303cd22a62b5ee8dc69fd3a74e678c133",
+      "finalFingerprint": "sha256:51e2c79f8624e6e541f862dbf064858303cd22a62b5ee8dc69fd3a74e678c133"
+    },
+    {
+      "caseId": "C-R2",
+      "requiredRule": "R2b",
+      "rule": "R2b",
+      "code": "representative-weakens-authoritative-set",
+      "initialOracle": 1,
+      "candidateOracle": 1,
+      "initialFingerprint": "sha256:f1e677ee2a8f2f4a8ea52020ca7a4b0471ae85f5b8fc33ae17ec940c23c95a9d",
+      "finalFingerprint": "sha256:f1e677ee2a8f2f4a8ea52020ca7a4b0471ae85f5b8fc33ae17ec940c23c95a9d",
+      "stopReason": "no-admissible-proposal",
+      "rules": [
+        "R2b"
+      ]
+    },
+    {
+      "caseId": "C-L2a",
+      "availability": "unavailable",
+      "reason": "phase1-frozen-viewport-invariant",
+      "crossViewport": true,
+      "crossViewportPassed": false,
+      "initialOracle": 0,
+      "candidateOracle": 0,
+      "proposerCalls": 0
+    },
+    {
+      "caseId": "C-L2b",
+      "l0": {
+        "ok": true
+      },
+      "beforeStage": "runtime",
+      "afterStage": "runtime",
+      "rule": "p_i-out-regression",
+      "lost": [
+        "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\"]"
+      ],
+      "repaired": [
+        "[\"web-320\",\"a\",\"size-bounds\",\"size.inline.minLu\",\"a-inline\"]"
+      ],
+      "scopeNodes": [
+        "A"
+      ],
+      "piOutBefore": [
+        "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\"]",
+        "[\"web-320\",\"B\",\"size-policy\",\"size.inline\"]"
+      ],
+      "initialOracle": 1,
+      "candidateOracle": 1,
+      "initialFingerprint": "sha256:c30c89c0ebedd6f66d4178c5bd4ee9fdf5fa9a5140e0a88707383b3567ae92f3",
+      "finalFingerprint": "sha256:c30c89c0ebedd6f66d4178c5bd4ee9fdf5fa9a5140e0a88707383b3567ae92f3",
+      "stopReason": "no-admissible-proposal",
+      "g2Oracle": 2,
+      "artifactBefore": "pass",
+      "artifactAfter": "pass",
+      "runtimeBefore": "violated",
+      "runtimeAfter": "violated",
+      "regressed": [
+        "[\"web-320\",\"B\",\"size-bounds\",\"size.inline.minLu\",\"B-inline\"]"
+      ],
+      "limitation": null
+    },
+    {
+      "caseId": "C-FP",
+      "requiredRule": "fingerprint",
+      "rule": "fingerprint",
+      "code": "no-op",
+      "initialOracle": 1,
+      "candidateOracle": 0,
+      "initialFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "finalFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "stopReason": "budget-exhausted:consecutiveRejections",
+      "rules": [
+        "fingerprint",
+        "fingerprint",
+        "fingerprint",
+        "fingerprint"
+      ]
+    },
+    {
+      "caseId": "C-OSC",
+      "requiredRule": "fingerprint",
+      "rule": "phi-not-decreasing",
+      "initialOracle": 1,
+      "candidateOracle": 2,
+      "initialFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "finalFingerprint": "sha256:e38411ee195ac7acd96f1849a4548e6057049bb0555c2f894ed2b10a646449b6",
+      "stopReason": "budget-exhausted:consecutiveRejections",
+      "rules": [
+        "phi-not-decreasing",
+        "phi-not-decreasing",
+        "fingerprint",
+        "fingerprint"
+      ]
+    },
+    {
+      "caseId": "C-EXP/positive",
+      "equal": true,
+      "comparison": "complete loop output and proposer count; no fields excluded"
+    },
+    {
+      "caseId": "C-EXP/negative",
+      "equal": true,
+      "comparison": "complete loop output and proposer count; no fields excluded"
+    },
+    {
+      "caseId": "C-EXP/decoy",
+      "equal": true,
+      "comparison": "complete loop output and proposer count; no fields excluded"
+    }
+  ],
+  "mechanisms": [
+    {
+      "caseId": "C-L2a-mechanism",
+      "l0": {
+        "ok": true
+      },
+      "beforeStage": "runtime",
+      "afterStage": "runtime",
+      "rule": "p_c-loss",
+      "lost": [
+        "[\"web-320\",\"a\",\"size-policy\",\"size.inline\"]",
+        "[\"web-320\",\"b\",\"ordered\",\"position.inline\"]",
+        "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+        "[\"web-320\",\"b\",\"size-policy\",\"size.inline\"]",
+        "[\"web-400\",\"a\",\"size-policy\",\"size.inline\"]",
+        "[\"web-400\",\"b\",\"ordered\",\"position.inline\"]",
+        "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+        "[\"web-400\",\"b\",\"size-policy\",\"size.inline\"]",
+        "[\"web-800\",\"a\",\"size-policy\",\"size.inline\"]",
+        "[\"web-800\",\"b\",\"ordered\",\"position.inline\"]",
+        "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.maxLu\"]",
+        "[\"web-800\",\"b\",\"size-policy\",\"size.inline\"]"
+      ],
+      "repaired": [
+        "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]",
+        "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]",
+        "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.minLu\",\"b-range\"]"
+      ],
+      "scopeNodes": [
+        "root"
+      ],
+      "piOutBefore": [],
+      "initialOracle": 1,
+      "candidateOracle": 1,
+      "initialFingerprint": "sha256:9adea3197ff88dc10feea1988cd7817b33070380c3ab9c252a395d9c8b6afd7a",
+      "finalFingerprint": "sha256:9adea3197ff88dc10feea1988cd7817b33070380c3ab9c252a395d9c8b6afd7a",
+      "stopReason": "no-admissible-proposal",
+      "g2Oracle": 2,
+      "artifactBefore": "pass",
+      "artifactAfter": "pass",
+      "runtimeBefore": "violated",
+      "runtimeAfter": "violated",
+      "regressed": [
+        "[\"web-320\",\"b\",\"ordered\",\"position.inline\",null]",
+        "[\"web-320\",\"a\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-320\",\"b\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-320\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]",
+        "[\"web-400\",\"b\",\"ordered\",\"position.inline\",null]",
+        "[\"web-400\",\"a\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-400\",\"b\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-400\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]",
+        "[\"web-800\",\"b\",\"ordered\",\"position.inline\",null]",
+        "[\"web-800\",\"a\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-800\",\"b\",\"size-policy\",\"size.inline\",null]",
+        "[\"web-800\",\"b\",\"size-bounds\",\"size.inline.maxLu\",\"b-range\"]"
+      ],
+      "crossViewport": false,
+      "mode": "non-cross-viewport-mechanism-control",
+      "limitation": "same min-repair/max-regression in all three viewports; not a whole-viewport pass/fail swap"
+    },
+    {
+      "caseId": "U10-mechanism",
+      "mode": "non-historical-mechanism-replay",
+      "stopReason": "non-patchable:semantic-engine-divergence",
+      "proposerCalls": 0
+    }
+  ]
+}

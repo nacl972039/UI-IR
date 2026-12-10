@@ -1,0 +1,11 @@
+{
+  "compileSuccess": "unavailable",
+  "renderSuccess": "pass",
+  "channelRetentionRate": 0.375,
+  "behaviorScenarioPassRate": 0,
+  "visualStatus": "unavailable",
+  "visualPixelDiffRate": null,
+  "accessibility": "unavailable",
+  "criticalLossCount": 3,
+  "provenanceIntegrity": "fail"
+}

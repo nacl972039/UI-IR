@@ -1,0 +1,87 @@
+{
+  "Button": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "concave", "flat"], "default": "convex" },
+      "radius":  { "type": "token", "tokenGroup": "radius", "options": ["sm", "btn", "card", "key"], "default": "btn" },
+      "label":   { "type": "string", "default": "按钮" },
+      "fullWidth": { "type": "bool", "default": true }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn", "color.text-primary"]
+  },
+  "Card": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "concave", "flat"], "default": "concave" },
+      "radius":  { "type": "token", "tokenGroup": "radius", "options": ["sm", "btn", "card", "key"], "default": "card" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn"]
+  },
+  "Input": {
+    "props": {
+      "variant": { "type": "enum", "options": ["concave", "flat"], "default": "concave" },
+      "radius":  { "type": "token", "tokenGroup": "radius", "options": ["sm", "btn", "card", "key"], "default": "btn" },
+      "placeholder": { "type": "string", "default": "请输入" }
+    },
+    "tokens": ["color.bg", "color.text-hint", "color.shadow-up", "color.shadow-dn"]
+  },
+  "Text": {
+    "props": {
+      "content": { "type": "string", "default": "文本" },
+      "size":    { "type": "enum", "options": ["sm", "base", "lg", "title"], "default": "base" },
+      "weight":  { "type": "enum", "options": ["regular", "medium", "bold"], "default": "regular" }
+    },
+    "tokens": ["color.text-primary", "color.text-secondary"]
+  },
+  "List": {
+    "props": {
+      "gap": { "type": "token", "tokenGroup": "space", "options": ["xs", "sm", "md", "lg", "xl"], "default": "md" }
+    },
+    "tokens": []
+  },
+  "Sheet": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "flat"], "default": "flat" },
+      "radius":  { "type": "token", "tokenGroup": "radius", "options": ["sm", "btn", "card", "key"], "default": "card" },
+      "title":   { "type": "string", "default": "半屏面板" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn"]
+  },
+  "Slider": {
+    "props": {
+      "variant": { "type": "enum", "options": ["concave", "flat"], "default": "concave" },
+      "value":   { "type": "string", "default": "60" },
+      "min":     { "type": "string", "default": "0" },
+      "max":     { "type": "string", "default": "100" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn", "color.status-normal"]
+  },
+  "ProgressBar": {
+    "props": {
+      "variant": { "type": "enum", "options": ["concave", "flat"], "default": "concave" },
+      "value":   { "type": "string", "default": "65" },
+      "status":  { "type": "enum", "options": ["normal", "warning", "danger"], "default": "normal" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn", "color.status-normal", "color.status-warning", "color.status-danger"]
+  },
+  "Switch": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "concave", "flat"], "default": "flat" },
+      "checked": { "type": "bool", "default": false }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn", "color.status-normal"]
+  },
+  "Icon": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "concave", "flat"], "default": "flat" },
+      "glyph":   { "type": "enum", "options": ["plus", "minus", "check", "gear", "trash", "edit", "home", "bell"], "default": "plus" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn", "color.text-primary"]
+  },
+  "Image": {
+    "props": {
+      "variant": { "type": "enum", "options": ["convex", "flat"], "default": "flat" },
+      "radius":  { "type": "token", "tokenGroup": "radius", "options": ["sm", "btn", "card", "key"], "default": "card" },
+      "src":     { "type": "string", "default": "" }
+    },
+    "tokens": ["color.bg", "color.shadow-up", "color.shadow-dn"]
+  }
+}

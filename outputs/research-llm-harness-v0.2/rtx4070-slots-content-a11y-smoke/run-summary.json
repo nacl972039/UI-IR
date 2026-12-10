@@ -1,0 +1,72 @@
+{
+  "version": "0.1",
+  "kind": "ui-ir-llm-harness-host-run-summary",
+  "status": "completed",
+  "outputDirectory": "outputs/research-llm-harness-v0.2/rtx4070-slots-content-a11y-smoke",
+  "configFile": "config/llm-uiir-rtx4070-smoke.json",
+  "benchmark": "ui-ir-web-research-v1",
+  "caseCount": 1,
+  "preflight": {
+    "provider": {
+      "status": "pass",
+      "endpoint": "http://127.0.0.1:11434/v1",
+      "model": "qwen2.5-coder:7b",
+      "modelAvailable": true,
+      "availableModels": [
+        "qwen2.5-coder:7b"
+      ],
+      "reason": null
+    },
+    "chromium": {
+      "status": "pass",
+      "browser": "chromium",
+      "version": "153.0.8010.12"
+    }
+  },
+  "groups": [
+    {
+      "group": "A",
+      "status": "completed",
+      "outputPath": "outputs/research-llm-harness-v0.2/rtx4070-slots-content-a11y-smoke/experiment-a.json",
+      "runCount": 1,
+      "statuses": {
+        "accepted": 0,
+        "needs-clarification": 0,
+        "rejected": 1,
+        "inconclusive": 0
+      }
+    },
+    {
+      "group": "C",
+      "status": "completed",
+      "outputPath": "outputs/research-llm-harness-v0.2/rtx4070-slots-content-a11y-smoke/experiment-c.json",
+      "runCount": 1,
+      "statuses": {
+        "accepted": 1,
+        "needs-clarification": 0,
+        "rejected": 0,
+        "inconclusive": 0
+      }
+    },
+    {
+      "group": "D",
+      "status": "completed",
+      "outputPath": "outputs/research-llm-harness-v0.2/rtx4070-slots-content-a11y-smoke/experiment-d.json",
+      "runCount": 1,
+      "statuses": {
+        "accepted": 0,
+        "needs-clarification": 0,
+        "rejected": 1,
+        "inconclusive": 0
+      }
+    }
+  ],
+  "returnedArtifacts": [
+    "experiment-manifest.json",
+    "experiment-a.json",
+    "experiment-c.json",
+    "experiment-d.json",
+    "logs/preflight.json",
+    "run-summary.json"
+  ]
+}

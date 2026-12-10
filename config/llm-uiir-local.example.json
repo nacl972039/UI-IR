@@ -1,0 +1,28 @@
+{
+  "provider": "ollama",
+  "baseURL": "http://127.0.0.1:11434/v1",
+  "model": "qwen2.5-coder:3b-instruct",
+  "fallbackModel": "qwen2.5-coder:1.5b-instruct",
+  "backend": "ollama",
+  "quantization": "Q4_K_M",
+  "contextLength": 4096,
+  "temperature": 0,
+  "seed": 7,
+  "target": "web",
+  "hostRole": "controller-and-inference",
+  "hostId": "rtx-3050-local",
+  "hardwareProfile": {
+    "cpu": "AMD Ryzen 5 5600H",
+    "ramGb": 16,
+    "gpu": "RTX 3050 Laptop GPU",
+    "vramGb": 4
+  },
+  "manifestPath": "docs/research/datasets/ui-ir-v1/manifest.json",
+  "groups": [
+    "A",
+    "C",
+    "D"
+  ],
+  "captureScreenshots": false,
+  "outputDirectory": "outputs/research-llm-harness-v0.2/local"
+}

@@ -1,0 +1,297 @@
+{
+  "attachments": {},
+  "attemptId": "attempt-20261209-phase2b-cp4-01",
+  "baselineCommit": "7f731a94411519199634e38f8a80fc7c9b7f38a4",
+  "branch": "feat/ui-ir-layout-phase2b",
+  "dependencies": {
+    "files": [
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-artifact-audit.js",
+        "sha256": "sha256:9790f07c840b3867858a8797f436f58f57616a119346a5ccf091351153f75819"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-capabilities.js",
+        "sha256": "sha256:e9d62bc4eb303a29784362a20f2e848cbb69b1f1e8963d53b527e47a65c52696"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-lowering.js",
+        "sha256": "sha256:2bfc26b6945cfacd1dbbdf337268d134e3ee0fc9ca1773b0e43eaab96bfb8318"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-measurements.js",
+        "sha256": "sha256:2999fc86beefacde4d8cbce4c1652ff829dd6e7a232a2000320a5dcc4d65affb"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-semantics.js",
+        "sha256": "sha256:c9e1be0a73c39ff075e295b7032506e889ca831b436d55bd4ba698a66103f848"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/layout-verification.js",
+        "sha256": "sha256:0acee0661603be842d040156b32e6ab12756eb05c60323dcc7caf65b4edc6fa2"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-geometry-adapter.js",
+        "sha256": "sha256:dafc2e69692a018aab29eb9d7cc3ff85a925cd20fc9835acbad9c3644fc307d7"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-layout-oracle.js",
+        "sha256": "sha256:cb63b947d1f9fa967bf04ee395d61d75470d54d2ef836245aa90faea353838ac"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-layout-relations.js",
+        "sha256": "sha256:86f88fa2b3b8a4bb6eda6e38aeb61ad6f38bf94dca07e6a050afbe7165010e50"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-internal/web-measurement-adapter.js",
+        "sha256": "sha256:24c0607e76af3f701731943910d0930bf789e0a8f9db41db00d1947585d0730d"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/acceptance.js",
+        "sha256": "sha256:927dad30dd52755e987e52925beecb148c4171a6529744206a361ce09137eb02"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/artifact-locator.js",
+        "sha256": "sha256:145d8c3a814e46f7fa60a4a2e00cb1ab83bdc186b88e389f049dd3460e06a695"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/attribution.js",
+        "sha256": "sha256:baf512d070d9efaa009dc14f551c0bc22168989cdf244f307a3a68dea508264f"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/epistemic-map.js",
+        "sha256": "sha256:bf9a7de8147cdfd405e3f11f7edd7d4a73661a5a1efebdc2460b25df9d39f827"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/families.js",
+        "sha256": "sha256:57914dd601d02029e650e661a34c12ed1767c3470f6b6076deb5f31f7cc297f3"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/guards.js",
+        "sha256": "sha256:720a283ca3f2e4e954b39fbe707b584be555eb8450e554d873ebf26cec8b22b2"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/integrity-probe.js",
+        "sha256": "sha256:4da7fffc5fc4c71b9688c67213be037d1ca56f5c0b8972f8ac525af66c370699"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/loop.js",
+        "sha256": "sha256:1531fd738e40f2b2877022217739638b8fa30689842eb354aa5dd03f3b252d3c"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/oracle-adapter.js",
+        "sha256": "sha256:fbbe9917f294df7a53a2702289a06045acdbb26f1f51c4e2dafd26ca2e43c327"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/proposer-contract.js",
+        "sha256": "sha256:302ccefd09b64d90368f6529023fab572051a43820fbc067bbe9d639d07e5bc7"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2a/scope.js",
+        "sha256": "sha256:6276ba04c34fb84c5fd6df2babd857e77315def75adb6c5e01a93fbcaf75ca3c"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/acceptance.js",
+        "sha256": "sha256:d6b3501bf61bf86aef02f3aed4e4422b84e57337d36955e6762bc4e6046efade"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/evaluation.js",
+        "sha256": "sha256:90b474d40d56f9e11cccc2cd505fcfd42a09e01bf37470f7f7acea70c88b0124"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/loop.js",
+        "sha256": "sha256:58ee041603fd8e98bd01c0c56f2006fa05d64f8dcb8a2fde6e693f02f63b42cb"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/replay.js",
+        "sha256": "sha256:c74e8f3e2d493588a532db08309333a460743a5b3941349af86c4f0d2bfcb6d5"
+      },
+      {
+        "path": "packages/ui-ir/src/layout-phase2b/viewport-plan.js",
+        "sha256": "sha256:30dc92ea1893030ea101b29a346889bed1b95d894db7490f17a2d821dd320b72"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-2d/cases.mjs",
+        "sha256": "sha256:d77fcde1f1838a3f3575babc1166c67115f3d5f3a375349511b68bb0da81ae96"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-2d/index.mjs",
+        "sha256": "sha256:d450237c403d0f14f0a1d1d63e3793865be73cd1dc49a16b6b0d45b783f38aa8"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2a/guard-views.mjs",
+        "sha256": "sha256:bd1242eb0bad4468a56148d7bd80bf14e38817fe999163c1dd2d958ea9c2cec6"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2a/matrix-cases.mjs",
+        "sha256": "sha256:bed282b0e6d68e911ebf1a8b8a41a738d6de7843c2860341edb0eb8508f2c2fa"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp1-cases.mjs",
+        "sha256": "sha256:c73a2bba96ce3d8a3152817f68d77ac5c8f746f5d0a61ab061e332bcbfe93a02"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp2-cases.mjs",
+        "sha256": "sha256:67eac9997f6511dbdcbfd2273ee9678deacf21b77185022c65ac768ea13aad6f"
+      },
+      {
+        "path": "packages/ui-ir/tests/fixtures/layout-phase2b/cp3-cases.mjs",
+        "sha256": "sha256:e1385edb69d1311638ed47f26159ce92fa341f553c42d8e0b29d2f032f49f91c"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp1.test.mjs",
+        "sha256": "sha256:988e2e81c85f430b2b14f6f8a2a53de05e5b3a5ae27527849b0b6f5e4f0a1ce9"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp2.test.mjs",
+        "sha256": "sha256:980e7cb05e478b1eadc16fb91c15da50be86752b3a6a614af008270c4c0df958"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp3.test.mjs",
+        "sha256": "sha256:083508eb2e2783fad9c01b4c119a47b8fede8e2f21d1c167b178143d69866ad2"
+      },
+      {
+        "path": "packages/ui-ir/tests/phase2b-cp4.test.mjs",
+        "sha256": "sha256:4ce7ce68018c017b90d6377401f5970efe7e34f2a6c8ffdcd8f8d4d322374f7a"
+      },
+      {
+        "path": "scripts/research/phase2b/archive.mjs",
+        "sha256": "sha256:60f0a7e367bb88a906b292afffee2a785f5202eedbd1993af42dbbc28d3ae145"
+      },
+      {
+        "path": "scripts/research/phase2b/cases.mjs",
+        "sha256": "sha256:1babf256ad4b6e15d61ad953a17d34412e1f6156f726f567b460b134e1d85899"
+      },
+      {
+        "path": "scripts/research/phase2b/run-cp4.mjs",
+        "sha256": "sha256:4d47f0a9452e62c59c6fa6cfe8fbcedda6dbf81e76171214fc4346d3bad0f921"
+      }
+    ],
+    "packages": [
+      "playwright"
+    ]
+  },
+  "environment": {
+    "arch": "x64",
+    "chromium": "153.0.8010.12",
+    "node": "v24.22.3",
+    "platform": "win32",
+    "playwright": "1.63.0"
+  },
+  "files": [
+    {
+      "bytes": 131094,
+      "name": "experiment.json",
+      "sha256": "sha256:481c78e859fac027b75d46698219959674f2c5487f8f5112b5b461b4423e1214"
+    }
+  ],
+  "packageVersions": {
+    "playwright": "1.63.0"
+  },
+  "plans": [
+    {
+      "caseId": "2B/C-L2a-swap",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/C-L2a-swap",
+      "frameBindingDigest": "sha256:179a13b0ce532ff710a4d0fb66c5f9d094334aadde3ffdc84723892a8f200c5e",
+      "label": "wide>narrow",
+      "order": [
+        "wide",
+        "narrow"
+      ],
+      "planDigest": "sha256:97d80574c7524dc9dab663e5646a57d16e39e903ca7850aa5d5d625b90a52491",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/P-dual-fit",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/cp3-patchid-reuse",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/cp3-explicit-write",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/cp3-frame-constraint-conflict",
+      "frameBindingDigest": "sha256:0613f7eb79eff8b98723f10013c7ca8d90123a56454990dce3beeb230d0df33b",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    },
+    {
+      "caseId": "2B/cp3-missing-evidence",
+      "frameBindingDigest": "sha256:4abf7d8caf318ccebf67fa205900a14c8168c56936c67f97c6ab397d2075baa3",
+      "label": "narrow>wide",
+      "order": [
+        "narrow",
+        "wide"
+      ],
+      "planDigest": "sha256:800bc71daa440e64cffb983792b345c76e227a60c59de418f1f9e029751881c7",
+      "toleranceDigest": "sha256:c72411a6c349bce55ac202b32748c763ffaf7ee4ec7d8b749af5b369899eca66"
+    }
+  ],
+  "schema": "ui-ir-phase2b-cp4-manifest/v1",
+  "verification": {
+    "acceptedTransactions": 2,
+    "crossViewportConvergencePass": 1,
+    "crossViewportFalsificationPass": 1,
+    "crossViewportPass": 2,
+    "metricCases": [
+      {
+        "caseId": "2B/C-L2a-swap",
+        "kind": "falsification",
+        "pass": true,
+        "runs": 2
+      },
+      {
+        "caseId": "2B/P-dual-fit",
+        "kind": "convergence",
+        "pass": true,
+        "runs": 1
+      }
+    ],
+    "negativeControlPass": 3,
+    "negativeControlTotal": 3,
+    "partBSlots": 3,
+    "replayOk": 4,
+    "replayedRuns": 4,
+    "u10": "unavailable",
+    "viewportChecks": 4
+  }
+}
